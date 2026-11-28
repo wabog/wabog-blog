@@ -1,0 +1,288 @@
+{
+  "slug": "chatgpt-para-abogados",
+  "title": "ChatGPT y Claude para abogados: conéctelos a sus procesos",
+  "date": "2026-11-28",
+  "tags": [
+    {
+      "slug": "ia-legal",
+      "name": "IA para abogados"
+    },
+    {
+      "slug": "legaltech",
+      "name": "LegalTech"
+    }
+  ],
+  "excerpt": "ChatGPT y Claude para abogados: qué pueden hacer, qué es un conector MCP y cómo conectarlos a sus procesos judiciales cuidando el secreto profesional.",
+  "coverImage": "/covers/chatgpt-para-abogados.webp",
+  "readingTime": 7,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "ChatGPT y Claude son útiles para abogados cuando se les entrega el contexto correcto, pero por sí solos no saben en qué va su proceso: no consultan la Rama Judicial ni conocen sus radicados. Un conector MCP les da acceso controlado a una fuente externa. Con el conector de Wabog (https://mcp.wabog.com), el asistente consulta sus procesos, audiencias, términos y tareas con su propio usuario. Antes de conectarlo, revise el plan de su app de IA, el secreto profesional y qué datos va a compartir."
+    },
+    {
+      "type": "paragraph",
+      "text": "Buscar «ChatGPT para abogados» o «Claude para abogados» suele llevar a listas de prompts para redactar contratos o resumir sentencias. Eso sirve, pero deja por fuera la pregunta que más se hace un litigante en la mañana: ¿qué pasó hoy en mis procesos? Un asistente de chat no lo sabe, porque no tiene acceso a sus expedientes ni a los portales de la Rama Judicial. Esta guía explica qué pueden hacer estas herramientas, qué es un conector MCP y cómo conectar ChatGPT o Claude a sus procesos judiciales sin entregar claves ni datos que no deba."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué puede hacer ChatGPT para abogados (y qué no)"
+    },
+    {
+      "type": "paragraph",
+      "text": "ChatGPT y Claude son modelos de lenguaje: generan texto a partir de lo que se les escribe y de lo que aprendieron en su entrenamiento. Por eso son buenos para tareas de redacción y análisis sobre un material que usted les entrega, y poco confiables cuando se les pide un dato que no tienen."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Tarea",
+        "Sin conexión a sus datos",
+        "Con un conector a sus procesos"
+      ],
+      "rows": [
+        [
+          "Redactar un borrador (memorial, derecho de petición, correo al cliente)",
+          "Sí, con los hechos que usted le dé",
+          "Sí, y puede tomar datos del proceso (despacho, partes, última actuación)"
+        ],
+        [
+          "Decir en qué va un proceso",
+          "No: no consulta la Rama Judicial",
+          "Sí, con lo que la herramienta conectada ya tiene registrado"
+        ],
+        [
+          "Listar audiencias y vencimientos de la semana",
+          "No",
+          "Sí, desde el calendario de la herramienta conectada"
+        ],
+        [
+          "Citar jurisprudencia",
+          "Puede inventar números y fechas: siempre hay que verificar",
+          "Igual: el conector no convierte al modelo en una relatoría"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "La última fila es la más importante. En el Auto AC739-2026 la Sala de Casación Civil de la Corte Suprema multó a un abogado que citó sentencias inexistentes, al parecer generadas con IA. Ningún conector elimina ese riesgo: cada cita se verifica en la relatoría oficial."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Búsqueda de jurisprudencia con IA: cómo verificarla",
+      "href": "https://blog.wabog.com/busqueda-de-jurisprudencia-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué es un conector MCP, en palabras simples"
+    },
+    {
+      "type": "paragraph",
+      "text": "MCP (Model Context Protocol) es un estándar abierto que Anthropic, la empresa que desarrolla Claude, presentó el 25 de noviembre de 2024 para conectar asistentes de IA con fuentes de datos y herramientas externas. Funciona como un enchufe común: el proveedor de un software publica un «servidor MCP» y cualquier aplicación de IA compatible puede usarlo, en lugar de que cada aplicación construya su propia integración."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hoy lo admiten, entre otros, Claude (en la web y en la aplicación de escritorio, mediante «conectores personalizados») y ChatGPT (mediante el modo desarrollador y los conectores MCP, según el centro de ayuda de OpenAI). En la práctica, conectar un servidor MCP significa pegar una dirección en su app de IA e iniciar sesión en el servicio de destino para autorizar el acceso."
+    },
+    {
+      "type": "image",
+      "src": "/images/chatgpt-para-abogados/como-funciona-conector-mcp.webp",
+      "alt": "Esquema de cómo funciona un conector MCP: el abogado pregunta en ChatGPT o Claude, el asistente consulta el servidor MCP de Wabog con el usuario del abogado y responde con los datos de sus procesos",
+      "caption": "El asistente solo ve lo que su usuario de Wabog ya puede ver."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo conectar ChatGPT o Claude a sus procesos judiciales con Wabog"
+    },
+    {
+      "type": "paragraph",
+      "text": "Wabog vigila procesos en la Rama Judicial, Publicaciones Procesales, SAMAI y SIUGJ, y publica un conector MCP oficial en https://mcp.wabog.com. Según wabog.com/mcp, la conexión usa el inicio de sesión de Wabog (OAuth), así que no hay que copiar claves ni tokens. El requisito es tener una compañía con plan pago activo en Wabog."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "En Claude (web y escritorio)"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Abra la configuración de conectores de Claude y elija «Añadir conector personalizado».",
+        "Escriba Wabog como nombre y pegue la dirección https://mcp.wabog.com.",
+        "Pulse Conectar, inicie sesión con su cuenta de Wabog y apruebe el acceso.",
+        "En cada chat, active el conector de Wabog y pruebe con una pregunta sobre sus procesos."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Según el centro de ayuda de Anthropic, los conectores personalizados con MCP remoto están disponibles en los planes gratuitos y pagos de Claude, pero el plan gratuito admite un solo conector personalizado. En los planes Team y Enterprise, primero un propietario de la organización agrega el conector desde la configuración de la organización y luego cada miembro se conecta con su propia cuenta."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "En ChatGPT"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Abra Configuración → Apps y conectores.",
+        "Busque Wabog en el directorio de apps; si no aparece, active el modo desarrollador y cree un conector con la dirección https://mcp.wabog.com.",
+        "Inicie sesión con su cuenta de Wabog y apruebe el acceso.",
+        "Pruebe con una pregunta como «Muéstrame mi plan actual de Wabog»."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Depende de su plan de ChatGPT",
+      "text": "OpenAI limita el modo desarrollador y los conectores MCP completos a ciertos planes y a la versión web, y en los espacios de trabajo de empresa los habilita un administrador. Las condiciones han cambiado varias veces: revise el artículo de ayuda de OpenAI antes de contar con esta función."
+    },
+    {
+      "type": "paragraph",
+      "text": "La página de Wabog también trae instrucciones para Claude Code, Codex, Antigravity, OpenCode y cualquier otra herramienta que admita servidores MCP remotos con transporte Streamable HTTP."
+    },
+    {
+      "type": "cta_pill",
+      "label": "IA para abogados conectada a sus procesos judiciales",
+      "href": "https://wabog.com/ia-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué le puede pedir a su asistente una vez conectado"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según wabog.com/mcp, con el conector el asistente puede buscar procesos y revisar su ficha (despacho, sujetos procesales, actuaciones y audiencias), crear procesos a partir del radicado y asignarles un alias, ver el calendario unificado de tareas, términos y audiencias, listar, crear y actualizar tareas, y consultar o ajustar las preferencias de notificación por correo y WhatsApp. Algunas preguntas útiles:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "«¿Qué procesos tuvieron movimientos esta semana? Resúmeme qué pasó en cada uno.»",
+        "«¿Qué audiencias y vencimientos tengo en los próximos 15 días?»",
+        "«Revisa mis tareas abiertas y ordénalas por urgencia.»",
+        "«Agrega el proceso [radicado de 23 dígitos] con el alias [nombre del cliente].»",
+        "«Con la última actuación del proceso [alias], redacta un correo corto para el cliente explicando qué sigue.»"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "La última pregunta combina las dos cosas: el dato sale de Wabog y la redacción la hace el asistente. Lea el borrador antes de enviarlo; el modelo puede interpretar mal una actuación."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Secreto profesional y confidencialidad: lo que debe revisar antes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Conectar una IA no cambia las reglas del ejercicio. El artículo 74 de la Constitución dice que el secreto profesional es inviolable; el numeral 9 del artículo 28 de la Ley 1123 de 2007 obliga al abogado a guardarlo incluso después de terminar sus servicios, y el literal f) del artículo 34 tipifica como falta de lealtad con el cliente revelar o utilizar sus secretos sin su autorización escrita, salvo las excepciones de la ley."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Lo que el asistente lee de Wabog queda en la conversación de esa app y se rige por las políticas de privacidad del proveedor de IA (OpenAI o Anthropic). Revise esas políticas y la configuración de su cuenta.",
+        "El conector de Wabog solo accede a lo que su usuario ya puede ver, con sus mismos permisos, y Wabog no comparte datos con terceros, según wabog.com/mcp. La información de procesos que maneja Wabog es la pública de los portales judiciales.",
+        "No pegue en el chat documentos reservados, estrategias ni datos sensibles del cliente que no necesite para la tarea.",
+        "Revise cada acción que el asistente proponga antes de aprobarla: la mayoría de apps piden confirmar los cambios.",
+        "Conecte solo servidores MCP de proveedores que conozca. Anthropic advierte que un servidor malicioso puede incluir instrucciones ocultas."
+      ]
+    },
+    {
+      "type": "cta_pill",
+      "label": "IA en derecho: mitos y verdades sobre confidencialidad y ética",
+      "href": "https://blog.wabog.com/mitos-y-verdades-sobre-confidencialidad-y-uso-etico-de-la-inteligencia-artificial-en-derecho/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿ChatGPT o Claude pueden consultar la Rama Judicial por mí?",
+          "answer": "No por sí solos. No tienen acceso a la Consulta de Procesos ni a SAMAI o SIUGJ. Necesitan una herramienta conectada que ya vigile esos portales, como Wabog con su conector MCP."
+        },
+        {
+          "question": "¿Qué necesito para conectar Wabog a mi asistente de IA?",
+          "answer": "Una compañía con plan pago activo en Wabog y una app de IA que permita agregar conectores personalizados o servidores MCP remotos. La dirección es https://mcp.wabog.com y el acceso se autoriza iniciando sesión en Wabog."
+        },
+        {
+          "question": "¿Funciona con el plan gratuito de Claude?",
+          "answer": "Según el centro de ayuda de Anthropic, el plan gratuito de Claude admite un conector personalizado. En ChatGPT, los conectores MCP dependen del plan y de la configuración del espacio de trabajo."
+        },
+        {
+          "question": "¿El asistente puede borrar o cambiar mis procesos?",
+          "answer": "Puede crear procesos por radicado, cambiar alias y crear o actualizar tareas, siempre con los permisos de su usuario. No administra su plan. Revise lo que propone antes de aprobarlo."
+        },
+        {
+          "question": "¿Puedo citar lo que me responda el asistente en un memorial?",
+          "answer": "Los datos de su proceso vienen de la herramienta conectada, pero la jurisprudencia y las normas que mencione el modelo deben verificarse siempre en la fuente oficial antes de citarlas."
+        }
+      ]
+    },
+    {
+      "type": "cta_pill",
+      "label": "Inteligencia artificial en procesos judiciales: reglas 2026",
+      "href": "https://blog.wabog.com/inteligencia-artificial-procesos-judiciales-reglas/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.anthropic.com/news/model-context-protocol",
+      "title": "Anthropic – Introducing the Model Context Protocol (25 de noviembre de 2024)"
+    },
+    {
+      "type": "embed",
+      "url": "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp",
+      "title": "Centro de ayuda de Claude – Conectores personalizados con MCP remoto"
+    },
+    {
+      "type": "embed",
+      "url": "https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-connectors",
+      "title": "Centro de ayuda de OpenAI – Modo desarrollador y conectores MCP en ChatGPT"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/mcp/",
+      "title": "Wabog MCP – Conecta tu IA con Wabog (consultado el 28-nov-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://ayuda.wabog.com/calendario/conectar-asistente-ia/",
+      "title": "Ayuda de Wabog – Cómo conectar Wabog con Claude, ChatGPT u otra IA (consultado el 28-nov-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/ia-para-abogados/",
+      "title": "Wabog – IA para abogados: fuentes que vigila y conector MCP (consultado el 28-nov-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=22962",
+      "title": "Función Pública – Ley 1123 de 2007, Código Disciplinario del Abogado (artículos 28 y 34)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2012/c-301-12.htm",
+      "title": "Corte Constitucional – Sentencia C-301 de 2012 (secreto profesional del abogado)"
+    },
+    {
+      "type": "embed",
+      "url": "https://cortesuprema.gov.co/sala-civil-agraria-y-rural-sanciona-a-abogado-por-temeridad-procesal-al-citar-textos-legales-y-referencias-jurisprudenciales-apocrifas-generadas-por-la-ia/",
+      "title": "Corte Suprema – Sala Civil sanciona a abogado por citas apócrifas generadas por IA (AC739-2026)"
+    }
+  ]
+}
