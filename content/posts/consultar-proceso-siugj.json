@@ -1,0 +1,294 @@
+{
+  "slug": "consultar-proceso-siugj",
+  "title": "Cómo consultar un proceso en SIUGJ paso a paso",
+  "date": "2026-11-29",
+  "tags": [
+    {
+      "slug": "vigilancia-judicial",
+      "name": "Vigilancia judicial"
+    }
+  ],
+  "excerpt": "Cómo consultar un proceso en SIUGJ: radicado, nombre o documento, estados del despacho y acceso al expediente en los juzgados laborales del país.",
+  "coverImage": "/covers/consultar-proceso-siugj.webp",
+  "readingTime": 7,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "Para consultar un proceso en SIUGJ entre a siugj.ramajudicial.gov.co, use la opción de consulta de procesos y busque por el radicado de 23 dígitos, por el nombre completo y exacto de una parte o por su documento. Al abrir el resultado verá las actuaciones y los documentos públicos; los estados del despacho están en Publicaciones. Hoy SIUGJ se usa sobre todo en la especialidad laboral: si el proceso no aparece, búsquelo en la Consulta de Procesos Nacional Unificada."
+    },
+    {
+      "type": "paragraph",
+      "text": "Consultar un proceso en SIUGJ se volvió parte de la rutina de cualquier abogado laboralista. Desde que la Rama Judicial empezó a mover la especialidad laboral a este sistema, muchas demandas nuevas ya no aparecen en la Consulta de Procesos Nacional Unificada (CPNU), sino en SIUGJ, con sus propios estados y su propia forma de radicar memoriales. Esta guía explica qué es SIUGJ, qué procesos están ahí y cómo hacer la consulta de procesos en SIUGJ paso a paso."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué es SIUGJ y qué procesos están ahí"
+    },
+    {
+      "type": "paragraph",
+      "text": "SIUGJ es el Sistema Integrado Único de Gestión Judicial. El Consejo Superior de la Judicatura lo adoptó con el Acuerdo PCSJA23-12094 del 11 de octubre de 2023 para el trámite de los procesos en todas las jurisdicciones y especialidades de la Rama Judicial, con una implementación gradual por fases."
+    },
+    {
+      "type": "paragraph",
+      "text": "Según la comunicación del Consejo Superior sobre ese acuerdo, el sistema se aplica a los procesos nuevos que ingresan cuando se implementa en un despacho. Los procesos en curso terminan en el sistema en el que estaban, salvo que el despacho decida migrar toda la información, y ningún proceso puede tramitarse en más de un sistema de gestión al mismo tiempo. Por eso un mismo juzgado puede tener procesos viejos en Justicia Siglo XXI o TYBA y procesos nuevos en SIUGJ."
+    },
+    {
+      "type": "paragraph",
+      "text": "La implementación empezó por la especialidad laboral. A finales de marzo de 2026, el Consejo Superior de la Judicatura informó que SIUGJ estaba habilitado en 633 despachos de 34 distritos judiciales, con más de 4.000 usuarios, como base del Sistema de Gestión Procesal Laboral. Eso coincide con la entrada en vigencia, en abril de 2026, del nuevo Código Procesal del Trabajo y de la Seguridad Social (Ley 2452 de 2025), que según el texto publicado por la Secretaría del Senado rige desde el 2 de abril de 2026."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dónde está el proceso",
+        "Dónde se consulta"
+      ],
+      "rows": [
+        [
+          "Proceso laboral nuevo en un despacho que ya usa SIUGJ",
+          "SIUGJ"
+        ],
+        [
+          "Proceso laboral que empezó antes de la migración del despacho",
+          "Sistema anterior (CPNU / TYBA), salvo que el despacho lo haya migrado"
+        ],
+        [
+          "Procesos civiles, de familia y otros de la justicia ordinaria",
+          "Consulta de Procesos Nacional Unificada (CPNU)"
+        ],
+        [
+          "Consejo de Estado, tribunales y juzgados administrativos",
+          "SAMAI"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "En algunos distritos SIUGJ ya es el único canal. El Consejo Seccional de la Judicatura de Risaralda informa que, en el distrito judicial de Pereira, es el canal único de radicación y trámite para la especialidad laboral desde el 29 de septiembre de 2025. Si litiga en otro distrito, la forma más segura de saberlo es revisar el micrositio del despacho en ramajudicial.gov.co, donde los juzgados suelen avisar qué procesos llevan en SIUGJ."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo consultar un proceso en SIUGJ paso a paso"
+    },
+    {
+      "type": "paragraph",
+      "text": "La consulta pública se hace desde el portal de SIUGJ. Estos son los pasos, según la página oficial de consulta y las guías que publican los despachos:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Entre a siugj.ramajudicial.gov.co y abra la opción de consulta de procesos (la página es siugj.ramajudicial.gov.co/principalPortal/consultarProceso.php).",
+        "Busque el proceso por el número de radicación de 23 dígitos (código único del proceso), por el nombre completo de una de las partes o por su documento de identidad. El nombre debe escribirse exacto, tal como está registrado.",
+        "Abra el resultado para ver los datos del proceso, las actuaciones y los documentos que el despacho dejó visibles para el público.",
+        "Para los estados, vaya a la sección Publicaciones del portal y escriba el nombre del despacho en el campo Despacho; ahí se publican los estados de los procesos que se tramitan en SIUGJ."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/images/consultar-proceso-siugj/consultar-proceso-siugj-4-pasos.webp",
+      "alt": "Esquema de cuatro pasos para consultar un proceso laboral en SIUGJ: entrar al portal y abrir la consulta de procesos, buscar por radicado, nombre exacto o documento, abrir el resultado y revisar los estados en Publicaciones con el nombre del despacho",
+      "caption": "Si el proceso no aparece en SIUGJ, búsquelo en la Consulta de Procesos Nacional Unificada."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Si busca por radicado"
+    },
+    {
+      "type": "paragraph",
+      "text": "El radicado sigue el código único de radicación del Consejo Superior de la Judicatura: 23 dígitos, donde los primeros identifican el lugar y el despacho, y los últimos el año y el consecutivo del proceso. Cópielo del auto admisorio o del acta de reparto, sin guiones ni espacios. Un dígito cambiado basta para que la consulta no devuelva nada."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Si busca por nombre o documento"
+    },
+    {
+      "type": "paragraph",
+      "text": "La búsqueda por nombre sirve cuando no tiene el radicado, por ejemplo para encontrar las demandas contra una empresa o un fondo de pensiones. Como el nombre debe coincidir exactamente, pruebe también con la razón social completa o con el número de identificación. Cuando encuentre el proceso, anote el radicado y úselo en adelante."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Estados y notificaciones de los procesos en SIUGJ"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los estados de los procesos que se tramitan en SIUGJ se publican en el propio portal. El Juzgado Primero Laboral del Circuito de Sincelejo, por ejemplo, explica en su micrositio que desde el 15 de noviembre de 2023 publica en SIUGJ los estados de los procesos nativos del sistema, y que para verlos hay que entrar a Publicaciones y escribir el nombre del juzgado en el campo Despacho. Algunos juzgados replican además los estados en su micrositio o en el portal de Publicaciones Procesales."
+    },
+    {
+      "type": "paragraph",
+      "text": "Esto importa porque los términos corren desde la notificación por estado. Si un despacho tiene procesos en dos sistemas, hay que revisar los dos lugares: los estados de SIUGJ para los procesos nuevos y los del sistema anterior para los viejos."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Notificación electrónica: cuándo empiezan a correr los términos",
+      "href": "https://blog.wabog.com/notificacion-electronica-terminos-acuse-de-recibo/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo ver el expediente completo y radicar memoriales"
+    },
+    {
+      "type": "paragraph",
+      "text": "La consulta pública muestra lo que el despacho deja visible. Para ver todo el expediente o radicar memoriales hay que registrarse como usuario externo en SIUGJ. Según la guía de la Rama Judicial para usuarios externos, el acceso se pide desde el menú Trámites, en la opción Solicitud de Acceso al Proceso Judicial: se registra una nueva solicitud con el número del proceso, se adjunta el documento de solicitud y se envía al despacho."
+    },
+    {
+      "type": "paragraph",
+      "text": "Una vez el despacho concede el acceso, el proceso muestra las pestañas Documentos del Proceso, Audiencias y Actuaciones/Escritos. Los memoriales se cargan en esta última con la opción Registrar Nueva Actuación, y el sistema genera un acuse de registro que conviene guardar. Varios juzgados laborales advierten en sus autos que los memoriales de los procesos en SIUGJ deben radicarse por la plataforma y no por correo."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Antes de enviar un memorial por correo",
+      "text": "Revise si el proceso está en SIUGJ. Si lo está, el despacho puede exigir que el memorial se registre en la plataforma. Guarde siempre el acuse que genera el sistema."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Por qué su proceso no aparece en SIUGJ"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "El proceso empezó antes de que el despacho migrara: sigue en el sistema anterior y se consulta en la CPNU o en TYBA.",
+        "No es un proceso laboral o el despacho todavía no usa SIUGJ: búsquelo en la CPNU (o en SAMAI si es de lo contencioso administrativo).",
+        "El radicado tiene un dígito errado, guiones o espacios.",
+        "El nombre no coincide exactamente con el registrado: pruebe con el documento de identidad.",
+        "Es un proceso o un documento con reserva, que no se muestra en la consulta pública."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "También pasa lo contrario: un juzgado laboral de Bogotá advierte en su micrositio que algunos de sus procesos no aparecen en Justicia Siglo XXI y deben consultarse directamente en SIUGJ. Si no encuentra un proceso laboral reciente en la CPNU, revise SIUGJ antes de concluir que no hay movimiento. En la guía de seguimiento explicamos qué revisar en cada portal:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Seguimiento de procesos judiciales: guía por portal",
+      "href": "https://blog.wabog.com/seguimiento-de-procesos-judiciales/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Consulta de procesos SIUGJ sin entrar cada día"
+    },
+    {
+      "type": "paragraph",
+      "text": "Consultar un proceso en SIUGJ una vez es sencillo. Lo difícil es la rutina: revisar cada día hábil los procesos laborales en SIUGJ, los procesos viejos del mismo despacho en la CPNU, los administrativos en SAMAI y los estados de decenas de despachos. Con 50 o 100 procesos, esa revisión manual toma horas y aumenta el riesgo de que se pase un estado."
+    },
+    {
+      "type": "paragraph",
+      "text": "Por eso muchas firmas y casas de cobranza usan un software de vigilancia judicial. Según wabog.com, Wabog revisa todos los días, incluidos sábados y domingos, la Consulta de Procesos Nacional Unificada, Publicaciones Procesales, SAMAI y SIUGJ, y avisa por WhatsApp o por correo cuando un proceso tiene una actuación nueva, con un resumen del auto hecho con IA. Los procesos se registran con el radicado de 23 dígitos, solo se consulta información pública y hay una prueba gratis de 15 días."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Software de vigilancia judicial para abogados y firmas: SIUGJ, SAMAI y Rama Judicial",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si además lleva procesos ante la jurisdicción de lo contencioso administrativo, esta es la guía equivalente para SAMAI:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Cómo consultar un proceso en SAMAI paso a paso",
+      "href": "https://blog.wabog.com/consultar-proceso-samai/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Necesito usuario para consultar un proceso en SIUGJ?",
+          "answer": "No para la consulta pública: con el radicado, el nombre exacto de una parte o su documento puede ver el proceso y sus actuaciones. Para ver el expediente completo o radicar memoriales debe registrarse como usuario externo y pedir acceso al proceso."
+        },
+        {
+          "question": "¿Qué procesos están en SIUGJ?",
+          "answer": "Sobre todo procesos laborales nuevos en los despachos donde ya se implementó. Según el Acuerdo PCSJA23-12094, los procesos en curso terminan en el sistema en el que estaban, salvo que el despacho los migre."
+        },
+        {
+          "question": "¿Dónde veo los estados de un juzgado laboral en SIUGJ?",
+          "answer": "En la sección Publicaciones del portal de SIUGJ, escribiendo el nombre del despacho en el campo Despacho. Algunos juzgados los replican en su micrositio o en Publicaciones Procesales."
+        },
+        {
+          "question": "¿SIUGJ reemplaza la Consulta de Procesos Nacional Unificada?",
+          "answer": "Todavía no. SIUGJ se implementa por fases y hoy se concentra en la especialidad laboral; los demás procesos de la justicia ordinaria se siguen consultando en la CPNU y los administrativos en SAMAI."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/consejo-superior-de-la-judicatura/-/el-siugj-en-todas-las-jurisdicciones-y-especialidades-de-la-rama-judicial",
+      "title": "Consejo Superior de la Judicatura – El SIUGJ en todas las jurisdicciones y especialidades (Acuerdo PCSJA23-12094)"
+    },
+    {
+      "type": "embed",
+      "url": "https://portalhistorico.ramajudicial.gov.co/documents/36542516/108972402/PCSJA23-12094+MMBD.pdf/27b30323-811d-4432-a3bf-caf03a46df24",
+      "title": "Consejo Superior de la Judicatura – Acuerdo PCSJA23-12094 de 2023 (PDF)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/utdi/sistema-de-gesti%C3%B3n-procesal-laboral",
+      "title": "Rama Judicial – UTDI: SIUGJ, Sistema de Gestión Procesal Laboral"
+    },
+    {
+      "type": "embed",
+      "url": "https://x.com/judicaturacsj/status/2036951741095149926",
+      "title": "Consejo Superior de la Judicatura – SIUGJ habilitado en 633 despachos de 34 distritos (25-mar-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2452_2025.html",
+      "title": "Secretaría del Senado – Ley 2452 de 2025, Código Procesal del Trabajo y de la Seguridad Social"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/consejo-seccional-de-la-judicatura-de-risaralda/siugj",
+      "title": "Consejo Seccional de la Judicatura de Risaralda – SIUGJ en la especialidad laboral"
+    },
+    {
+      "type": "embed",
+      "url": "https://siugj.ramajudicial.gov.co/principalPortal/consultarProceso.php",
+      "title": "SIUGJ – Consultar procesos (portal oficial)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/juzgado-001-laboral-de-sincelejo/81",
+      "title": "Rama Judicial – Juzgado 1 Laboral de Sincelejo: estados en SIUGJ"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/juzgado-005-laboral-de-bogota/80",
+      "title": "Rama Judicial – Juzgado 5 Laboral de Bogotá: consulta de procesos en SIUGJ"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/2339481/155719914/Paso+a+paso+para+radicar+memoriales+y+solicitar+acceso+a+expediente+judicial+en+SIUGJ+como+usuario+externo.pdf/d18032a6-1ac5-5b15-f709-a650365dd6b4?t=1740604708434",
+      "title": "Rama Judicial – Paso a paso para radicar memoriales y solicitar acceso al expediente en SIUGJ (PDF)"
+    },
+    {
+      "type": "embed",
+      "url": "https://portalhistorico.ramajudicial.gov.co/documents/2210871/0/Circular-PCSJC19-7-Cumplimiento-del-C%C3%B3digo-%C3%9Anico-de-Radicaci%C3%B3n.pdf/36ff0668-5465-4660-a6fb-41500bc2784c",
+      "title": "Consejo Superior de la Judicatura – Circular PCSJC19-7, código único de radicación"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/vigilancia-judicial/",
+      "title": "Wabog – Software de vigilancia judicial (consultado el 29-nov-2026)"
+    }
+  ]
+}
