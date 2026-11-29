@@ -80,7 +80,7 @@
       "type": "list",
       "ordered": true,
       "items": [
-        "Entre a siugj.ramajudicial.gov.co y abra la opción de consulta de procesos (la página es siugj.ramajudicial.gov.co/principalPortal/consultarProceso.php).",
+        "Entre a siugj.ramajudicial.gov.co y abra la opción de consulta de procesos.",
         "Busque el proceso por el número de radicación de 23 dígitos (código único del proceso), por el nombre completo de una de las partes o por su documento de identidad. El nombre debe escribirse exacto, tal como está registrado.",
         "Abra el resultado para ver los datos del proceso, las actuaciones y los documentos que el despacho dejó visibles para el público.",
         "Para los estados, vaya a la sección Publicaciones del portal y escriba el nombre del despacho en el campo Despacho; ahí se publican los estados de los procesos que se tramitan en SIUGJ."
