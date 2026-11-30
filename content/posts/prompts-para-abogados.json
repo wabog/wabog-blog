@@ -1,0 +1,350 @@
+{
+  "slug": "prompts-para-abogados",
+  "title": "Prompts para abogados: 7 plantillas para litigar",
+  "date": "2026-11-30",
+  "tags": [
+    {
+      "slug": "ia-legal",
+      "name": "IA para abogados"
+    },
+    {
+      "slug": "legaltech",
+      "name": "LegalTech"
+    }
+  ],
+  "excerpt": "Prompts para abogados en Colombia: 7 plantillas para resumir autos, contar términos, buscar jurisprudencia y redactar recursos, y cómo verificar cada una.",
+  "coverImage": "/covers/prompts-para-abogados.webp",
+  "readingTime": 8,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "Un buen prompt para abogados tiene cinco partes: la tarea, el contexto del caso, el material pegado completo, el formato de la respuesta y una instrucción para que la IA cite el fragmento de donde sale cada dato o diga «no lo sé». Abajo hay 7 plantillas para litigar en Colombia (resumir un auto, contar un término, buscar jurisprudencia, redactar un recurso, escribirle al cliente, revisar un escrito y preparar una audiencia), cada una con cómo verificar el resultado. Antes de pegar nada, quite los datos del cliente: el secreto profesional sigue aplicando."
+    },
+    {
+      "type": "paragraph",
+      "text": "Los prompts para abogados que circulan en internet suelen ser frases sueltas: «resume esta sentencia», «redacta un contrato». Funcionan a medias, porque el asistente no sabe qué despacho dictó el auto, qué le interesa a usted ni qué tan seguro debe estar antes de afirmar algo. Esta guía reúne plantillas de prompts pensadas para el litigio en Colombia, sirven en ChatGPT, Claude o Gemini, y traen lo que casi nunca traen las listas: cómo comprobar la respuesta antes de usarla."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué hace que un prompt para abogados funcione"
+    },
+    {
+      "type": "paragraph",
+      "text": "La guía de buenas prácticas de Anthropic, la empresa que desarrolla Claude, propone tratar al modelo como un empleado brillante pero recién llegado, que no conoce sus normas ni su forma de trabajar: entre más precisa la instrucción, mejor el resultado. Su prueba es sencilla: si un colega sin contexto se confundiría con el prompt, la IA también. Llevado al trabajo de un despacho, eso se traduce en cinco partes."
+    },
+    {
+      "type": "image",
+      "src": "/images/prompts-para-abogados/partes-de-un-prompt.webp",
+      "alt": "Esquema de las cinco partes de un prompt para abogados: tarea, contexto del caso, material completo, formato de la respuesta y la instrucción de citar la fuente o decir no lo sé",
+      "caption": "Las cinco partes de un prompt que sirve para litigar."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Tarea: un verbo concreto y para qué lo necesita («resume este auto para decidir si hay que actuar esta semana»).",
+        "Contexto: tipo de proceso, a quién representa y en qué etapa va. Sin nombres reales.",
+        "Material: el texto completo del auto o del escrito, pegado entre marcas como <auto> y </auto>. La guía de Anthropic recomienda esas etiquetas para que el modelo distinga el documento de las instrucciones, y poner los textos largos antes de la pregunta.",
+        "Formato: tabla, lista o borrador, con extensión y tono.",
+        "Verificación: que cite entre comillas el fragmento de donde saca cada fecha o dato y que responda «no lo sé» cuando el texto no lo diga. Es la técnica que la misma guía da para reducir las respuestas inventadas."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Antes de pegar nada: qué datos quitar"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 74 de la Constitución dice que el secreto profesional es inviolable, y el numeral 9 del artículo 28 de la Ley 1123 de 2007 obliga al abogado a guardarlo incluso después de terminar el encargo. Lo que usted pega en un chat queda en los servidores del proveedor y se rige por sus condiciones. Además, la Ley 1581 de 2012 trata como datos sensibles, entre otros, los relativos a la salud y a la vida sexual, cuyo tratamiento solo procede en los casos que autoriza su artículo 6."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Regla práctica",
+      "text": "Reemplace nombres, cédulas, direcciones, correos y números de cuenta por etiquetas como [DEMANDANTE] o [CUENTA 1]. Si el documento tiene información de salud, de menores o de reserva legal, no lo pegue en una herramienta abierta; use una con condiciones de confidencialidad que usted haya revisado."
+    },
+    {
+      "type": "cta_pill",
+      "label": "IA en derecho: mitos y verdades sobre confidencialidad y ética",
+      "href": "https://blog.wabog.com/mitos-y-verdades-sobre-confidencialidad-y-uso-etico-de-la-inteligencia-artificial-en-derecho/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "7 plantillas de prompts para abogados"
+    },
+    {
+      "type": "paragraph",
+      "text": "Copie la plantilla, reemplace lo que está entre corchetes y pegue el texto donde se indica. Todas piden la fuente de cada dato, porque así la revisión le toma minutos y no una relectura completa."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "1. Resumir un auto y decir qué hay que hacer"
+    },
+    {
+      "type": "code",
+      "lang": "prompt",
+      "code": "Eres asistente de un abogado\nlitigante en Colombia. Represento\na [la parte demandada] en un\nproceso [ejecutivo] en [etapa].\n\n<auto>\n[pegue aquí el auto completo]\n</auto>\n\nResume el auto en máximo 5 puntos:\nqué decidió el juzgado, qué fecha\no término fija, qué debo hacer yo\ny qué pasa si no lo hago.\nPara cada fecha o término, copia\nentre comillas la frase exacta del\nauto. Si el auto no lo dice,\nescribe «no consta en el auto»."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cómo verificarlo: busque cada frase citada en el PDF. Si una cita no aparece tal cual, descarte ese punto del resumen."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "2. Contar un término procesal"
+    },
+    {
+      "type": "code",
+      "lang": "prompt",
+      "code": "Necesito contar un término.\nProvidencia: [auto que corre\ntraslado], notificada por estado\nel [fecha]. Término: [X] días.\nNorma que lo fija: [artículo].\n\nCuenta día por día en una tabla\n(fecha, ¿hábil?, día n.º) y dime\nla fecha de vencimiento.\nExcluye sábados, domingos y\nfestivos de Colombia y estos días\nde cierre: [vacancia, suspensión].\nSi te falta un dato para contar,\npregúntamelo antes de responder."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cómo verificarlo: el artículo 118 del Código General del Proceso dice que en los términos de días no se cuentan los de vacancia judicial ni aquellos en que el juzgado permanezca cerrado, y que si el vencimiento cae en día inhábil se extiende al primer día hábil siguiente. La IA no sabe si su juzgado cerró por un acuerdo de suspensión o por una falla, así que esos días se los tiene que dar usted. Revise la tabla contra el calendario y confirme la norma del término."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "3. Buscar jurisprudencia sin citas inventadas"
+    },
+    {
+      "type": "code",
+      "lang": "prompt",
+      "code": "Busco jurisprudencia de [la Corte\nSuprema, Sala Civil] sobre\n[tema concreto].\n\nPara cada providencia dame:\ncorporación, número, fecha y la\nregla que fija, en una línea.\nSolo incluye providencias que\npuedas identificar con número y\nfecha. Si no estás seguro de que\nuna exista, no la incluyas y dilo.\nNo inventes radicados ni citas."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cómo verificarlo: cada número se busca en la relatoría oficial antes de citarlo. En el Auto AC739-2026 la Sala de Casación Civil de la Corte Suprema sancionó a un abogado por citar textos legales y referencias jurisprudenciales que no existían, generadas con IA. El prompt reduce ese riesgo, pero no lo elimina."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Búsqueda de jurisprudencia con IA: cómo verificarla",
+      "href": "https://blog.wabog.com/busqueda-de-jurisprudencia-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "4. Borrador de un recurso o memorial"
+    },
+    {
+      "type": "code",
+      "lang": "prompt",
+      "code": "Redacta un borrador de [recurso de\nreposición] contra el auto que\npego abajo. Mi argumento central:\n[argumento en 2 o 3 líneas].\nNormas que quiero usar: [lista].\n\n<auto>\n[texto del auto]\n</auto>\n\nUsa solo las normas de mi lista.\nSi necesitas otra, márcala como\n[VERIFICAR: norma] sin citarla.\nTono formal, máximo 2 páginas."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cómo verificarlo: lea el borrador completo, revise cada marca [VERIFICAR] y confirme el término para presentar el recurso en la norma, no en la respuesta del chat."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "5. Explicarle al cliente una actuación"
+    },
+    {
+      "type": "code",
+      "lang": "prompt",
+      "code": "Escribe un correo corto para mi\ncliente, que no es abogado,\nexplicando qué significa esta\nactuación y qué sigue:\n[actuación copiada del portal].\nSin tecnicismos, máximo 120\npalabras, sin prometer resultados."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cómo verificarlo: compare el correo con la actuación original; el modelo puede confundir, por ejemplo, un traslado con una decisión de fondo."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "6. Revisar un escrito propio"
+    },
+    {
+      "type": "code",
+      "lang": "prompt",
+      "code": "Revisa la demanda que pego contra\nesta lista de requisitos:\n[requisitos de la norma aplicable].\nPara cada requisito di: cumple,\nno cumple o no se puede saber,\ny copia la parte del escrito que\nlo prueba. No reescribas el texto."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cómo verificarlo: la lista de requisitos la pone usted desde la norma (por ejemplo, el artículo 82 del CGP y la Ley 2213 de 2022); la IA solo coteja."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Ley 2213: requisitos de la demanda",
+      "href": "https://blog.wabog.com/ley-2213-requisitos-demanda/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "7. Preparar una audiencia"
+    },
+    {
+      "type": "code",
+      "lang": "prompt",
+      "code": "Con los documentos que pego, arma\nuna cronología de hechos en tabla\n(fecha, hecho, documento y página).\nLuego propón 10 preguntas para el\ntestigo [rol], marcando cuáles\ndependen de un hecho que no está\nprobado en los documentos."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cómo verificarlo: cada fila de la cronología debe tener documento y página; si no la tiene, no la use."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo revisar lo que responde la IA"
+    },
+    {
+      "type": "image",
+      "src": "/images/prompts-para-abogados/checklist-antes-de-usar.webp",
+      "alt": "Lista de verificación antes de usar una respuesta de IA en un proceso: cada dato tiene su cita, las providencias existen en la relatoría, el término cuadra con el calendario y no hay datos del cliente",
+      "caption": "Cuatro preguntas antes de usar una respuesta de IA en un proceso."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Tarea",
+        "Error típico de la IA",
+        "Cómo se detecta"
+      ],
+      "rows": [
+        [
+          "Resumir un auto",
+          "Mezcla fechas o atribuye una orden a la parte equivocada",
+          "Buscar en el PDF cada frase citada"
+        ],
+        [
+          "Contar un término",
+          "Ignora festivos, vacancia o cierres del juzgado",
+          "Contar en el calendario con los días de cierre"
+        ],
+        [
+          "Buscar jurisprudencia",
+          "Inventa números de providencia o citas",
+          "Buscar cada número en la relatoría"
+        ],
+        [
+          "Redactar un recurso",
+          "Cita normas que no aplican o que no existen",
+          "Revisar cada norma y cada marca [VERIFICAR]"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "La responsabilidad no cambia por usar IA. En la Sentencia T-323 de 2024 la Corte Constitucional revisó una tutela en la que el juez consultó ChatGPT y concluyó que la IA puede apoyar, pero no reemplazar, la decisión judicial. Para los servidores judiciales, el Consejo Superior de la Judicatura fijó lineamientos de uso responsable en el Acuerdo PCSJA24-12243 del 16 de diciembre de 2024. Son buenas referencias para el despacho, aunque no regulan directamente al abogado litigante."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Inteligencia artificial en procesos judiciales: reglas 2026",
+      "href": "https://blog.wabog.com/inteligencia-artificial-procesos-judiciales-reglas/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Lo que un prompt no resuelve: saber en qué va su proceso"
+    },
+    {
+      "type": "paragraph",
+      "text": "Todas estas plantillas parten de que usted ya tiene el auto. El trabajo previo, enterarse de que el juzgado publicó algo, descargarlo y pegarlo, sigue siendo manual. Ningún asistente de chat consulta la Rama Judicial por usted."
+    },
+    {
+      "type": "paragraph",
+      "text": "Esa es la parte que cubre una IA para abogados conectada a los procesos. Según wabog.com, Wabog revisa a diario la Rama Judicial, Publicaciones Procesales, SAMAI y SIUGJ, lee cada auto nuevo y le deja un resumen con el fragmento y la página de donde sale cada dato (la misma idea del prompt 1, pero automática), propone el término para que usted lo confirme y le avisa por WhatsApp o correo. Si prefiere seguir en ChatGPT o Claude, su conector MCP deja que el asistente consulte sus procesos, audiencias y tareas sin copiar y pegar. Tiene prueba de 15 días gratis."
+    },
+    {
+      "type": "cta_pill",
+      "label": "IA para abogados que lee sus autos y cita la fuente",
+      "href": "https://wabog.com/ia-para-abogados/"
+    },
+    {
+      "type": "cta_pill",
+      "label": "ChatGPT y Claude para abogados: conéctelos a sus procesos",
+      "href": "https://blog.wabog.com/chatgpt-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Cuál es el mejor prompt para abogados?",
+          "answer": "No hay uno solo. El que funciona dice la tarea, da el contexto del caso sin datos personales, incluye el texto completo, pide un formato concreto y exige citar el fragmento de cada dato o responder «no lo sé»."
+        },
+        {
+          "question": "¿Estos prompts sirven en ChatGPT, Claude y Gemini?",
+          "answer": "Sí. Son instrucciones en lenguaje natural; las etiquetas como <auto> ayudan a cualquier modelo a separar el documento de la instrucción."
+        },
+        {
+          "question": "¿Puedo pegar un expediente completo en ChatGPT?",
+          "answer": "Solo si quitó los datos de las partes y revisó las condiciones de privacidad de la herramienta. El deber de guardar el secreto profesional (Ley 1123 de 2007, artículo 28, numeral 9) sigue aplicando."
+        },
+        {
+          "question": "¿La IA puede calcular términos judiciales?",
+          "answer": "Puede hacer el conteo si usted le da la fecha de notificación, la norma y los días de cierre del juzgado. No conoce los acuerdos de suspensión ni el calendario de su despacho, así que el resultado se revisa siempre."
+        },
+        {
+          "question": "¿Qué hago si la IA me da una sentencia que no encuentro?",
+          "answer": "No la cite. Búsquela en la relatoría de la corporación con número y fecha; si no aparece, trátela como inexistente. Por citas así la Corte Suprema sancionó a un abogado en el Auto AC739-2026."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+      "title": "Anthropic – Prompting best practices: claridad, contexto, ejemplos y etiquetas XML (consultado el 30-nov-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+      "title": "Anthropic – Reduce hallucinations: permitir «no lo sé», citas textuales y verificación (consultado el 30-nov-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=22962",
+      "title": "Función Pública – Ley 1123 de 2007, Código Disciplinario del Abogado (artículo 28)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html",
+      "title": "Secretaría del Senado – Ley Estatutaria 1581 de 2012 (datos sensibles, artículos 5 y 6)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=48425",
+      "title": "Función Pública – Ley 1564 de 2012, Código General del Proceso (artículos 82 y 118)"
+    },
+    {
+      "type": "embed",
+      "url": "https://procesal.uexternado.edu.co/codigo-general/articulo-118-computo-de-terminos/",
+      "title": "Universidad Externado – Artículo 118 del CGP, cómputo de términos"
+    },
+    {
+      "type": "embed",
+      "url": "https://cortesuprema.gov.co/sala-civil-agraria-y-rural-sanciona-a-abogado-por-temeridad-procesal-al-citar-textos-legales-y-referencias-jurisprudenciales-apocrifas-generadas-por-la-ia/",
+      "title": "Corte Suprema – Sala Civil sanciona a abogado por citas apócrifas generadas por IA (Auto AC739-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/consejo-superior-de-la-judicatura/-/judicatura-presenta-abc-de-la-sentencia-de-la-corte-constitucional-sobre-uso-de-la-ia-generativa-en-la-administraci%C3%B3n-de-justicia",
+      "title": "Consejo Superior de la Judicatura – ABC de la Sentencia T-323 de 2024 de la Corte Constitucional"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/consejo-superior-de-la-judicatura/-/consejo-superior-de-la-judicatura-expidi%C3%B3-lineamientos-para-el-uso-responsable-y-seguro-de-la-ia-generativa-en-la-rama-judicial",
+      "title": "Consejo Superior de la Judicatura – Lineamientos para el uso de la IA generativa en la Rama Judicial (Acuerdo PCSJA24-12243)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/ia-para-abogados/",
+      "title": "Wabog – IA para abogados: fuentes que vigila, resúmenes con fuente y conector MCP (consultado el 30-nov-2026)"
+    }
+  ]
+}
