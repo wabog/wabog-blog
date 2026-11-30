@@ -23,7 +23,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Los prompts para abogados que circulan en internet suelen ser frases sueltas: «resume esta sentencia», «redacta un contrato». Funcionan a medias, porque el asistente no sabe qué despacho dictó el auto, qué le interesa a usted ni qué tan seguro debe estar antes de afirmar algo. Esta guía reúne plantillas de prompts pensadas para el litigio en Colombia, sirven en ChatGPT, Claude o Gemini, y traen lo que casi nunca traen las listas: cómo comprobar la respuesta antes de usarla."
+      "text": "Los prompts para abogados que circulan en internet suelen ser frases sueltas: «resume esta sentencia», «redacta un contrato». Funcionan a medias, porque el asistente no sabe qué despacho dictó el auto, qué le interesa a usted ni qué tan seguro debe estar antes de afirmar algo. Esta guía reúne plantillas de prompts pensadas para el litigio en Colombia, que sirven en ChatGPT, Claude o Gemini y traen lo que casi nunca traen las listas: cómo comprobar la respuesta antes de usarla."
     },
     {
       "type": "heading",
@@ -245,7 +245,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Todas estas plantillas parten de que usted ya tiene el auto. El trabajo previo, enterarse de que el juzgado publicó algo, descargarlo y pegarlo, sigue siendo manual. Ningún asistente de chat consulta la Rama Judicial por usted."
+      "text": "Todas estas plantillas parten de que usted ya tiene el auto. El trabajo previo, enterarse de que el juzgado publicó algo, descargarlo y pegarlo, sigue siendo manual. Un asistente de chat no se entera solo de lo que publica su juzgado."
     },
     {
       "type": "paragraph",
