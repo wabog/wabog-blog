@@ -1,0 +1,297 @@
+{
+  "slug": "cobro-juridico-con-ia",
+  "title": "Cobro jurídico con IA: qué automatizar y qué límites hay",
+  "date": "2026-12-02",
+  "tags": [
+    {
+      "slug": "ia-legal",
+      "name": "IA para abogados"
+    },
+    {
+      "slug": "legaltech",
+      "name": "LegalTech"
+    }
+  ],
+  "excerpt": "Cobro jurídico con IA en Colombia: qué automatizar en una cartera de procesos ejecutivos y qué límites ponen la Ley Dejen de Fregar y el Habeas Data.",
+  "coverImage": "/covers/cobro-juridico-con-ia.webp",
+  "readingTime": 7,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "El cobro jurídico con IA rinde más en la etapa judicial: vigilar cientos de procesos ejecutivos, leer cada auto, controlar términos y el desistimiento tácito, y preparar memoriales en serie que una persona revisa. El contacto con el deudor sigue la Ley 2300 de 2023 (canales autorizados, horarios, un contacto al día) y los datos, las leyes 1266 y 1581. En el Auto AC739-2026 la Corte Suprema multó a un abogado por citas inventadas con IA: todo escrito se verifica."
+    },
+    {
+      "type": "paragraph",
+      "text": "El cobro jurídico con IA ya es posible para casas de cobranza y despachos con cartera: los asistentes que resumen sentencias también leen autos de mandamiento de pago, ordenan una cartera por urgencia o redactan memoriales de impulso. La pregunta útil es en qué tareas usarla, con qué revisión humana y dentro de qué reglas. Esta guía separa lo que conviene automatizar de lo que la ley limita."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Dónde ayuda la IA en el cobro jurídico"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una cartera tiene dos frentes: el prejurídico, en el que se contacta al deudor, y el judicial, en el que cada obligación es un proceso ejecutivo con radicado, juzgado y términos. En el primero se trata con personas y sus datos; en el segundo, con expedientes públicos y plazos que no perdonan."
+    },
+    {
+      "type": "image",
+      "src": "/images/cobro-juridico-con-ia/que-automatizar.webp",
+      "alt": "Esquema del cobro jurídico con IA en tres niveles: automatizar la vigilancia, la lectura de autos y los términos; revisar siempre los memoriales en serie y la prioridad de cartera; no delegar el contacto con el deudor fuera de la ley ni las decisiones sin una persona",
+      "caption": "Qué automatizar, qué revisar y qué no delegar en una cartera de cobro."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "1. Vigilar la cartera de procesos ejecutivos"
+    },
+    {
+      "type": "paragraph",
+      "text": "Con cien o quinientos ejecutivos, revisar a diario los portales de la Rama Judicial radicado por radicado no es viable. Es la tarea más mecánica del cobro judicial y la que mejor se automatiza: el sistema detecta la actuación nueva (mandamiento de pago, medidas cautelares, auto que ordena seguir adelante la ejecución, traslado de la liquidación) y avisa solo cuando algo cambió."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "2. Leer los autos y proponer el siguiente paso"
+    },
+    {
+      "type": "paragraph",
+      "text": "Después del aviso hay que abrir el PDF y entender qué ordenó el juez. La IA resume el auto y propone la tarea (presentar la liquidación del crédito, pedir el remate, cumplir un requerimiento), siempre con el fragmento del auto de donde sale cada dato, para confirmarlo sin releer todo."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "3. Controlar términos y el desistimiento tácito"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 317 del Código General del Proceso termina el proceso si el expediente se queda quieto un año en primera instancia, o dos años si ya hay sentencia o auto que ordena seguir adelante la ejecución. En una cartera grande es donde más se pierde: ejecutivos ganados que nadie impulsa. Marcar los procesos sin movimiento antes de que venza el plazo vale más que cualquier borrador automático."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Desistimiento tácito: plazos y qué lo interrumpe",
+      "href": "https://blog.wabog.com/desistimiento-tacito/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "4. Borradores de memoriales en serie"
+    },
+    {
+      "type": "paragraph",
+      "text": "Solicitudes de embargo, liquidaciones del crédito y memoriales de impulso se parecen entre sí y la IA los prepara rápido. Pero un error en la plantilla se repite en cien expedientes: la IA redacta y una persona confirma partes, cifras, radicado y normas antes de radicar."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "5. Priorizar la cartera"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ordenar los procesos por etapa, cuantía o tiempo sin movimiento es útil y de bajo riesgo. Perfilar deudores o predecir quién va a pagar ya entra en las reglas de datos personales que se explican más abajo."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Límites del cobro con IA: la Ley Dejen de Fregar"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Ley 2300 de 2023 se aplica a todas las personas naturales y jurídicas que hacen gestión de cobranza, directamente, por terceros o por cesión de la obligación; la Corte Constitucional la declaró exequible en la Sentencia C-278 de 2024. La ley regula el contacto con el deudor sin distinguir entre un asesor y un mensaje automático, así que cada regla tiene que quedar programada en el chatbot o la campaña de WhatsApp."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Regla de la Ley 2300 de 2023",
+        "Qué exige a un sistema automático"
+      ],
+      "rows": [
+        [
+          "Solo los canales que el deudor autorizó (art. 2)",
+          "Cargar, por deudor, la prueba del canal autorizado y bloquear los demás"
+        ],
+        [
+          "Lunes a viernes de 7:00 a. m. a 7:00 p. m.; sábados de 8:00 a. m. a 3:00 p. m.; nunca domingos ni festivos (art. 3)",
+          "Bloquear envíos fuera de la franja y en festivos, aunque el sistema funcione 24 horas"
+        ],
+        [
+          "Un contacto al día y un solo canal por semana tras un contacto directo (art. 3)",
+          "Registrar cada contacto efectivo y frenar los demás canales esa semana"
+        ],
+        [
+          "Prohibido contactar a las referencias (art. 4)",
+          "Excluir las referencias de la base que usa la IA; dejar solo a los obligados"
+        ],
+        [
+          "Prohibido preguntar por qué no pagó (art. 7)",
+          "Revisar los guiones del chatbot: ir directo a las alternativas de pago"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Según el artículo 9, el incumplimiento lo sancionan la Superintendencia Financiera y la Superintendencia de Industria y Comercio, cada una en su competencia."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Ley Dejen de Fregar: cómo cobrar cartera sin sanciones",
+      "href": "https://blog.wabog.com/ley-dejen-de-fregar-cobranza/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Habeas Data y datos personales: qué cambia con la IA"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una cartera es una base de datos personales: nombres, cédulas, teléfonos, saldos y comportamiento de pago. La IA no crea un régimen nuevo, pero hace más visibles tres obligaciones que ya existían."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Autorización y finalidad (Ley 1581 de 2012): el tratamiento necesita autorización previa e informada del titular (artículo 9) y respetar los principios de finalidad, seguridad y confidencialidad (artículo 4). Subir la cartera a una herramienta de IA es un tratamiento más: revise si el proveedor entrena sus modelos con esos datos.",
+        "Comunicación previa al reporte negativo (Ley 1266 de 2008, reformada por la Ley 2157 de 2021): el dato negativo solo se reporta después de comunicarlo al titular y de dejar pasar 20 días calendario; si se reportó sin esa comunicación, debe retirarse. Si un sistema dispara reportes, ese paso tiene que estar en el flujo.",
+        "Lineamientos de la SIC: la Circular Externa 002 del 21 de agosto de 2024 pide que el tratamiento de datos en sistemas de IA sea idóneo, necesario, razonable y proporcional, que se evalúe su impacto en la privacidad y que, sin certeza sobre los daños posibles, el responsable se abstenga o adopte medidas preventivas."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Ojo con los modelos que perfilan deudores",
+      "text": "Los estándares iberoamericanos sobre datos personales e IA, aprobados por la Red Iberoamericana de Protección de Datos en noviembre de 2026, mencionan como especialmente sensibles las inferencias sobre la vulnerabilidad económica y advierten que refrendar lo que propone un sistema no es intervención humana. Un modelo que decide a quién demandar o a quién reportar necesita una persona que revise de verdad, con autoridad para apartarse del resultado."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Memoriales en serie: el riesgo del Auto AC739-2026"
+    },
+    {
+      "type": "paragraph",
+      "text": "En el Auto AC739-2026, la Sala de Casación Civil, Agraria y Rural de la Corte Suprema de Justicia sancionó por temeridad procesal a un abogado que presentó un recurso con transcripciones inexactas de normas y referencias a sentencias que no existen, al parecer generadas con IA, y le impuso una multa de 15 salarios mínimos. Las cortes no prohíben usar inteligencia artificial; sancionan no verificar lo que se radica."
+    },
+    {
+      "type": "paragraph",
+      "text": "En cobro jurídico ese riesgo se multiplica por el volumen. Ayudan tres reglas: plantillas aprobadas por un abogado, ninguna cita de jurisprudencia en un memorial en serie sin verificarla en la relatoría oficial y una revisión de partes, radicado y cifras antes de cada envío."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Prompts para abogados: 7 plantillas para litigar",
+      "href": "https://blog.wabog.com/prompts-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo encaja una IA para abogados en la etapa judicial"
+    },
+    {
+      "type": "paragraph",
+      "text": "La parte del cobro jurídico con IA con menos riesgo es la judicial, porque trabaja con información pública y no contacta a nadie. Según wabog.com, Wabog es una plataforma de IA para abogados, firmas y casas de cobranza: revisa a diario la Rama Judicial, Publicaciones Procesales, SAMAI y SIUGJ, resume cada auto nuevo con el fragmento y la página de donde sale cada dato y avisa por WhatsApp o correo. Los procesos se cargan con una plantilla de Excel de hasta 100 radicados por archivo y, para más de 100, el plan Enterprise cuesta desde $1.100 COP por proceso al mes."
+    },
+    {
+      "type": "cta_pill",
+      "label": "IA para abogados y casas de cobranza: conozca Wabog",
+      "href": "https://wabog.com/ia-para-abogados/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Wabog no contacta deudores ni hace gestión prejurídica: su terreno es el seguimiento de los procesos."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Software de vigilancia judicial para carteras de procesos",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Se puede usar IA para el cobro jurídico en Colombia?",
+          "answer": "Sí. Ninguna norma prohíbe usar inteligencia artificial en la cobranza o en los procesos ejecutivos. Lo que hay son límites: la Ley 2300 de 2023 para el contacto con el deudor, la Ley 1266 de 2008 y la Ley 1581 de 2012 para los datos, y el deber del abogado de verificar lo que radica."
+        },
+        {
+          "question": "¿Un chatbot de cobranza puede escribirle al deudor por WhatsApp un domingo?",
+          "answer": "No para cobrar. La Ley 2300 de 2023 permite el contacto de lunes a viernes de 7:00 a. m. a 7:00 p. m. y los sábados de 8:00 a. m. a 3:00 p. m., sin domingos ni festivos, y solo por canales que el deudor autorizó. La ley no distingue entre un asesor y un sistema automático."
+        },
+        {
+          "question": "¿Qué tareas del cobro jurídico conviene automatizar primero?",
+          "answer": "La vigilancia de los procesos ejecutivos, la lectura de los autos nuevos y el control de términos, en especial el desistimiento tácito del artículo 317 del CGP. Son tareas repetitivas, trabajan con información pública y evitan perder procesos por inactividad."
+        },
+        {
+          "question": "¿La IA puede redactar memoriales de cobro en serie?",
+          "answer": "Puede preparar borradores, pero un abogado debe revisar cada uno antes de radicarlo. En el Auto AC739-2026 la Corte Suprema multó a un abogado que citó sentencias inexistentes generadas, al parecer, con IA."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2024/C-278-24.htm",
+      "title": "Corte Constitucional – Sentencia C-278 de 2024 (exequibilidad de la Ley 2300 de 2023)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.asuntoslegales.com.co/analisis/manuel-serrano-rey-3340544/principales-cambios-ley-2300-de-2023-sobre-comunicaciones-comerciales-3748648",
+      "title": "Asuntos Legales – Principales cambios de la Ley 2300 de 2023 (canales, horarios y frecuencia)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.asuntoslegales.com.co/consultorio/derecho-a-la-intimidad-limites-a-la-cobranza-y-la-publicidad-3672923",
+      "title": "Asuntos Legales – Derecho a la intimidad: límites a la cobranza y la publicidad"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=173246",
+      "title": "Función Pública – Ley 2157 de 2021, que reforma la Ley 1266 de 2008 (comunicación previa al reporte negativo)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html",
+      "title": "Secretaría del Senado – Ley Estatutaria 1581 de 2012 (artículos 4 y 9)"
+    },
+    {
+      "type": "embed",
+      "url": "https://sedeelectronica.sic.gov.co/sites/default/files/normativa/Circular%20Externa%20No.%20002%20del%2021%20de%20agosto%20de%202024.pdf",
+      "title": "Superintendencia de Industria y Comercio – Circular Externa 002 del 21 de agosto de 2024 (datos personales en sistemas de IA)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.deloitte.com/latam/es/services/legal/perspectives/lineamientos-para-tratamiento-datos-en-sistemas-ia.html",
+      "title": "Deloitte – Lineamientos del tratamiento de datos personales en sistemas de IA (resumen de la Circular 002 de 2024)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.euskadi.eus/contenidos/noticia/ibr_20261112/es_def/Estandares-Iberoamericanos-sobre-uso-de-Datos-personales-en-Sistemas-IA.pdf",
+      "title": "RIPD – Estándares Iberoamericanos sobre el uso de datos personales en sistemas de IA (noviembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://cortesuprema.gov.co/sala-civil-agraria-y-rural-sanciona-a-abogado-por-temeridad-procesal-al-citar-textos-legales-y-referencias-jurisprudenciales-apocrifas-generadas-por-la-ia/",
+      "title": "Corte Suprema – Sala Civil sanciona a abogado por citas apócrifas generadas por IA (Auto AC739-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://leyes.co/codigo_general_del_proceso/317.htm",
+      "title": "Código General del Proceso – Artículo 317, desistimiento tácito"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/ia-para-abogados/",
+      "title": "Wabog – IA para abogados: fuentes que vigila, resúmenes con fuente, carga en Excel y precios (consultado el 2-dic-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://ayuda.wabog.com/primeros-pasos/como-agregar-procesos-en-lote/",
+      "title": "Centro de ayuda de Wabog – Cómo agregar varios procesos a la vez (hasta 100 por archivo)"
+    }
+  ]
+}
