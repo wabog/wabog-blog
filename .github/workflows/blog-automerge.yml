@@ -3,10 +3,11 @@ name: Blog automerge
 # si el PR toca únicamente contenido: artículos, portadas e imágenes. El agente pone la
 # etiqueta "blog-publicar" después de revisar la vista previa. Si algo falla, el PR queda
 # abierto con un comentario.
-# pull_request_target: la definición sale siempre de main (un PR no puede cambiar este
-# workflow). Solo ramas blog/ del mismo repo, nunca forks.
+# Usa pull_request y no pull_request_target: GitHub bloquea pull_request_target en repos
+# públicos. Solo corre en ramas blog/ del mismo repo (las crea quien ya puede escribir en
+# main); en un fork el token es de solo lectura y además lo excluye la condición del job.
 on:
-  pull_request_target:
+  pull_request:
     types: [labeled, synchronize]
 permissions:
   contents: write
