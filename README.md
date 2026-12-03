@@ -19,3 +19,4 @@ usa las compilaciones reales y Auth/DB locales, sin tráfico a destinos externos
 Desplegar primero la app compatible (PR #309). No requiere dependencias ni
 credenciales nuevas. Hosting existente en Cloudflare Pages; recepción de alerta
 real de IT no verificada. No fusionar/publicar sin autorización explícita.
+
