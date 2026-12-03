@@ -1,0 +1,297 @@
+{
+  "slug": "consultar-proceso-tyba",
+  "title": "Cómo consultar un proceso en TYBA paso a paso",
+  "date": "2026-12-01",
+  "tags": [
+    {
+      "slug": "vigilancia-judicial",
+      "name": "Vigilancia judicial"
+    }
+  ],
+  "excerpt": "Consulta de procesos TYBA (Justicia XXI Web): busque por código de 23 dígitos o por ciudadano, lea las actuaciones y descargue los autos del despacho.",
+  "coverImage": "/covers/consultar-proceso-tyba.webp",
+  "readingTime": 7,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "Para hacer la consulta de procesos en TYBA (Justicia XXI Web) entre a procesojudicial.ramajudicial.gov.co, abra la consulta de procesos y busque por el código del proceso de 23 dígitos (sin puntos ni espacios) o por ciudadano (documento o nombre de una parte). Resuelva el captcha, pulse Consultar, abra el proceso con la lupa y revise la pestaña de actuaciones, desde donde se descargan los documentos que el despacho cargó. TYBA solo muestra los procesos de los despachos que trabajan en ese sistema: si no aparece, búsquelo en la Consulta de Procesos Nacional Unificada."
+    },
+    {
+      "type": "paragraph",
+      "text": "La consulta de procesos TYBA es la forma de revisar, con documentos incluidos, los procesos de los juzgados y tribunales que trabajan en Justicia XXI Web. A diferencia de la Consulta de Procesos Nacional Unificada (CPNU), que muestra el registro de actuaciones, TYBA deja ver y descargar los autos y providencias escaneados por el despacho. Esta guía explica qué es TYBA, qué procesos están ahí, cómo hacer la consulta paso a paso y qué hacer cuando el proceso no aparece."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué es TYBA y qué procesos están ahí"
+    },
+    {
+      "type": "paragraph",
+      "text": "TYBA es el nombre con el que se conoce a Justicia XXI Web, la versión en línea del sistema de gestión judicial Justicia Siglo XXI. Las guías de la Rama Judicial lo presentan como una red integrada para la gestión de procesos judiciales en línea, y el Consejo Seccional de la Judicatura del Atlántico lo llama, en su micrositio, Sistema Justicia Siglo XXI Web (TYBA)."
+    },
+    {
+      "type": "paragraph",
+      "text": "No todos los despachos trabajan en TYBA. Las guías de los juzgados que lo usan indican que allí se consultan los procesos y sus soportes digitales, como la demanda, los memoriales y las providencias. Para los demás despachos, la Rama Judicial remite a la CPNU, que según la propia Rama refleja lo que cada despacho registra en sus sistemas de gestión, entre ellos Justicia XXI y TYBA. Por eso un mismo proceso puede verse en la CPNU con sus actuaciones y en TYBA con sus documentos."
+    },
+    {
+      "type": "paragraph",
+      "text": "TYBA convive además con los sistemas más nuevos. La Rama Judicial informó en 2022 el inicio de la migración de la jurisdicción de lo contencioso administrativo desde TYBA hacia SAMAI, y el Acuerdo PCSJA23-12094 de 2023 adoptó el SIUGJ para los procesos nuevos de los despachos donde se implementa, mientras los procesos en curso terminan en el sistema en el que estaban. En la práctica, un abogado puede tener procesos del mismo despacho en sistemas distintos."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dónde está el proceso",
+        "Dónde se consulta"
+      ],
+      "rows": [
+        [
+          "Despacho que trabaja en Justicia XXI Web",
+          "TYBA (actuaciones y documentos) y CPNU"
+        ],
+        [
+          "Juzgados y tribunales de la justicia ordinaria en general",
+          "Consulta de Procesos Nacional Unificada (CPNU)"
+        ],
+        [
+          "Proceso laboral nuevo en un despacho que ya usa SIUGJ",
+          "SIUGJ"
+        ],
+        [
+          "Consejo de Estado, tribunales y juzgados administrativos",
+          "SAMAI"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo hacer la consulta de procesos en TYBA paso a paso"
+    },
+    {
+      "type": "paragraph",
+      "text": "La consulta pública no exige usuario ni contraseña. Estos son los pasos, según las guías de consulta que publican la Rama Judicial y los despachos que trabajan en TYBA:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Entre a procesojudicial.ramajudicial.gov.co y abra la opción de consulta de procesos de Justicia XXI Web (también se llega desde ramajudicial.gov.co, en las consultas frecuentes).",
+        "Elija cómo buscar: por proceso, con el código de 23 dígitos, o por ciudadano, con el documento o el nombre de una de las partes.",
+        "Escriba el código de verificación (captcha) y pulse Consultar.",
+        "En el resultado, haga clic en la lupa para abrir el proceso y vaya a la pestaña de actuaciones.",
+        "Para leer un auto o una providencia, abra la actuación con la lupa y use la flecha de descarga del documento."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/images/consultar-proceso-tyba/consultar-proceso-tyba-4-pasos.webp",
+      "alt": "Esquema de cuatro pasos para consultar un proceso en TYBA (Justicia XXI Web): entrar a la consulta de procesos, elegir la búsqueda por código de 23 dígitos o por ciudadano, escribir el captcha y pulsar Consultar, y revisar las actuaciones con la lupa y la descarga del documento",
+      "caption": "Si el proceso no aparece en TYBA, búsquelo en la Consulta de Procesos Nacional Unificada."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Consulta por código del proceso"
+    },
+    {
+      "type": "paragraph",
+      "text": "El código del proceso es el radicado de 23 dígitos que fija el código único de radicación del Consejo Superior de la Judicatura (Circular PCSJC19-7): los primeros dígitos identifican el lugar, la corporación, la especialidad y el despacho; luego vienen el año (4 dígitos), el consecutivo del proceso (5 dígitos) y la instancia (2 dígitos). Las guías de TYBA piden escribirlo completo, sin puntos, comas, guiones ni espacios. Cópielo del auto admisorio o del acta de reparto: un dígito cambiado basta para que la consulta no devuelva nada."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Consulta por ciudadano"
+    },
+    {
+      "type": "paragraph",
+      "text": "La consulta por ciudadano sirve cuando no tiene el radicado. Según las guías de los despachos, se busca con el tipo y número de documento de una de las partes, o con su nombre o razón social, y el sistema devuelve todos los procesos en los que esa persona aparece en los despachos que trabajan en TYBA. Cuando encuentre el proceso, anote su código y úselo en adelante: es la búsqueda más precisa."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo leer las actuaciones y descargar los documentos"
+    },
+    {
+      "type": "paragraph",
+      "text": "La pestaña de actuaciones muestra, en orden cronológico, lo que el despacho ha registrado en el proceso: autos, providencias, constancias y demás. Cada actuación tiene una lupa que abre su detalle y, cuando el despacho cargó el archivo, la opción de descargarlo para leerlo, imprimirlo o guardarlo. Esa es la gran diferencia con la CPNU: en TYBA suele estar el documento completo, no solo la anotación."
+    },
+    {
+      "type": "paragraph",
+      "text": "Tenga en cuenta dos límites. Primero, TYBA muestra solo lo que el despacho cargó: si un auto no está escaneado, la actuación puede aparecer sin documento. Segundo, la consulta pública no muestra lo que tiene reserva; las guías de los juzgados mencionan, por ejemplo, las actuaciones reservadas de los procesos penales."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "La actuación no es la notificación",
+      "text": "Ver un auto en TYBA no reemplaza la revisión del estado. Los términos corren desde la notificación por estado, que los despachos publican en su micrositio o en el portal de Publicaciones Procesales de la Rama Judicial. Revise los dos lugares."
+    },
+    {
+      "type": "paragraph",
+      "text": "Los estados electrónicos se rigen por la Ley 2213 de 2022 y el Código General del Proceso. Si quiere entender cuándo empiezan a correr los términos en cada caso, lo explicamos aquí:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Notificación electrónica: cuándo empiezan a correr los términos",
+      "href": "https://blog.wabog.com/notificacion-electronica-terminos-acuse-de-recibo/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Por qué su proceso no aparece en TYBA"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "El despacho no trabaja en Justicia XXI Web: búsquelo en la CPNU.",
+        "Es un proceso de lo contencioso administrativo que ya se migró a SAMAI.",
+        "Es un proceso laboral nuevo de un despacho que ya usa SIUGJ.",
+        "El código tiene un dígito errado, puntos, guiones o espacios.",
+        "El nombre no coincide con el registrado: pruebe con el número de documento.",
+        "El proceso o la actuación tiene reserva y no se muestra en la consulta pública."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Si el proceso no aparece en ninguno de los portales, consulte al despacho por sus canales oficiales antes de concluir que no hay movimiento. En la guía de seguimiento explicamos qué revisar en cada portal:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Seguimiento de procesos judiciales: guía por portal",
+      "href": "https://blog.wabog.com/seguimiento-de-procesos-judiciales/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Consulta de procesos TYBA sin entrar cada día"
+    },
+    {
+      "type": "paragraph",
+      "text": "Consultar un proceso en TYBA una vez es fácil. Lo difícil es la rutina: con 50 o 100 procesos repartidos entre la CPNU, TYBA, SIUGJ y SAMAI, más los estados de cada despacho, la revisión manual toma horas cada día hábil y aumenta el riesgo de que se pase un término."
+    },
+    {
+      "type": "paragraph",
+      "text": "Por eso muchas firmas y casas de cobranza usan un software de vigilancia judicial. Según wabog.com, Wabog revisa todos los días, incluidos sábados y domingos, la Consulta de Procesos Nacional Unificada de la Rama Judicial, Publicaciones Procesales, SAMAI y SIUGJ, y avisa por WhatsApp o por correo cuando un proceso tiene una actuación nueva, con un resumen del auto hecho con IA. Los procesos se registran con el radicado de 23 dígitos, uno por uno o en lote, y se puede probar 15 días gratis. Wabog no menciona TYBA entre sus fuentes: los procesos de los despachos que trabajan en TYBA se siguen a través de la CPNU, donde la Rama Judicial refleja sus actuaciones."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Software de vigilancia judicial para abogados y firmas: vigilancia de procesos judiciales",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si también lleva procesos laborales o ante lo contencioso administrativo, estas son las guías equivalentes:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Cómo consultar un proceso en SIUGJ paso a paso",
+      "href": "https://blog.wabog.com/consultar-proceso-siugj/"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Cómo consultar un proceso en SAMAI paso a paso",
+      "href": "https://blog.wabog.com/consultar-proceso-samai/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Qué es TYBA en la Rama Judicial?",
+          "answer": "Es Justicia XXI Web, la versión en línea del sistema de gestión judicial Justicia Siglo XXI. Lo usan algunos despachos para tramitar los procesos y cargar sus documentos, que el público puede consultar."
+        },
+        {
+          "question": "¿Necesito usuario para consultar un proceso en TYBA?",
+          "answer": "No. La consulta pública se hace con el código del proceso de 23 dígitos o con los datos de una de las partes, más el captcha."
+        },
+        {
+          "question": "¿Cuál es la diferencia entre TYBA y la Consulta de Procesos Nacional Unificada?",
+          "answer": "TYBA solo muestra los procesos de los despachos que trabajan en Justicia XXI Web, pero permite descargar los documentos que el despacho cargó. La CPNU reúne las actuaciones que registran los despachos en sus sistemas, entre ellos Justicia XXI y TYBA."
+        },
+        {
+          "question": "¿Puedo consultar en TYBA por cédula?",
+          "answer": "Sí. La consulta por ciudadano permite buscar con el tipo y número de documento de una de las partes, o con su nombre o razón social, y devuelve los procesos en los que aparece en los despachos que trabajan en TYBA."
+        },
+        {
+          "question": "¿Los estados se ven en TYBA?",
+          "answer": "No los busque ahí. Los términos corren desde la notificación por estado, que los despachos publican en su micrositio o en el portal de Publicaciones Procesales de la Rama Judicial."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/36692987/0/GUIA+PARA+CONSULTA+DE+PROCESOS+EN+JUSTICIA+XXI+WEB.pdf/bce38932-f491-46b1-abcf-7dfa6989bbf3",
+      "title": "Rama Judicial – Guía para consulta de procesos en Justicia XXI Web (TYBA) (PDF)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/36691382/0/JUSTICIA+XXI+WEB-TYBA+GUIA+CONSULTA+DE+PROCESOS+Y.pdf/0334b965-f17d-47ae-8fea-b52ae647af38",
+      "title": "Rama Judicial – Justicia XXI Web-TYBA: red integrada para la gestión de procesos judiciales en línea (PDF)"
+    },
+    {
+      "type": "embed",
+      "url": "https://portalhistorico.ramajudicial.gov.co/documents/36546477/44509183/GU%C3%8DA+PARA+CONSULTA+DE+PROCESOS+TYBA.pdf/fa3b30b0-7856-4888-813b-1c3bf4db3337",
+      "title": "Rama Judicial – Guía para consulta de procesos en TYBA (consulta por ciudadano y procesos reservados)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/consejo-seccional-de-la-judicatura-del-atlantico/justicia-xxi-web-tyba-",
+      "title": "Rama Judicial – Consejo Seccional del Atlántico: Sistema Justicia Siglo XXI Web (TYBA)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/juzgado-01-promiscuo-municipal-de-santa-rosa-de-viterbo/93",
+      "title": "Rama Judicial – Juzgado 1 Promiscuo Municipal de Santa Rosa de Viterbo: consulta de procesos en TYBA"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/juzgado-09-administrativo-de-barranquilla/-/-como-consultar-procesos-en-tyba-",
+      "title": "Rama Judicial – Juzgado 9 Administrativo de Barranquilla: cómo consultar procesos en TYBA"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/pregunta-cpnu",
+      "title": "Rama Judicial – Preguntas sobre la Consulta de Procesos Nacional Unificada"
+    },
+    {
+      "type": "embed",
+      "url": "https://portalhistorico.ramajudicial.gov.co/documents/2210871/0/Circular-PCSJC19-7-Cumplimiento-del-C%C3%B3digo-%C3%9Anico-de-Radicaci%C3%B3n.pdf/36ff0668-5465-4660-a6fb-41500bc2784c",
+      "title": "Consejo Superior de la Judicatura – Circular PCSJC19-7, código único de radicación"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/10635722/0/Comunicado+001+de+2022+Implementacion+SAMAI.docx/eaaaf156-69f6-4471-928d-c2b386869acd",
+      "title": "Rama Judicial – Comunicado 001 de 2022: implementación de SAMAI y migración desde TYBA"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/consejo-superior-de-la-judicatura/-/el-siugj-en-todas-las-jurisdicciones-y-especialidades-de-la-rama-judicial",
+      "title": "Consejo Superior de la Judicatura – El SIUGJ en todas las jurisdicciones y especialidades (Acuerdo PCSJA23-12094)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/informacion-general/informes-para-acumulacion-procesal",
+      "title": "Rama Judicial – Portal de Publicaciones Procesales"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=187626",
+      "title": "Función Pública – Ley 2213 de 2022 (artículo 9, notificación por estado)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/vigilancia-judicial/",
+      "title": "Wabog – Software de vigilancia judicial (consultado el 1-dic-2026)"
+    }
+  ]
+}
