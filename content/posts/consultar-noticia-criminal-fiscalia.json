@@ -77,25 +77,41 @@
     {
       "type": "table",
       "headers": [
-        "La consulta muestra",
-        "La consulta no muestra"
+        "Dato",
+        "¿Aparece en la consulta?"
       ],
       "rows": [
         [
           "Estado del caso (activo o inactivo)",
-          "Documentos del expediente"
+          "Sí"
         ],
         [
           "Fiscal y despacho asignados",
-          "Nombres de denunciante e indiciado"
+          "Sí"
         ],
         [
           "Delitos relacionados",
-          "Actuaciones reservadas"
+          "Sí"
         ],
         [
-          "Lugar de los hechos y actuaciones",
-          "Casos con reserva, como los de menores de edad"
+          "Lugar de los hechos",
+          "Sí"
+        ],
+        [
+          "Actuaciones no reservadas",
+          "Sí"
+        ],
+        [
+          "Documentos del expediente",
+          "No"
+        ],
+        [
+          "Nombres de denunciante e indiciado",
+          "No"
+        ],
+        [
+          "Actuaciones reservadas y casos de menores",
+          "No"
         ]
       ]
     },
