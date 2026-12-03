@@ -1,0 +1,269 @@
+{
+  "slug": "consultar-noticia-criminal-fiscalia",
+  "title": "Consultar noticia criminal en la Fiscalía (SPOA) paso a paso",
+  "date": "2026-12-03",
+  "tags": [
+    {
+      "slug": "vigilancia-judicial",
+      "name": "Vigilancia judicial"
+    }
+  ],
+  "excerpt": "Cómo consultar una noticia criminal en la Fiscalía con el NUNC de 21 dígitos: qué muestra el SPOA, por qué no busca por cédula y cómo vigilar el caso.",
+  "coverImage": "/covers/consultar-noticia-criminal-fiscalia.webp",
+  "readingTime": 7,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "Para consultar una noticia criminal en la Fiscalía entre a fiscalia.gov.co, abra «Consulte su denuncia», escriba el Número Único de Noticia Criminal (NUNC) de 21 dígitos, marque el reCAPTCHA y haga clic en «Buscar». Verá el estado del caso, el despacho y el fiscal asignado, los delitos y las actuaciones que no son reservadas. La consulta no busca por cédula ni entrega documentos. Cuando el caso llega a un juez, aparece un radicado de 23 dígitos que se consulta en la Rama Judicial."
+    },
+    {
+      "type": "paragraph",
+      "text": "Consultar una noticia criminal en la Fiscalía es lo primero que hace un abogado penalista cuando recibe un caso que todavía está en indagación o investigación. Antes de que haya un juez, no hay proceso en la Consulta de Procesos de la Rama Judicial: la información está en el sistema de la Fiscalía, conocido como SPOA, y la única llave pública para verla es el número de la noticia criminal. Esta guía explica cómo hacer la consulta paso a paso, qué muestra y qué no, y cómo seguir el caso cuando pasa a un juzgado."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué es la noticia criminal y el número NUNC"
+    },
+    {
+      "type": "paragraph",
+      "text": "La noticia criminal es el registro con el que la Fiscalía General de la Nación abre una actuación por un posible delito, ya sea por una denuncia, una querella o un informe de policía judicial. Cada una recibe un Número Único de Noticia Criminal (NUNC) de 21 dígitos, que la propia Fiscalía pide tener a la mano para consultar el estado de una denuncia. Ese número se registra en el SPOA, el sistema de información que la Fiscalía usa para el sistema penal acusatorio, según su manual de usuario."
+    },
+    {
+      "type": "paragraph",
+      "text": "El NUNC aparece en la constancia de la denuncia. Si la denuncia se presentó en línea, ojo con una confusión frecuente: al terminar el formulario se recibe primero un número de incidente, que solo prueba que se llenó el formulario. La Alcaldía de Bogotá explica que ese número no reemplaza al NUNC, que llega por correo después de que la denuncia se revisa (habla de entre cinco y diez días). Hasta que no tenga los 21 dígitos, no podrá consultar el caso."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Número de incidente no es NUNC",
+      "text": "Si el número que tiene no da resultados en la consulta, revise que no sea el número de incidente de la denuncia virtual. Solo el NUNC de 21 dígitos sirve para consultar el caso."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo consultar una noticia criminal en la Fiscalía paso a paso"
+    },
+    {
+      "type": "paragraph",
+      "text": "La consulta es gratuita y no requiere usuario. Estos son los pasos que describe la Fiscalía en su guía para consultar el estado de una denuncia:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Entre a fiscalia.gov.co y abra la opción «Consulte su denuncia». También la encuentra en el menú Atención y servicios a la ciudadanía, dentro de Servicios y consultas, como «Consulte el estado de su denuncia».",
+        "Escriba el NUNC de 21 dígitos en el campo de búsqueda, sin espacios ni guiones.",
+        "Marque la casilla del reCAPTCHA y haga clic en «Buscar».",
+        "Revise la información del caso. Si la necesita para un memorial o para el cliente, la consulta permite descargar los datos en PDF."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/images/consultar-noticia-criminal-fiscalia/consultar-noticia-criminal-4-pasos.webp",
+      "alt": "Esquema de cuatro pasos para consultar una noticia criminal en la Fiscalía: entrar a fiscalia.gov.co y abrir Consulte su denuncia, escribir el NUNC de 21 dígitos, marcar el reCAPTCHA y buscar, y revisar el estado, el fiscal, los delitos y las actuaciones.",
+      "caption": "La consulta pública de la Fiscalía solo busca por el NUNC de 21 dígitos."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué muestra la consulta del SPOA y qué no"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según la Fiscalía, la consulta muestra el estado del caso (activo o inactivo), el departamento y el municipio de los hechos, el fiscal asignado y su despacho, los delitos relacionados y las actuaciones realizadas, salvo las que son reservadas. Para un abogado, los datos más útiles son tres: el estado, porque dice si la indagación sigue viva; el despacho, porque es a donde se dirigen las solicitudes, y las actuaciones, porque muestran si hubo movimiento desde la última vez."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "La consulta muestra",
+        "La consulta no muestra"
+      ],
+      "rows": [
+        [
+          "Estado del caso (activo o inactivo)",
+          "Documentos del expediente"
+        ],
+        [
+          "Fiscal y despacho asignados",
+          "Nombres de denunciante e indiciado"
+        ],
+        [
+          "Delitos relacionados",
+          "Actuaciones reservadas"
+        ],
+        [
+          "Lugar de los hechos y actuaciones",
+          "Casos con reserva, como los de menores de edad"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "La consulta pública no entrega documentos ni los nombres de las partes, y hay casos que no se pueden ver en absoluto, como los que involucran a menores de edad. Para conocer el contenido de la carpeta hay que acudir al despacho del fiscal como apoderado de la víctima o del indiciado."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "¿Se puede consultar una noticia criminal por cédula?"
+    },
+    {
+      "type": "paragraph",
+      "text": "No en la consulta pública. La herramienta de la Fiscalía solo busca por el NUNC; no permite buscar por número de cédula ni por nombre. Si su cliente no tiene el número, la vía es pedirlo en la unidad o el despacho donde se presentó la denuncia."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué significa que el caso esté inactivo o archivado"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un caso inactivo suele ser un caso archivado. El artículo 79 de la Ley 906 de 2004 permite a la Fiscalía archivar las diligencias cuando no hay motivos o circunstancias que permitan caracterizar el hecho como delito o indiquen su posible existencia, y prevé que la indagación se reanude si aparecen nuevos elementos probatorios, mientras no se haya extinguido la acción penal."
+    },
+    {
+      "type": "paragraph",
+      "text": "La Directiva 0002 de 2025 de la Fiscalía, que fija los lineamientos para las órdenes de archivo, insiste en que el archivo no hace tránsito a cosa juzgada ni extingue la acción penal, y que la indagación puede reanudarse de oficio o a solicitud de la víctima o del Ministerio Público. Por eso vale la pena seguir revisando un caso archivado: si aparece una actuación nueva, puede ser una reanudación."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cuando el caso llega a un juez: el radicado de 23 dígitos"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mientras el caso está en la Fiscalía se sigue con el NUNC. Cuando pasa a un juez, por ejemplo para una audiencia de control de garantías, de imputación o de acusación, el juzgado le asigna un radicado de 23 dígitos y las actuaciones judiciales se consultan en la Consulta de Procesos Nacional Unificada (CPNU) de la Rama Judicial, como cualquier otro proceso. En la práctica conviene vigilar los dos números: el de la Fiscalía y el del juzgado."
+    },
+    {
+      "type": "image",
+      "src": "/images/consultar-noticia-criminal-fiscalia/nunc-y-radicado.webp",
+      "alt": "Comparación entre el NUNC de 21 dígitos, que se consulta en fiscalia.gov.co durante la indagación y la investigación, y el radicado de 23 dígitos que asigna el juzgado penal y se consulta en la Consulta de Procesos Nacional Unificada.",
+      "caption": "Un mismo caso penal puede tener dos números que se consultan en lugares distintos."
+    },
+    {
+      "type": "paragraph",
+      "text": "Si quiere un panorama de dónde se consulta cada tipo de proceso (CPNU, SAMAI, SIUGJ y estados electrónicos), lo resumimos aquí:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Seguimiento de procesos judiciales: guía paso a paso por portal",
+      "href": "https://blog.wabog.com/seguimiento-de-procesos-judiciales/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un dato práctico para las próximas semanas: la vacancia judicial de fin de año suspende la mayoría de los despachos de la Rama, pero la Fiscalía sigue prestando servicio. Un caso en etapa de Fiscalía puede moverse entre el 20 de diciembre y el 10 de enero, así que no lo deje de revisar."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Vacancia judicial 2026-2027: quién sigue trabajando",
+      "href": "https://blog.wabog.com/vacancia-judicial-2026/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo vigilar una noticia criminal sin consultarla cada día"
+    },
+    {
+      "type": "paragraph",
+      "text": "Consultar un NUNC una vez toma un minuto. Lo difícil es hacerlo con regularidad: el portal no envía avisos, el reCAPTCHA impide automatizarlo con facilidad y, si lleva varios casos penales además de procesos civiles o laborales, termina revisando portales distintos todos los días."
+    },
+    {
+      "type": "paragraph",
+      "text": "Por eso muchas firmas usan un software de vigilancia judicial que incluya la Fiscalía. Según su centro de ayuda, Wabog vigila los casos de la Fiscalía con el número de la noticia criminal de 21 dígitos: los consulta una vez al día, hacia el mediodía, trae el estado, la etapa, la unidad, la seccional y los delitos, y avisa de cada actuación nueva por WhatsApp o por correo, como con los demás procesos. Si el caso llega a un juez, el radicado de 23 dígitos se agrega como un proceso aparte y se revisa en las fuentes de la Rama Judicial."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Vigilancia de procesos judiciales: Rama Judicial, SAMAI, SIUGJ y Fiscalía",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Cuántos dígitos tiene el número de noticia criminal?",
+          "answer": "El Número Único de Noticia Criminal (NUNC) tiene 21 dígitos. El radicado que asigna un juzgado cuando el caso llega a un juez tiene 23 dígitos y se consulta en la Rama Judicial, no en la Fiscalía."
+        },
+        {
+          "question": "¿Dónde se consulta una noticia criminal?",
+          "answer": "En fiscalia.gov.co, en la opción «Consulte su denuncia». Se escribe el NUNC, se marca el reCAPTCHA y se hace clic en «Buscar». La consulta es gratuita y no requiere usuario."
+        },
+        {
+          "question": "¿Puedo consultar una denuncia por cédula?",
+          "answer": "No en la consulta pública de la Fiscalía, que solo busca por el NUNC. Si no tiene el número, pídalo en la unidad o el despacho donde se presentó la denuncia."
+        },
+        {
+          "question": "Hice la denuncia en línea y mi número no aparece, ¿por qué?",
+          "answer": "Probablemente tiene el número de incidente, que solo prueba que llenó el formulario. El NUNC llega por correo después de que la denuncia se revisa, normalmente en unos días."
+        },
+        {
+          "question": "¿La consulta muestra los documentos del caso?",
+          "answer": "No. Muestra el estado, el fiscal asignado, los delitos y las actuaciones que no son reservadas. Los documentos y los nombres de las partes no aparecen; para verlos hay que acudir al despacho del fiscal."
+        },
+        {
+          "question": "¿Un caso archivado puede reabrirse?",
+          "answer": "Sí. Según el artículo 79 de la Ley 906 de 2004 y la Directiva 0002 de 2025 de la Fiscalía, el archivo no hace tránsito a cosa juzgada y la indagación puede reanudarse si aparecen nuevos elementos, mientras no se extinga la acción penal."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.fiscalia.gov.co/fiscalia-mas-cerca/paso-a-paso-para-consultar-el-estado-de-tu-denuncia/",
+      "title": "Fiscalía General de la Nación – Paso a paso para consultar el estado de tu denuncia"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.fiscalia.gov.co/portafolio-de-servicios/consulte-el-estado-de-su-denuncia/",
+      "title": "Fiscalía General de la Nación – Consulte el estado de su denuncia"
+    },
+    {
+      "type": "embed",
+      "url": "https://x.com/FiscaliaCol/status/1727766503309644026",
+      "title": "Fiscalía Colombia en X – Para consultar una denuncia, los 21 dígitos del NUNC"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.fiscalia.gov.co/colombia/wp-content/uploads/policiajudicial/DOCPJFISCALIA/Manual%20de%20Usuario%20SPOA.pdf",
+      "title": "Fiscalía General de la Nación – Manual de usuario del SPOA (PDF)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.fiscalia.gov.co/colombia/wp-content/uploads/DAUITA-2025.pdf",
+      "title": "Fiscalía General de la Nación – Canales de atención y módulo Consulte su Denuncia (PDF, 2025)"
+    },
+    {
+      "type": "embed",
+      "url": "https://bogota.gov.co/mi-ciudad/seguridad/le-explicamos-como-funciona-el-numero-de-denuncia-penal-en-bogota",
+      "title": "Alcaldía de Bogotá – El número de incidente no es igual al número de noticia criminal"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0906_2004.html",
+      "title": "Secretaría del Senado – Ley 906 de 2004, Código de Procedimiento Penal (artículo 79)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ambitojuridico.com/sites/default/files/2025-04/DIR-2-2025%20(3).pdf",
+      "title": "Fiscalía General de la Nación – Directiva 0002 de 2025, lineamientos para las órdenes de archivo (PDF)"
+    },
+    {
+      "type": "embed",
+      "url": "https://ayuda.wabog.com/procesos/procesos-de-fiscalia/",
+      "title": "Centro de ayuda de Wabog – ¿Wabog revisa casos de la Fiscalía? (consultado el 3-dic-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/vigilancia-judicial/",
+      "title": "Wabog – Software de vigilancia judicial (consultado el 3-dic-2026)"
+    }
+  ]
+}
