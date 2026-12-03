@@ -1,0 +1,66 @@
+name: Blog automerge
+# Publica los PRs del redactor del blog (wabog/wabog-seo) sin intervención humana, pero solo
+# si el PR toca únicamente contenido: artículos, portadas e imágenes. El agente pone la
+# etiqueta "blog-publicar" después de revisar la vista previa. Si algo falla, el PR queda
+# abierto con un comentario.
+# pull_request_target: la definición sale siempre de main (un PR no puede cambiar este
+# workflow). Solo ramas blog/ del mismo repo, nunca forks.
+on:
+  pull_request_target:
+    types: [labeled, synchronize]
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: blog-automerge-${{ github.event.pull_request.number }}
+jobs:
+  merge:
+    if: >-
+      startsWith(github.head_ref, 'blog/') &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      contains(github.event.pull_request.labels.*.name, 'blog-publicar')
+    runs-on: ubuntu-latest
+    env:
+      PR: ${{ github.event.pull_request.number }}
+      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - name: Solo contenido del blog
+        id: zona
+        env:
+          GH_TOKEN: ${{ github.token }}
+        # La lista de archivos sale de la API, no del código del PR.
+        run: |
+          gh api --paginate "repos/${{ github.repository }}/pulls/$PR/files" --jq '.[].filename' > archivos.txt
+          fuera=$(grep -v -E '^(content/posts/[a-z0-9-]+\.json|public/covers/[^/]+\.(webp|png|jpg)|public/images/[a-z0-9-]+/[^/]+\.(webp|png|jpg))$' archivos.txt || true)
+          if [ ! -s archivos.txt ] || [ -n "$fuera" ]; then
+            { echo "El PR toca archivos fuera del contenido del blog:"; echo "$fuera"; } | tee zona.txt
+            exit 1
+          fi
+          echo "OK: $(wc -l < archivos.txt) archivo(s), todos de contenido." | tee zona.txt
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Los artículos son JSON válido
+        run: |
+          for f in content/posts/*.json; do
+            node -e 'JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"))' "$f" || { echo "JSON inválido en $f"; exit 1; }
+          done
+      - run: npm test
+      - run: npm run build
+      - name: Merge
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh pr merge "$PR" --squash --match-head-commit "$HEAD_SHA" -R "${{ github.repository }}"
+      - name: Avisar si no se publicó
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          { echo "Blog automerge no publicó este PR."; echo; echo '```'; cat zona.txt 2>/dev/null || echo "Sin detalle de la comprobación de archivos."; echo '```'; echo; echo "Si la comprobación de archivos dio OK, falló el build o el merge: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"; } > body.md
+          gh pr comment "$PR" -R "${{ github.repository }}" -F body.md
