@@ -1,0 +1,307 @@
+{
+  "slug": "resumir-sentencias-con-ia",
+  "title": "Resumir sentencias con IA: cómo hacerlo y verificarlo",
+  "date": "2026-12-04",
+  "tags": [
+    {
+      "slug": "ia-legal",
+      "name": "IA para abogados"
+    },
+    {
+      "slug": "legaltech",
+      "name": "LegalTech"
+    }
+  ],
+  "excerpt": "Cómo resumir sentencias con IA, además de autos y expedientes: qué debe decir el resumen, errores típicos con fechas y términos y cómo verificar cada dato.",
+  "coverImage": "/covers/resumir-sentencias-con-ia.webp",
+  "readingTime": 7,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "Resumir sentencias con IA ahorra tiempo si el resumen dice qué se decidió, qué se ordenó, las fechas y los términos que se abren, y si cada dato viene con el fragmento y la página de donde sale. Los errores típicos son confundir la fecha del auto con la de la notificación, contar mal los términos y mezclar argumentos con la decisión. El cómputo de términos lo hace usted con el Código General del Proceso, y los datos del cliente no se pegan en cualquier chat (Ley 1581 de 2012)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Resumir sentencias con IA, y también autos y expedientes completos, es uno de los usos más comunes de la inteligencia artificial entre abogados. Un asistente lee en segundos un fallo de cuarenta páginas o el auto que el juzgado publicó en el estado de hoy. El problema no es la velocidad, sino la confianza: un resumen que se ve bien puede traer una fecha equivocada o un término mal contado. Esta guía explica qué debe tener un buen resumen, dónde suele fallar y cómo verificarlo antes de actuar."
+    },
+    {
+      "type": "paragraph",
+      "text": "La Corte Constitucional ya reconoció este uso. En la sentencia T-323 de 2024, según el resumen que publicó el Consejo Superior de la Judicatura, aceptó que las herramientas de IA generativa sirven para corregir y resumir textos, siempre que una persona verifique el resultado y la herramienta no reemplace el razonamiento de quien decide."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué debe decir el resumen de un auto o una sentencia"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un resumen jurídico no es una versión corta del documento: es la respuesta a la pregunta «¿qué tengo que hacer ahora?». Por eso conviene pedirle a la IA siempre la misma estructura, con cinco elementos."
+    },
+    {
+      "type": "image",
+      "src": "/images/resumir-sentencias-con-ia/que-debe-decir.webp",
+      "alt": "Lista de cinco elementos que debe tener el resumen de un auto: qué decidió (la parte resolutiva), qué ordenó y a quién, las fechas del auto, la notificación y la audiencia, los términos y recursos que se abren, y el fragmento y la página de donde sale cada dato",
+      "caption": "Los cinco elementos de un resumen útil de una providencia."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Qué decidió: lo que dice la parte resolutiva. Los argumentos de las partes y las consideraciones del despacho explican la decisión, pero no son la decisión.",
+        "Qué ordenó y a quién: requerimientos, cargas procesales, traslados, pruebas decretadas o medidas cautelares, con el sujeto obligado.",
+        "Fechas: la del auto, la de su notificación (por estado, electrónica o personal) y las de audiencias o diligencias que fije.",
+        "Términos y recursos: qué plazo se abre, de cuántos días y desde cuándo corre; si el auto lo indica, qué recursos proceden.",
+        "Fuente de cada dato: el fragmento textual y la página del PDF. Sin eso, el resumen no se puede comprobar sin releerlo todo."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Auto, sentencia o expediente: qué cambia"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Documento",
+        "Qué debe priorizar el resumen"
+      ],
+      "rows": [
+        [
+          "Auto de trámite",
+          "La orden concreta y el plazo: un traslado, un requerimiento, la fecha de una audiencia"
+        ],
+        [
+          "Auto interlocutorio",
+          "La decisión (admite, rechaza, decreta una medida, niega una prueba) y si admite recurso"
+        ],
+        [
+          "Sentencia",
+          "El sentido del fallo, las condenas u órdenes de la parte resolutiva y el problema jurídico que resolvió"
+        ],
+        [
+          "Expediente completo",
+          "Una línea de tiempo de actuaciones con fecha y folio, y lo que está pendiente hoy"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo resumir sentencias con IA paso a paso"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Use el documento completo. Entregue el PDF del auto o la sentencia, no un fragmento copiado. Si es un escaneo, revise que el texto se lea; un PDF sin reconocimiento de texto produce resúmenes incompletos.",
+        "Retire lo que no hace falta. Para resumir una decisión casi nunca se necesitan cédulas, direcciones o datos de salud del cliente (más abajo, por qué importa).",
+        "Pida una estructura fija con los cinco elementos anteriores, y que junto a cada dato cite la frase textual y la página.",
+        "Pida que diga «no consta» cuando un dato no aparezca en el documento, en vez de deducirlo.",
+        "Prohíba agregar normas o jurisprudencia que no estén en el texto. Un resumen describe lo que dice la providencia; no la complementa.",
+        "Verifique contra el original y calcule usted los términos."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Si quiere instrucciones listas para copiar (resumen de auto, línea de tiempo de expediente, borrador de recurso), están en nuestra guía de prompts:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Prompts para abogados: 7 plantillas para litigar",
+      "href": "https://blog.wabog.com/prompts-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo verificar el resumen en dos minutos"
+    },
+    {
+      "type": "paragraph",
+      "text": "La verificación no exige releer todo el documento. Basta con tomar cada dato que lo lleva a actuar (una fecha, una orden, un plazo) y comprobar que está en el texto."
+    },
+    {
+      "type": "image",
+      "src": "/images/resumir-sentencias-con-ia/como-verificar.webp",
+      "alt": "Cuatro pasos para verificar un resumen hecho con IA: tomar el dato, leer el fragmento exacto del auto, buscarlo en la página del PDF original y confirmarlo; si no está en el texto, no va",
+      "caption": "Cada dato del resumen se comprueba contra el fragmento y la página del original."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "La regla de oro",
+      "text": "Si una fecha, una orden o una cita no aparece en el documento, no va en el resumen ni en el memorial. En el Auto AC739-2026 la Sala de Casación Civil, Agraria y Rural de la Corte Suprema multó con 15 salarios mínimos a un abogado por citar normas transcritas de forma inexacta y sentencias inexistentes, al parecer generadas con IA. El reproche fue la falta de verificación, no el uso de la herramienta."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Errores típicos de un resumen hecho con IA"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "1. Confundir fechas"
+    },
+    {
+      "type": "paragraph",
+      "text": "La fecha en que se profirió el auto no es la fecha en que se notificó, y los términos se cuentan desde la notificación. La IA tiende a tomar la primera fecha que encuentra en el encabezado. Pida las dos por separado y confirme la notificación en el estado o en el portal del despacho."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "2. Contar mal los términos"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un modelo de lenguaje no lleva un calendario judicial. El artículo 118 del Código General del Proceso dice que el término concedido fuera de audiencia corre desde el día siguiente al de la notificación de la providencia, y que en los términos de días no se cuentan la vacancia judicial ni los días en que el juzgado permanezca cerrado. Según el artículo 302, las providencias dictadas fuera de audiencia quedan ejecutoriadas tres días después de notificadas, si no se interponen los recursos procedentes. En la notificación personal por mensaje de datos, el artículo 8 de la Ley 2213 de 2022 la entiende hecha dos días hábiles después del envío. Son reglas que la IA puede citar, pero no aplicar a su caso sin errores: el vencimiento lo calcula usted."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "3. Tomar los argumentos por la decisión"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las providencias transcriben lo que pidió cada parte antes de resolver. Un resumen descuidado puede presentar la pretensión del demandante como si fuera la orden del juez. Por eso el primer elemento del resumen debe salir siempre de la parte resolutiva."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "4. Agregar citas que no están"
+    },
+    {
+      "type": "paragraph",
+      "text": "Al resumir, algunos asistentes «enriquecen» el texto con sentencias o artículos relacionados. Si el resumen va a terminar en un memorial, cada cita tiene que estar en el documento original o haber sido verificada en la relatoría oficial. Para buscar precedentes (otra tarea distinta a resumir), vea esta guía:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Búsqueda de jurisprudencia con IA: cómo verificarla",
+      "href": "https://blog.wabog.com/busqueda-de-jurisprudencia-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "5. Mezclar radicados y partes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cuando se resumen varios autos en la misma conversación, el modelo puede trasladar el nombre de una parte o un radicado de un documento a otro. Trabaje un proceso por conversación y confirme siempre el radicado de 23 dígitos."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Datos de clientes: qué no pegar en un chat de IA"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un expediente trae datos personales, y a veces datos sensibles. La Ley 1581 de 2012 exige tratarlos con seguridad y confidencialidad (artículo 4) y protege de forma especial los datos sensibles, como los de salud (artículo 5). Entregar un expediente a una herramienta de IA es un tratamiento más de esos datos: revise si el proveedor guarda las conversaciones o las usa para entrenar sus modelos, y prefiera las versiones empresariales que lo excluyen."
+    },
+    {
+      "type": "paragraph",
+      "text": "La Superintendencia de Industria y Comercio, en la Circular Externa 002 de 2024, pidió que el tratamiento de datos personales en sistemas de IA sea idóneo, necesario, razonable y proporcional. Para resumir una providencia rara vez hace falta más que el texto de la decisión: deje por fuera lo demás. Y si el expediente tiene reserva legal, no lo suba a herramientas que no controla."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cuándo conviene que el resumen llegue solo"
+    },
+    {
+      "type": "paragraph",
+      "text": "Copiar un PDF a un chat funciona con un proceso. Con cincuenta o quinientos, el cuello de botella no es leer el auto, sino enterarse de que salió: revisar cada radicado en los portales, descargar el documento y luego pedir el resumen."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ahí sirven las herramientas de IA conectadas a sus procesos. Según su página de IA para abogados (consultada el 4 de diciembre de 2026), los agentes de Wabog revisan a diario los procesos en la Rama Judicial, Publicaciones Procesales, SAMAI, SIUGJ y los casos de la Fiscalía, leen cada auto nuevo y dejan un resumen estructurado con el fragmento exacto y la página de donde sale cada dato. Proponen el término o la audiencia, usted lo confirma y el aviso llega por WhatsApp o correo. Tiene 15 días de prueba gratis."
+    },
+    {
+      "type": "cta_pill",
+      "label": "IA para abogados: cada auto resumido con su fuente",
+      "href": "https://wabog.com/ia-para-abogados/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si ya trabaja con ChatGPT o Claude, también puede conectarlos a sus procesos para pedir resúmenes sin copiar y pegar:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "ChatGPT y Claude para abogados: conéctelos a sus procesos",
+      "href": "https://blog.wabog.com/chatgpt-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Puedo resumir sentencias con ChatGPT u otra IA general?",
+          "answer": "Sí, si le entrega el texto completo, le pide una estructura fija con la fuente de cada dato y verifica el resultado contra el original. No le pida que resuma una sentencia que no le dio: puede inventar el contenido."
+        },
+        {
+          "question": "¿La IA puede calcular el vencimiento de un término?",
+          "answer": "Puede proponerlo, pero no tiene el calendario de su juzgado (vacancia, cierres, suspensiones de términos). El artículo 118 del Código General del Proceso fija cómo se cuentan los términos; el cálculo final lo hace y lo firma el abogado."
+        },
+        {
+          "question": "¿Es legal subir un expediente con datos del cliente a una herramienta de IA?",
+          "answer": "Es un tratamiento de datos personales sujeto a la Ley 1581 de 2012. Use herramientas que no entrenen con sus datos, suba solo lo necesario y tenga especial cuidado con los datos sensibles y los expedientes con reserva."
+        },
+        {
+          "question": "¿Los jueces pueden usar IA para resumir?",
+          "answer": "Sí. En la sentencia T-323 de 2024 la Corte Constitucional aceptó la IA generativa como apoyo para tareas como resumir textos, sin que reemplace el razonamiento del juez, y el Consejo Superior de la Judicatura fijó lineamientos para la Rama Judicial en el Acuerdo PCSJA24-12243."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2024/T-323-24.htm",
+      "title": "Corte Constitucional – Sentencia T-323 de 2024 (uso de IA generativa en un proceso de tutela)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/consejo-superior-de-la-judicatura/-/judicatura-presenta-abc-de-la-sentencia-de-la-corte-constitucional-sobre-uso-de-la-ia-generativa-en-la-administraci%C3%B3n-de-justicia",
+      "title": "Consejo Superior de la Judicatura – ABC de la sentencia T-323 de 2024 sobre IA generativa"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/consejo-superior-de-la-judicatura/-/consejo-superior-de-la-judicatura-expidi%C3%B3-lineamientos-para-el-uso-responsable-y-seguro-de-la-ia-generativa-en-la-rama-judicial",
+      "title": "Consejo Superior de la Judicatura – Lineamientos para el uso de la IA generativa en la Rama Judicial (Acuerdo PCSJA24-12243)"
+    },
+    {
+      "type": "embed",
+      "url": "https://cortesuprema.gov.co/sala-civil-agraria-y-rural-sanciona-a-abogado-por-temeridad-procesal-al-citar-textos-legales-y-referencias-jurisprudenciales-apocrifas-generadas-por-la-ia/",
+      "title": "Corte Suprema – Sala Civil sanciona a abogado por citas apócrifas generadas por IA (Auto AC739-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012.html",
+      "title": "Secretaría del Senado – Código General del Proceso, Ley 1564 de 2012 (arts. 118 y 302)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2213_2022.html",
+      "title": "Secretaría del Senado – Ley 2213 de 2022 (art. 8, notificación personal por mensaje de datos)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html",
+      "title": "Secretaría del Senado – Ley Estatutaria 1581 de 2012 (arts. 4 y 5)"
+    },
+    {
+      "type": "embed",
+      "url": "https://sedeelectronica.sic.gov.co/sites/default/files/normativa/Circular%20Externa%20No.%20002%20del%2021%20de%20agosto%20de%202024.pdf",
+      "title": "Superintendencia de Industria y Comercio – Circular Externa 002 de 2024 (datos personales en sistemas de IA)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/ia-para-abogados/",
+      "title": "Wabog – IA para abogados: resúmenes de autos con fragmento y página, fuentes que vigila y prueba (consultado el 4-dic-2026)"
+    }
+  ]
+}
