@@ -1,0 +1,270 @@
+{
+  "slug": "consulta-de-procesos-nacional-unificada",
+  "title": "Consulta de Procesos Nacional Unificada (CPNU) paso a paso",
+  "date": "2026-12-05",
+  "tags": [
+    {
+      "slug": "vigilancia-judicial",
+      "name": "Vigilancia judicial"
+    }
+  ],
+  "excerpt": "Consulta de Procesos Nacional Unificada (CPNU): busque por radicado o nombre, lea las actuaciones y sepa por qué un proceso no aparece y cómo vigilarlo.",
+  "coverImage": "/covers/consulta-de-procesos-nacional-unificada.webp",
+  "readingTime": 7,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "La Consulta de Procesos Nacional Unificada (CPNU) está en consultaprocesos.ramajudicial.gov.co y es gratuita. Permite buscar un proceso por número de radicación de 23 dígitos, por nombre o razón social de una parte, por juez y clase de proceso, o construyendo el radicado con los datos del despacho. Si el proceso tiene más de 30 días, marque «Todos los procesos». Lo que muestra es lo que registra cada despacho: si no aparece, revise el radicado y si el proceso está en SAMAI, SIUGJ o TYBA."
+    },
+    {
+      "type": "paragraph",
+      "text": "La Consulta de Procesos Nacional Unificada (CPNU) es el buscador de la Rama Judicial para revisar el estado de los procesos de los juzgados y tribunales de todo el país. Es la primera parada para la mayoría de procesos de la justicia ordinaria: civiles, de familia, laborales y demás que tienen radicado de 23 dígitos. Esta guía explica cómo hacer la consulta por radicado y por nombre, cómo leer el resultado, por qué a veces un proceso no aparece y cómo dejar de revisarlo a mano cada día."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué es la Consulta de Procesos Nacional Unificada"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según la Rama Judicial, la CPNU permite consultar los procesos de los despachos de todo el país que usan los sistemas de gestión Justicia XXI y Justicia XXI Web (TYBA). No es un expediente: es un reflejo de lo que cada despacho registra en su sistema. Por eso la información la alimentan los propios juzgados, y la Rama Judicial indica que las solicitudes sobre los datos de un proceso, como pedir que se oculte información personal, se dirigen al despacho que lo tramita y no al portal."
+    },
+    {
+      "type": "paragraph",
+      "text": "La consulta es pública y no exige usuario ni contraseña. Se entra por consultaprocesos.ramajudicial.gov.co o desde el portal de la Rama Judicial, en la sección de consulta de procesos."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Opción de búsqueda",
+        "Cuándo usarla"
+      ],
+      "rows": [
+        [
+          "Número de radicación",
+          "Tiene el radicado de 23 dígitos: es la búsqueda más precisa"
+        ],
+        [
+          "Nombre o razón social",
+          "No tiene el radicado y conoce a una de las partes"
+        ],
+        [
+          "Juez o magistrado y clase de proceso",
+          "Sabe el despacho y el tipo de proceso"
+        ],
+        [
+          "Construir el número",
+          "Conoce los datos del despacho, el año y el consecutivo"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo hacer la consulta de procesos nacional unificada paso a paso"
+    },
+    {
+      "type": "paragraph",
+      "text": "Estos son los pasos según la Rama Judicial, el micrositio de un juzgado civil municipal de Cali y el instructivo de consulta de la Universidad de Manizales:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Entre a consultaprocesos.ramajudicial.gov.co y elija la opción de búsqueda: por número de radicación o por nombre o razón social.",
+        "Elija el alcance de la consulta. «Procesos con actuaciones recientes (últimos 30 días)» es más rápida; «Todos los procesos» es la consulta completa, más lenta. Si el proceso se radicó hace más de 30 días o no tuvo movimiento reciente, use la segunda: con la primera puede no aparecer.",
+        "Escriba los 23 dígitos del radicado, sin puntos, guiones ni espacios, y pulse Consultar.",
+        "En el resultado, haga clic en el número del proceso para abrir el detalle.",
+        "Revise los datos del proceso, los sujetos procesales y, sobre todo, la lista de actuaciones."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/images/consulta-de-procesos-nacional-unificada/cpnu-4-pasos.webp",
+      "alt": "Esquema de cuatro pasos para consultar un proceso en la Consulta de Procesos Nacional Unificada: elegir la búsqueda por radicado o por nombre de una parte, marcar Todos los procesos si tiene más de 30 días, abrir el proceso para ver datos y sujetos procesales, y revisar las actuaciones con su fecha, anotación y términos",
+      "caption": "Si el proceso no aparece en la CPNU, revise si está en SAMAI, SIUGJ o TYBA."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Consulta por número de radicación"
+    },
+    {
+      "type": "paragraph",
+      "text": "El radicado es el código único de 23 dígitos que fija el Consejo Superior de la Judicatura (Circular PCSJC19-7). Los primeros dígitos identifican el lugar, la corporación, la especialidad y el despacho; después vienen el año, el consecutivo del proceso y la instancia. Cópielo del auto admisorio o del acta de reparto: un solo dígito cambiado basta para que la consulta no devuelva nada. Si el proceso pasó a otra instancia, revise los dos últimos dígitos, que la identifican."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Consulta por nombre o razón social"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si no tiene el radicado, busque por el nombre de una de las partes. El micrositio del Juzgado 33 Civil Municipal de Cali explica que, cuando la persona tiene varios procesos o la demanda lleva más de 30 días radicada, conviene elegir la consulta completa. Escriba el nombre como figura en el proceso (persona natural o jurídica) y tenga en cuenta que pueden salir homónimos: confirme el despacho y las partes antes de dar por bueno un resultado, y anote el radicado para usarlo en adelante. La CPNU no ofrece una búsqueda pública por número de cédula o NIT."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo leer el resultado de la CPNU"
+    },
+    {
+      "type": "paragraph",
+      "text": "Al abrir el proceso, la consulta organiza la información en secciones. En los datos del proceso aparecen la fecha de radicación, el despacho, el ponente, el tipo y la clase de proceso y la ubicación del expediente. En los sujetos procesales, las partes. La sección más útil es la de actuaciones: cada fila trae la fecha de la actuación, su nombre (por ejemplo, auto que admite la demanda o fija fecha de audiencia), una anotación y, cuando aplica, la fecha en que empieza y termina un término, además de la fecha de registro."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "La actuación no es la notificación",
+      "text": "Ver una actuación en la CPNU no reemplaza la revisión del estado. Los términos corren desde la notificación por estado, que los despachos publican en su micrositio o en el portal de Publicaciones Procesales. Y la anotación es un resumen del despacho: para conocer la decisión hay que leer el auto."
+    },
+    {
+      "type": "paragraph",
+      "text": "Si quiere entender cuándo empiezan a correr los términos después de una notificación electrónica, lo explicamos aquí:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Notificación electrónica: cuándo empiezan a correr los términos",
+      "href": "https://blog.wabog.com/notificacion-electronica-terminos-acuse-de-recibo/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Por qué su proceso no aparece en la Consulta de Procesos"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Buscó en «actuaciones recientes» y el proceso no tuvo movimiento en los últimos 30 días: repita la búsqueda con «Todos los procesos».",
+        "El radicado tiene un dígito errado, puntos, guiones o espacios, o cambió la instancia.",
+        "Es un proceso de lo contencioso administrativo: se consulta en SAMAI.",
+        "Es un proceso nuevo de un despacho que ya trabaja en SIUGJ: algunos juzgados advierten que esos procesos solo se ven allí.",
+        "El despacho no ha registrado la actuación: la CPNU solo refleja lo que el juzgado carga en su sistema.",
+        "El proceso o los datos tienen reserva, o el despacho ocultó información personal.",
+        "Es una investigación penal en etapa de Fiscalía: se consulta con la noticia criminal en el SPOA."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Cada portal tiene su guía. Si el proceso no está en la CPNU, estas son las alternativas:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Cómo consultar un proceso en SAMAI paso a paso",
+      "href": "https://blog.wabog.com/consultar-proceso-samai/"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Cómo consultar un proceso en SIUGJ paso a paso",
+      "href": "https://blog.wabog.com/consultar-proceso-siugj/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si el despacho trabaja en TYBA (Justicia XXI Web), además de las actuaciones podrá descargar los documentos que el juzgado cargó; lo explicamos en la guía de TYBA. Y para una visión de conjunto de todos los portales, está la guía de seguimiento de procesos judiciales."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Seguimiento de procesos judiciales: guía por portal",
+      "href": "https://blog.wabog.com/seguimiento-de-procesos-judiciales/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo vigilar un proceso de la CPNU sin entrar cada día"
+    },
+    {
+      "type": "paragraph",
+      "text": "Consultar un proceso una vez toma un minuto. El problema es la rutina: con 50 o 100 procesos, entrar cada día hábil a la CPNU radicado por radicado, y luego a SAMAI, SIUGJ y los estados de cada despacho, se vuelve una jornada de trabajo y aumenta el riesgo de que se pase un término."
+    },
+    {
+      "type": "paragraph",
+      "text": "Por eso muchas firmas y casas de cobranza usan un software de vigilancia de procesos judiciales. Según wabog.com, Wabog revisa todos los días, incluidos sábados, domingos y la vacancia judicial, la Consulta de Procesos Nacional Unificada, Publicaciones Procesales, SAMAI, SIUGJ, TYBA y los casos de la Fiscalía, y avisa por WhatsApp o por correo cuando un proceso tiene una actuación nueva, con un resumen del auto hecho con IA. Los procesos se registran con el radicado de 23 dígitos, uno por uno o en lote con una plantilla de Excel, solo consulta información pública y se puede probar 15 días gratis."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Vigilancia de procesos judiciales: software de vigilancia judicial para abogados y firmas",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Qué es la CPNU de la Rama Judicial?",
+          "answer": "Es la Consulta de Procesos Nacional Unificada, el buscador público de la Rama Judicial para revisar los procesos y las actuaciones que registran los despachos de todo el país en sus sistemas de gestión, como Justicia XXI y TYBA."
+        },
+        {
+          "question": "¿Cómo consulto un proceso en la CPNU sin el radicado?",
+          "answer": "Use la búsqueda por nombre o razón social de una de las partes y marque «Todos los procesos». Confirme el despacho y las partes, porque puede haber homónimos, y anote el radicado de 23 dígitos para las próximas consultas."
+        },
+        {
+          "question": "¿Se puede consultar en la CPNU por cédula?",
+          "answer": "No hay una búsqueda pública por número de cédula o NIT. Se busca por radicado, por nombre o razón social, por juez y clase de proceso o construyendo el número."
+        },
+        {
+          "question": "¿Por qué no aparece una actuación que el juzgado ya profirió?",
+          "answer": "La CPNU muestra lo que el despacho registra en su sistema. Si la actuación no está, puede que aún no la hayan cargado; revise también el estado del despacho, que es desde donde corren los términos."
+        },
+        {
+          "question": "¿Los procesos del Consejo de Estado están en la CPNU?",
+          "answer": "Los procesos de lo contencioso administrativo (Consejo de Estado, tribunales y juzgados administrativos) se consultan en SAMAI."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/pregunta-cpnu",
+      "title": "Rama Judicial – Preguntas sobre la Consulta de Procesos Nacional Unificada"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/ciudadanos",
+      "title": "Rama Judicial – Portal Ciudadanos: opciones de la Consulta de Procesos Nacional Unificada"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/ciudadanos/preguntas-frecuentes",
+      "title": "Rama Judicial – Preguntas frecuentes de ciudadanos (despachos con Justicia XXI y ocultamiento de datos)"
+    },
+    {
+      "type": "embed",
+      "url": "https://consultaprocesos.ramajudicial.gov.co/Procesos/NumeroRadicacion",
+      "title": "Rama Judicial – Consulta de Procesos Nacional Unificada (búsqueda por radicación)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/juzgado-033-civil-municipal-de-cali/informacion-general",
+      "title": "Rama Judicial – Juzgado 33 Civil Municipal de Cali: cómo consultar procesos (actuaciones recientes o todos los procesos)"
+    },
+    {
+      "type": "embed",
+      "url": "https://sgc.umanizales.edu.co/documentos/PSO/CJG/CJG-INS-002%20INSTRUCTIVO%20DE%20CONSULTA%20DE%20PROCESOS%20EN%20LA%20RAMA%20JUDICIAL.pdf",
+      "title": "Universidad de Manizales – Instructivo de consulta de procesos en la Rama Judicial"
+    },
+    {
+      "type": "embed",
+      "url": "https://portalhistorico.ramajudicial.gov.co/documents/2210871/0/Circular-PCSJC19-7-Cumplimiento-del-C%C3%B3digo-%C3%9Anico-de-Radicaci%C3%B3n.pdf/36ff0668-5465-4660-a6fb-41500bc2784c",
+      "title": "Consejo Superior de la Judicatura – Circular PCSJC19-7, código único de radicación"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/informacion-general/informes-para-acumulacion-procesal",
+      "title": "Rama Judicial – Portal de Publicaciones Procesales"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/vigilancia-judicial/",
+      "title": "Wabog – Software de vigilancia judicial (consultado el 5-dic-2026)"
+    }
+  ]
+}
