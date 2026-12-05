@@ -161,7 +161,16 @@
     },
     {
       "type": "paragraph",
-      "text": "Si el despacho trabaja en TYBA (Justicia XXI Web), además de las actuaciones podrá descargar los documentos que el juzgado cargó; lo explicamos en la guía de TYBA. Y para una visión de conjunto de todos los portales, está la guía de seguimiento de procesos judiciales."
+      "text": "Si el despacho trabaja en TYBA (Justicia XXI Web), además de las actuaciones podrá descargar los documentos que el juzgado cargó; lo explicamos en la guía de TYBA:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Cómo consultar un proceso en TYBA paso a paso",
+      "href": "https://blog.wabog.com/consultar-proceso-tyba/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Y para una visión de conjunto de todos los portales, está la guía de seguimiento de procesos judiciales:"
     },
     {
       "type": "cta_pill",
