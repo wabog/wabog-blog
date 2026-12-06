@@ -1,0 +1,289 @@
+{
+  "slug": "transcribir-audiencias-con-ia",
+  "title": "Transcribir audiencias con IA: cómo hacerlo y verificarlo",
+  "date": "2026-12-06",
+  "tags": [
+    {
+      "slug": "ia-legal",
+      "name": "IA para abogados"
+    },
+    {
+      "slug": "legaltech",
+      "name": "LegalTech"
+    }
+  ],
+  "excerpt": "Cómo transcribir audiencias con IA desde la grabación oficial: qué dice el Acuerdo PCSJA24-12243, qué revisar contra el audio y qué datos no subir.",
+  "coverImage": "/covers/transcribir-audiencias-con-ia.webp",
+  "readingTime": 7,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "Transcribir audiencias con IA le da por escrito lo que dijeron el juez, las partes y los testigos, algo que el juzgado no hace: el artículo 107 del Código General del Proceso ordena grabar la audiencia y le prohíbe transcribirla. Trabaje sobre la grabación oficial, no suba datos sensibles ni reservados, pida marcas de tiempo y quién habla, y verifique contra el audio cada nombre, cifra, fecha y cita. Lo oficial sigue siendo la grabación."
+    },
+    {
+      "type": "paragraph",
+      "text": "Transcribir audiencias con IA es una de las tareas en las que la inteligencia artificial más tiempo le ahorra a un abogado. Volver a escuchar una audiencia de varias horas para encontrar la declaración de un testigo es lento. Una herramienta de transcripción convierte el audio en texto en minutos; el problema es que ese texto puede traer un nombre mal escrito, una cifra cambiada o una frase atribuida a quien no la dijo."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Por qué el juzgado no transcribe la audiencia"
+    },
+    {
+      "type": "paragraph",
+      "text": "En los procesos del Código General del Proceso, el registro de la audiencia es la grabación. El numeral 4 del artículo 107 dice que lo actuado en una audiencia o diligencia se grabará en medios de audio, audiovisuales o cualquier otro que ofrezca seguridad, y agrega una regla tajante: en ningún caso el juzgado hará la reproducción escrita de las grabaciones. El acta, según el numeral 6 del mismo artículo, se limita a datos básicos, como quiénes intervinieron; el contenido de lo que se dijo queda en el audio o el video."
+    },
+    {
+      "type": "paragraph",
+      "text": "Con la Ley 2213 de 2022 las audiencias se hacen por regla general con medios tecnológicos (artículo 7), y la grabación queda como archivo digital del expediente. Si necesita citar lo que declaró un testigo, sustentar un recurso o informar a su cliente, la versión escrita la produce usted."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Lo oficial es la grabación",
+      "text": "Una transcripción hecha con IA, por buena que sea, no reemplaza la grabación del despacho. Si cita un fragmento en un memorial, indique el minuto de la grabación del que sale."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué dice la Rama Judicial sobre transcribir audiencias con IA"
+    },
+    {
+      "type": "paragraph",
+      "text": "El Consejo Superior de la Judicatura expidió en diciembre de 2024 el Acuerdo PCSJA24-12243, con lineamientos para el uso de la inteligencia artificial por jueces y empleados de la Rama Judicial. Según su texto, transcribir audiencias con identificación de los intervinientes es uno de los usos que requieren una revisión detallada de los resultados antes de emplearlos. El acuerdo también pide a los servidores judiciales informar en el expediente cuando usan resultados de una herramienta de IA."
+    },
+    {
+      "type": "paragraph",
+      "text": "Esas reglas son para los servidores de la Rama, no para los litigantes, pero marcan el estándar: un texto hecho con IA sirve como apoyo si una persona lo revisa. Es la línea de la sentencia T-323 de 2024 de la Corte Constitucional, que, según el resumen del Consejo Superior de la Judicatura, aceptó la IA generativa en tareas de apoyo con verificación humana."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo transcribir audiencias con IA paso a paso"
+    },
+    {
+      "type": "image",
+      "src": "/images/transcribir-audiencias-con-ia/de-la-grabacion-a-la-transcripcion.webp",
+      "alt": "Cinco pasos para transcribir una audiencia con IA: conseguir la copia oficial de la grabación, quitar datos sensibles y reservados, transcribir con marcas de tiempo y quién habla, verificar contra el audio nombres, cifras, fechas y citas, y usar la transcripción como apoyo porque la grabación sigue siendo lo oficial",
+      "caption": "El flujo completo, de la grabación del despacho a una transcripción que pueda citar."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Consiga la grabación oficial. Pida la copia o el enlace al despacho o descárguela del expediente digital. Una grabación propia o parcial deja por fuera intervenciones y no sirve para citar el minuto.",
+        "Decida qué sube y a qué herramienta. Antes de subir el archivo, revise si el proceso tiene reserva y si la audiencia trae datos sensibles (más abajo, qué no subir). Prefiera herramientas cuyas condiciones digan que no usan sus archivos para entrenar modelos.",
+        "Pida marcas de tiempo e intervinientes. Configure la herramienta para que separe a cada persona que habla y marque el minuto de cada intervención; si lo permite, dele un glosario con los nombres de partes y testigos. Después cambie «Hablante 1» por «Juez», «Apoderado demandante» o el nombre del testigo, escuchando el audio.",
+        "Verifique y guarde. Revise el texto contra la grabación con la lista que sigue, marque lo que no se entiende como [inaudible] y guarde la transcripción junto con el número de radicado y la fecha de la audiencia."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Si después quiere un resumen de la audiencia o una lista de las preguntas que quedaron sin responder, hágalo sobre la transcripción ya verificada, no sobre el audio en bruto. En esta guía hay plantillas para pedirle a la IA ese tipo de trabajo:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Prompts para abogados: 7 plantillas para litigar",
+      "href": "https://blog.wabog.com/prompts-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Errores típicos de una transcripción automática"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "1. Atribuir la frase a otra persona"
+    },
+    {
+      "type": "paragraph",
+      "text": "La separación de hablantes falla cuando dos personas se interrumpen, hay mala conexión o varias hablan desde la misma sala. En una audiencia, quién dijo algo importa tanto como lo que se dijo: no es lo mismo que el testigo afirme un hecho a que lo sugiera el apoderado en la pregunta."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "2. Cambiar nombres, cifras y fechas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los nombres propios, los números de cédula, los valores de una pretensión y las fechas son lo que más se equivoca en un audio y lo que más pesa en un proceso."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "3. Corregir de más o inventar lo inaudible"
+    },
+    {
+      "type": "paragraph",
+      "text": "Algunas herramientas «limpian» el texto: quitan muletillas, reordenan frases o rellenan con algo plausible lo que no se oyó. Para citar una declaración necesita la versión literal: pida una transcripción textual, desactive las opciones de resumen o reescritura y exija que lo que no se entiende quede como [inaudible] con su minuto."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Checklist para verificar la transcripción contra la grabación"
+    },
+    {
+      "type": "image",
+      "src": "/images/transcribir-audiencias-con-ia/que-revisar-contra-la-grabacion.webp",
+      "alt": "Lista de cinco puntos para revisar una transcripción de audiencia contra la grabación: quién habla, nombres y cifras, fechas y términos, citas textuales con su minuto y lo inaudible marcado sin inventar",
+      "caption": "Cinco puntos que conviene revisar antes de usar la transcripción."
+    },
+    {
+      "type": "paragraph",
+      "text": "No hace falta volver a oír toda la audiencia. Revise con el audio los fragmentos que va a usar y los datos que lo llevan a actuar:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Qué revisar",
+        "Cómo comprobarlo"
+      ],
+      "rows": [
+        [
+          "Quién habla",
+          "Escuche el inicio de cada intervención y corrija la etiqueta del hablante"
+        ],
+        [
+          "Nombres, cédulas y radicado",
+          "Compárelos con la demanda, el poder y el auto que fijó la audiencia"
+        ],
+        [
+          "Valores y cifras",
+          "Oiga el minuto exacto; no confíe en la cifra escrita"
+        ],
+        [
+          "Fechas y órdenes del juez",
+          "Contraste con el acta y con el auto que se publique después"
+        ],
+        [
+          "Citas que irá a usar",
+          "Transcriba usted ese fragmento literal con su minuto"
+        ],
+        [
+          "Fragmentos dudosos",
+          "Márquelos como [inaudible] en vez de completarlos"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué no subir a una herramienta de IA"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una audiencia suele traer más datos personales que un memorial: testigos, direcciones, historias clínicas, finanzas o vida familiar. La Ley 1581 de 2012 exige que los datos personales se traten con seguridad y confidencialidad (artículo 4) y protege de forma especial los datos sensibles, como los relativos a la salud y la vida sexual y los datos biométricos (artículo 5), así como los de niños, niñas y adolescentes (artículo 7). Subir la grabación a una herramienta externa es un tratamiento más de esos datos."
+    },
+    {
+      "type": "paragraph",
+      "text": "La Superintendencia de Industria y Comercio, en la Circular Externa 002 de 2024, pidió que el tratamiento de datos personales en sistemas de inteligencia artificial sea idóneo, necesario, razonable y proporcional. En la práctica, eso significa:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "No suba grabaciones de procesos con reserva legal ni audiencias en las que declaren menores de edad a herramientas gratuitas o de uso general.",
+        "Si solo necesita una parte (por ejemplo, la declaración de un testigo), recorte el audio y suba únicamente ese fragmento.",
+        "Revise si el proveedor guarda los archivos, por cuánto tiempo y si los usa para entrenar sus modelos; si no lo dice claramente, no lo use para expedientes.",
+        "Al terminar, borre el audio y el texto de la herramienta y guarde la copia en el archivo del caso."
+      ]
+    },
+    {
+      "type": "cta_pill",
+      "label": "Datos personales e inteligencia artificial: qué debe saber",
+      "href": "https://blog.wabog.com/datos-personales-inteligencia-artificial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Antes y después de la audiencia: que no se le pase ninguna"
+    },
+    {
+      "type": "paragraph",
+      "text": "La transcripción resuelve lo que pasó dentro de la audiencia. Lo de antes y después (el auto que la fija, la reprogramación, la providencia que la resuelve) llega por los portales de la Rama Judicial. Para resumir esos autos con IA, vea esta guía:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Resumir sentencias con IA: cómo hacerlo y verificarlo",
+      "href": "https://blog.wabog.com/resumir-sentencias-con-ia/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Wabog no transcribe audiencias. Según su página de IA para abogados (consultada el 6 de diciembre de 2026), sus agentes vigilan los procesos en la Rama Judicial, Publicaciones Procesales, SAMAI, SIUGJ y los casos de la Fiscalía, resumen cada auto nuevo con la fuente de cada dato y proponen los términos y las audiencias que aparecen en ellos; la audiencia solo queda en su agenda cuando usted la confirma, y el aviso llega por WhatsApp o correo. Tiene una prueba de 15 días gratis."
+    },
+    {
+      "type": "cta_pill",
+      "label": "IA para abogados: audiencias y términos de cada auto en su agenda",
+      "href": "https://wabog.com/ia-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿El juzgado me entrega la transcripción de la audiencia?",
+          "answer": "No. El numeral 4 del artículo 107 del Código General del Proceso establece que en ningún caso el juzgado hará la reproducción escrita de las grabaciones. Lo que puede pedir es la copia de la grabación; la transcripción la hace usted."
+        },
+        {
+          "question": "¿Puedo citar en un memorial una transcripción hecha con IA?",
+          "answer": "Puede citar lo que se dijo en la audiencia, siempre que haya verificado el fragmento contra la grabación e indique el minuto del que sale. La transcripción es su herramienta de trabajo; la prueba de lo que ocurrió es la grabación oficial."
+        },
+        {
+          "question": "¿Puedo subir a ChatGPT la grabación de una audiencia de familia?",
+          "answer": "No es recomendable. Las audiencias de familia suelen incluir datos de menores y datos sensibles, que la Ley 1581 de 2012 protege de forma especial. Use herramientas con condiciones claras de confidencialidad, suba solo lo necesario y, si el proceso tiene reserva, no lo suba a herramientas de uso general."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=48425",
+      "title": "Función Pública – Código General del Proceso, Ley 1564 de 2012 (art. 107, audiencias y diligencias: grabación y acta)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2213_2022.html",
+      "title": "Secretaría del Senado – Ley 2213 de 2022 (art. 7, audiencias con medios tecnológicos)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/consejo-superior-de-la-judicatura/-/consejo-superior-de-la-judicatura-expidi%C3%B3-lineamientos-para-el-uso-responsable-y-seguro-de-la-ia-generativa-en-la-rama-judicial",
+      "title": "Consejo Superior de la Judicatura – Lineamientos para el uso de la IA en la Rama Judicial (Acuerdo PCSJA24-12243)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2024/T-323-24.htm",
+      "title": "Corte Constitucional – Sentencia T-323 de 2024 (uso de IA generativa en un proceso de tutela)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/consejo-superior-de-la-judicatura/-/judicatura-presenta-abc-de-la-sentencia-de-la-corte-constitucional-sobre-uso-de-la-ia-generativa-en-la-administraci%C3%B3n-de-justicia",
+      "title": "Consejo Superior de la Judicatura – ABC de la sentencia T-323 de 2024 sobre IA generativa"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html",
+      "title": "Secretaría del Senado – Ley Estatutaria 1581 de 2012 (arts. 4, 5 y 7)"
+    },
+    {
+      "type": "embed",
+      "url": "https://sedeelectronica.sic.gov.co/sites/default/files/normativa/Circular%20Externa%20No.%20002%20del%2021%20de%20agosto%20de%202024.pdf",
+      "title": "Superintendencia de Industria y Comercio – Circular Externa 002 de 2024 (datos personales en sistemas de IA)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/ia-para-abogados/",
+      "title": "Wabog – IA para abogados: fuentes que vigila, resúmenes de autos y audiencias propuestas (consultado el 6-dic-2026)"
+    }
+  ]
+}
