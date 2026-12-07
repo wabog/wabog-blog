@@ -1,0 +1,308 @@
+{
+  "slug": "estados-electronicos-rama-judicial",
+  "title": "Estados electrónicos de la Rama Judicial: guía de consulta",
+  "date": "2026-12-07",
+  "tags": [
+    {
+      "slug": "vigilancia-judicial",
+      "name": "Vigilancia judicial"
+    }
+  ],
+  "excerpt": "Estados electrónicos de la Rama Judicial: qué notifican, dónde se publican según el despacho y cómo contar el término desde el estado sin perder un plazo.",
+  "coverImage": "/covers/estados-electronicos-rama-judicial.webp",
+  "readingTime": 7,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "Los estados electrónicos de la Rama Judicial son la lista que publica cada despacho con los autos y sentencias que no se notifican de otra forma. Según el artículo 295 del Código General del Proceso, el estado se publica el día siguiente a la fecha de la providencia, y los términos que concede corren desde el día siguiente al estado (artículo 118). Se consultan en el portal de Publicaciones Procesales o en el micrositio del despacho; en lo contencioso administrativo, en SAMAI, y en los despachos que ya usan SIUGJ, en su sección Publicaciones. Con muchos procesos conviene automatizar la revisión diaria."
+    },
+    {
+      "type": "paragraph",
+      "text": "Los estados electrónicos de la Rama Judicial son la forma más común de notificación en un proceso: casi todos los autos que dicta un juez fuera de audiencia se notifican así. Nadie le escribe al abogado; el despacho publica el estado y, desde ese momento, el plazo empieza a contar. Esta guía explica qué es un estado, qué normas lo regulan, dónde se publica según el sistema que use cada despacho y cómo contar el término sin perder un día."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué son los estados electrónicos de la Rama Judicial"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 295 del Código General del Proceso (CGP) dice que las providencias que no deban notificarse de otra manera se notifican por estado, una lista que elabora el secretario del despacho. La inserción en el estado se hace el día siguiente a la fecha de la providencia, y cada anotación debe indicar la clase de proceso, los nombres de las partes, la fecha de la providencia y la fecha del estado. El parágrafo del mismo artículo prevé que, cuando haya recursos técnicos, los estados se publiquen por mensaje de datos, sin imprimirlos ni firmarlos."
+    },
+    {
+      "type": "paragraph",
+      "text": "La Ley 2213 de 2022, que volvió permanente la justicia digital, precisó en su artículo 9 que las notificaciones por estado se fijan virtualmente y con inserción de la providencia: el estado ya no es solo una línea con el nombre del auto, sino que trae el documento. Hay excepciones: no se insertan las providencias que decretan medidas cautelares, las que mencionan a menores ni las que están sujetas a reserva legal. Los traslados que se hacen fuera de audiencia pueden publicarse por la misma vía."
+    },
+    {
+      "type": "paragraph",
+      "text": "En lo contencioso administrativo rige el artículo 201 del CPACA, modificado por el artículo 50 de la Ley 2080 de 2021: los autos que no requieren notificación personal se notifican en estados electrónicos que se publican el día siguiente a la fecha del auto, y además se envía un mensaje de datos al canal digital de los sujetos procesales. Según el mismo artículo, los estados se conservan en línea para consulta por al menos diez años."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Ver la actuación no es estar notificado",
+      "text": "La Corte Constitucional, en la Sentencia T-398 de 2023, describió la consulta de procesos como un registro que da publicidad a las actuaciones y facilita la consulta. La notificación ocurre con el estado. Un auto puede aparecer en la Consulta de Procesos Nacional Unificada días antes o después del estado: el término se cuenta desde el estado."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Dónde consultar los estados electrónicos según el despacho"
+    },
+    {
+      "type": "paragraph",
+      "text": "No hay un único lugar. Depende del sistema de gestión que use el despacho y de la jurisdicción. Esta tabla resume dónde buscar:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Despacho",
+        "Dónde se publican sus estados"
+      ],
+      "rows": [
+        [
+          "Juzgados y tribunales de la justicia ordinaria (Justicia XXI y TYBA)",
+          "Portal de Publicaciones Procesales o micrositio del despacho"
+        ],
+        [
+          "Despachos que ya trabajan en SIUGJ",
+          "Sección Publicaciones de SIUGJ, buscando por el nombre del despacho"
+        ],
+        [
+          "Consejo de Estado, tribunales y juzgados administrativos",
+          "SAMAI: Servicios > Notificaciones > Estados"
+        ],
+        [
+          "Estados anteriores al 14 de mayo de 2024",
+          "Consulta histórica de Publicaciones Procesales"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Publicaciones Procesales"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según la Rama Judicial, el portal de Publicaciones Procesales reúne en un solo sitio los estados, traslados, edictos y avisos de los despachos de todo el país. El portal nuevo funciona desde el 14 de mayo de 2024; lo publicado hasta el 10 de mayo de 2024 en los micrositios de cada despacho se consulta en la opción «Consulta histórica». La guía de la Escuela Judicial explica que se filtra por entidad, especialidad, departamento, municipio y despacho, y por año y mes de publicación; al abrir «Ver detalle» aparecen los documentos asociados, entre ellos la providencia insertada."
+    },
+    {
+      "type": "paragraph",
+      "text": "Algunos despachos siguen publicando también en su micrositio dentro de ramajudicial.gov.co. Si un estado no aparece en el portal, revise el micrositio del juzgado antes de concluir que no hubo notificación."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "SAMAI"
+    },
+    {
+      "type": "paragraph",
+      "text": "En la jurisdicción de lo contencioso administrativo los estados se consultan en SAMAI. Según la guía del Consejo de Estado, desde la página principal se entra a Servicios y, en el grupo Notificaciones, a la opción Estados; ahí se filtra por corporación, sección o despacho y fecha de publicación. Lo explicamos en detalle en la guía de SAMAI:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Cómo consultar un proceso en SAMAI paso a paso",
+      "href": "https://blog.wabog.com/consultar-proceso-samai/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "SIUGJ"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los despachos que ya trabajan en el Sistema Integrado Único de Gestión Judicial (SIUGJ), hoy sobre todo de la especialidad laboral, publican los estados de sus procesos nativos en el propio portal. El Juzgado Primero Laboral del Circuito de Sincelejo, por ejemplo, explica en su micrositio que para verlos hay que entrar a Publicaciones y escribir el nombre del juzgado en el campo Despacho. Si el mismo juzgado tiene procesos viejos en otro sistema, sus estados pueden seguir saliendo en Publicaciones Procesales: hay que revisar los dos lugares."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Cómo consultar un proceso en SIUGJ paso a paso",
+      "href": "https://blog.wabog.com/consultar-proceso-siugj/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo contar el término desde el estado electrónico"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 118 del CGP dice que el término que se concede fuera de audiencia corre a partir del día siguiente al de la notificación. Con el estado, la secuencia normal es esta: el juez firma el auto, al día hábil siguiente se publica el estado y al día hábil siguiente empieza a correr el plazo. El recurso de reposición contra un auto dictado fuera de audiencia, por ejemplo, se presenta por escrito dentro de los tres días siguientes a su notificación (artículo 318 del CGP)."
+    },
+    {
+      "type": "image",
+      "src": "/images/estados-electronicos-rama-judicial/termino-desde-el-estado.webp",
+      "alt": "Línea de tiempo de un auto notificado por estado electrónico: el día hábil 1 el juez firma el auto, el día hábil 2 se publica el estado y queda notificado, y del día hábil 3 al 5 corre un término de tres días, como el de la reposición",
+      "caption": "El término se cuenta desde el día siguiente al estado, no desde la fecha del auto."
+    },
+    {
+      "type": "paragraph",
+      "text": "Tres reglas prácticas para no equivocarse:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Cuente desde la fecha del estado, no desde la fecha del auto ni desde la fecha en que la actuación apareció en la consulta de procesos.",
+        "Cuente solo días hábiles: no corren sábados, domingos, festivos ni la vacancia judicial, y tampoco los días de suspensión de términos que decrete el Consejo Superior de la Judicatura.",
+        "Según el artículo 302 del CGP, las providencias dictadas fuera de audiencia quedan ejecutoriadas tres días después de notificadas si no se interponen recursos. Desde ahí se pueden cumplir o ejecutar."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Los traslados tienen una regla especial. Según el artículo 9 de la Ley 2213 de 2022, cuando una parte acredita que envió su escrito a las demás por un canal digital, no hace falta el traslado por secretaría: se entiende hecho dos días hábiles después del envío y el término empieza a correr al día siguiente. Lo explicamos en la guía de notificación electrónica:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Notificación electrónica: cuándo empiezan a correr los términos",
+      "href": "https://blog.wabog.com/notificacion-electronica-terminos-acuse-de-recibo/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Errores frecuentes al revisar los estados"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Revisar solo la Consulta de Procesos Nacional Unificada y no el estado del día.",
+        "Leer el nombre de la actuación sin abrir la providencia insertada: «auto de trámite» puede ser un requerimiento con plazo.",
+        "No pedir en secretaría las providencias que no se insertan, como las que decretan medidas cautelares.",
+        "Buscar en un solo portal cuando el despacho tiene procesos en dos sistemas (por ejemplo, SIUGJ para los nuevos y Publicaciones Procesales para los viejos).",
+        "Anotar el vencimiento días después: lo seguro es registrarlo el mismo día en que sale el estado."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo vigilar los estados electrónicos sin revisarlos a mano"
+    },
+    {
+      "type": "paragraph",
+      "text": "Revisar un estado toma un minuto. El problema es hacerlo cada día hábil, despacho por despacho, en Publicaciones Procesales, SAMAI, SIUGJ y los micrositios, para 50 o 100 procesos. Esa rutina es la que más se presta a errores, y un estado que se pasa puede costar un recurso o una contestación."
+    },
+    {
+      "type": "paragraph",
+      "text": "Por eso muchas firmas y casas de cobranza usan un software de vigilancia de procesos judiciales. Según wabog.com, Wabog consulta todos los días, incluidos sábados y domingos, la Consulta de Procesos Nacional Unificada, el portal de Publicaciones Procesales (estados, traslados, fijaciones y edictos), SAMAI, SIUGJ y TYBA, y avisa por WhatsApp o correo con un resumen del auto hecho con IA. En los procesos reservados solo puede vigilar lo que se publica en Publicaciones Procesales. Se puede probar 15 días gratis."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Vigilancia de procesos judiciales: software de vigilancia judicial para abogados y firmas",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si quiere una visión de conjunto de todos los portales y de una rutina de revisión diaria, está la guía de seguimiento de procesos judiciales:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Seguimiento de procesos judiciales: guía por portal",
+      "href": "https://blog.wabog.com/seguimiento-de-procesos-judiciales/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Qué es un estado electrónico en un proceso judicial?",
+          "answer": "Es la publicación virtual con la que el despacho notifica los autos y sentencias que no deben notificarse de otra forma (artículo 295 del CGP). Desde la Ley 2213 de 2022 incluye la providencia, salvo las que decretan medidas cautelares, mencionan menores o tienen reserva legal."
+        },
+        {
+          "question": "¿Desde cuándo corre el término de un auto notificado por estado?",
+          "answer": "Desde el día hábil siguiente a la publicación del estado (artículo 118 del CGP). El estado, a su vez, se publica el día siguiente a la fecha del auto."
+        },
+        {
+          "question": "¿Dónde consulto los estados de un juzgado?",
+          "answer": "En el portal de Publicaciones Procesales de la Rama Judicial o en el micrositio del despacho. Si el juzgado trabaja en SIUGJ, en la sección Publicaciones de SIUGJ; si es de lo contencioso administrativo, en SAMAI, en Servicios > Notificaciones > Estados."
+        },
+        {
+          "question": "¿Dónde están los estados publicados antes de mayo de 2024?",
+          "answer": "En la opción «Consulta histórica» del portal de Publicaciones Procesales, que reúne lo publicado en los micrositios de los despachos hasta el 10 de mayo de 2024."
+        },
+        {
+          "question": "¿Si veo el auto en la consulta de procesos ya estoy notificado?",
+          "answer": "No. La consulta de procesos informa las actuaciones, pero la notificación ocurre con el estado. Cuente el término desde la fecha del estado."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "https://procesal.uexternado.edu.co/codigo-general/articulo-295-notificaciones-por-estado/",
+      "title": "Universidad Externado – Código General del Proceso, artículo 295: notificaciones por estado"
+    },
+    {
+      "type": "embed",
+      "url": "https://procesal.uexternado.edu.co/codigo-general/articulo-118-computo-de-terminos/",
+      "title": "Universidad Externado – Código General del Proceso, artículo 118: cómputo de términos"
+    },
+    {
+      "type": "embed",
+      "url": "https://procesal.uexternado.edu.co/codigo-general/articulo-302-ejecutoria/",
+      "title": "Universidad Externado – Código General del Proceso, artículo 302: ejecutoria"
+    },
+    {
+      "type": "embed",
+      "url": "https://procesal.uexternado.edu.co/codigo-general/articulo-318-procedencia-y-oportunidades/",
+      "title": "Universidad Externado – Código General del Proceso, artículo 318: recurso de reposición"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=187626",
+      "title": "Función Pública – Ley 2213 de 2022 (artículo 9, notificación por estado y traslados)"
+    },
+    {
+      "type": "embed",
+      "url": "https://consejodeestado.gov.co/documentos/boletines/257/B-OK-4_110010315000202201328011SENTENCIA20220705120505.pdf",
+      "title": "Consejo de Estado – Sentencia sobre la notificación por estado del artículo 201 del CPACA (modificado por la Ley 2080 de 2021)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2023/T-398-23.htm",
+      "title": "Corte Constitucional – Sentencia T-398 de 2023"
+    },
+    {
+      "type": "embed",
+      "url": "https://publicacionesprocesales.ramajudicial.gov.co/web/publicaciones-procesales",
+      "title": "Rama Judicial – Portal de Publicaciones Procesales"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/informacion-general/informes-para-acumulacion-procesal",
+      "title": "Rama Judicial – Publicaciones Procesales: portal nuevo desde el 14 de mayo de 2024"
+    },
+    {
+      "type": "embed",
+      "url": "https://escuelajudicial.ramajudicial.gov.co/sites/default/files/UTDI_Portales_ABC_Ciudadano_v20dic24.pdf",
+      "title": "Escuela Judicial – ABC del nuevo portal de la Rama Judicial para ciudadanos"
+    },
+    {
+      "type": "embed",
+      "url": "https://ramajudicial.gov.co/documents/2223275/133708517/Gu%C3%ADa%2Bconsulta%2BEstados%2BSAMAI.pdf/b0205224-7c8e-993e-2d3a-279bfbe27830",
+      "title": "Rama Judicial – Guía de consulta de estados en SAMAI"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/juzgado-001-laboral-de-sincelejo/81",
+      "title": "Rama Judicial – Juzgado 1.º Laboral de Sincelejo: estados en SIUGJ"
+    },
+    {
+      "type": "embed",
+      "url": "https://siugj.ramajudicial.gov.co/principalPortal/publicaciones.php",
+      "title": "SIUGJ – Publicaciones"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/vigilancia-judicial/",
+      "title": "Wabog – Software de vigilancia judicial (consultado el 7-dic-2026)"
+    }
+  ]
+}
