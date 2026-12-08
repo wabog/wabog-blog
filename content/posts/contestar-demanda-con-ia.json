@@ -1,0 +1,328 @@
+{
+  "slug": "contestar-demanda-con-ia",
+  "title": "Contestación de demanda con IA: guía paso a paso",
+  "date": "2026-12-08",
+  "tags": [
+    {
+      "slug": "ia-legal",
+      "name": "IA para abogados"
+    },
+    {
+      "slug": "legaltech",
+      "name": "LegalTech"
+    }
+  ],
+  "excerpt": "Contestación de demanda con IA: qué exige el art. 96 del CGP, cómo armar la matriz de hechos, verificar cada cita y qué datos del cliente no subir.",
+  "coverImage": "/covers/contestar-demanda-con-ia.webp",
+  "readingTime": 8,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "La contestación de demanda con IA ahorra horas, siempre que la IA haga el borrador y usted tome las decisiones. El artículo 96 del Código General del Proceso exige pronunciarse sobre cada pretensión y cada hecho (si lo admite, lo niega o no le consta, y por qué), proponer las excepciones de mérito y pedir las pruebas. Si un hecho queda sin respuesta, el artículo 97 permite presumirlo cierto. Cuente el término usted, no suba datos de clientes que no hagan falta y verifique cada cita antes de radicar: la Corte Suprema ya multó a un abogado por citar sentencias inexistentes generadas con IA."
+    },
+    {
+      "type": "paragraph",
+      "text": "La contestación de demanda con IA es uno de los usos más prácticos de la inteligencia artificial en el litigio: el término corre desde la notificación del auto admisorio, la demanda puede tener decenas de hechos y cada uno necesita una respuesta. Un asistente de IA puede ordenar los hechos, proponer la respuesta a cada uno y dejar listo un primer borrador en minutos. Lo que no puede hacer es saber qué le consta a su cliente, elegir la estrategia ni responder por lo que se radica. Esta guía explica qué exige la ley a una contestación, cómo repartir el trabajo con la IA y cómo verificar el borrador."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué exige el artículo 96 del CGP a una contestación"
+    },
+    {
+      "type": "paragraph",
+      "text": "En los procesos del Código General del Proceso (Ley 1564 de 2012), el artículo 96 fija el contenido de la contestación. Le sirve como esquema para el borrador y como lista para revisarlo:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Identificación del demandado, su domicilio y el de su representante o apoderado.",
+        "Un pronunciamiento expreso y concreto sobre las pretensiones y sobre los hechos de la demanda, con indicación de los que admite, los que niega y los que no le constan. Si niega un hecho o dice que no le consta, debe dar las razones de forma precisa.",
+        "Las excepciones de mérito, con su fundamento fáctico, y cuando corresponda el juramento estimatorio y el derecho de retención.",
+        "La petición de las pruebas que pretenda hacer valer y que no obren en el expediente.",
+        "El lugar y la dirección física y electrónica para recibir notificaciones."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Según el texto del artículo 97, que publica el Departamento de Derecho Procesal de la Universidad Externado, la falta de contestación o de pronunciamiento expreso sobre los hechos y las pretensiones, o las afirmaciones o negaciones contrarias a la realidad, hacen presumir ciertos los hechos susceptibles de confesión contenidos en la demanda, salvo que la ley le atribuya otro efecto."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "El riesgo de un borrador incompleto",
+      "text": "Si la IA se salta un hecho o lo funde con otro, ese hecho puede quedar sin pronunciamiento. Antes de radicar, compruebe que la contestación responde uno por uno todos los hechos numerados de la demanda."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cuánto tiempo tiene para contestar"
+    },
+    {
+      "type": "paragraph",
+      "text": "El término depende del proceso y lo fija la ley, no la herramienta. En los procesos más comunes del Código General del Proceso:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Proceso o actuación",
+        "Regla"
+      ],
+      "rows": [
+        [
+          "Proceso verbal",
+          "Traslado de 20 días (art. 369 CGP)"
+        ],
+        [
+          "Proceso verbal sumario",
+          "10 días para contestar (art. 391 CGP)"
+        ],
+        [
+          "Excepciones previas (verbal)",
+          "En el mismo traslado, en escrito separado (art. 101 CGP)"
+        ],
+        [
+          "Notificación por correo (Ley 2213)",
+          "Se entiende hecha 2 días hábiles después del envío (art. 8)"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Con la notificación electrónica hay un matiz: la presunción de los dos días hábiles y el momento en que empieza a correr el término no son lo mismo cuando hay acuse de recibo. Lo explicamos con la jurisprudencia reciente en esta guía:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Notificación electrónica: términos y acuse de recibo",
+      "href": "https://blog.wabog.com/notificacion-electronica-terminos-acuse-de-recibo/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Contestación de la demanda con IA, paso a paso"
+    },
+    {
+      "type": "image",
+      "src": "/images/contestar-demanda-con-ia/del-auto-a-la-contestacion.webp",
+      "alt": "Cinco pasos para contestar una demanda con IA: contar el término desde la notificación, hacer una matriz hecho por hecho, decidir excepciones y pruebas, verificar cada cita y radicar enviando copia a la contraparte",
+      "caption": "La IA acelera los pasos 2 a 4; el 1 y el 5 son suyos."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Cuente el término usted. Tome la fecha de la notificación del auto admisorio y calcule el vencimiento con el calendario de días hábiles del despacho. No le pida esa cuenta a un chat: no conoce los días de cierre del juzgado ni la suspensión de términos.",
+        "Prepare el insumo. Reúna la demanda, sus anexos, el auto admisorio y la versión de su cliente con los documentos que la soportan. Quite lo que la IA no necesita (cédulas, direcciones, datos de salud o de menores) antes de subirlo.",
+        "Pida una matriz hecho por hecho. Que la IA copie cada hecho con su número y proponga si se admite, se niega o no le consta, con la razón y el documento que la respalda. Revise usted cada fila con su cliente: solo él sabe qué le consta.",
+        "Decida excepciones y pruebas. La IA puede sugerir excepciones de mérito a partir de los hechos (pago, prescripción, falta de legitimación…), pero cada una necesita un fundamento fáctico real y una prueba. Descarte las que no pueda sostener.",
+        "Redacte y verifique. Con la matriz aprobada, pida el borrador con la estructura del artículo 96 y revíselo con la lista de la sección siguiente.",
+        "Radique y envíe copia. El artículo 3 de la Ley 2213 de 2022 obliga a enviar a los demás sujetos procesales un ejemplar de los memoriales, al mismo tiempo que se envían al juzgado."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Una instrucción como esta sirve para el paso 3 (pegue la demanda sin datos personales debajo):"
+    },
+    {
+      "type": "code",
+      "lang": "text",
+      "code": "Actúa como abogado litigante en\nColombia. Con la demanda de abajo,\nhaz una tabla con 4 columnas:\nnúmero del hecho, texto del hecho,\nrespuesta propuesta (admite, niega\no no le consta) y razón.\nNo omitas ni fusiones hechos.\nSi no tienes información para\nresponder, escribe «PREGUNTAR\nAL CLIENTE». No cites normas ni\nsentencias."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pedirle que no cite normas en este paso evita mezclar dos trabajos: primero los hechos, después el derecho, con fuentes que usted pueda abrir. Más plantillas de este tipo:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Prompts para abogados: 7 plantillas para litigar",
+      "href": "https://blog.wabog.com/prompts-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo verificar el borrador antes de radicar"
+    },
+    {
+      "type": "image",
+      "src": "/images/contestar-demanda-con-ia/antes-de-radicar.webp",
+      "alt": "Lista de verificación antes de radicar una contestación hecha con IA: cada hecho respondido, cada cita existe, fechas y cifras cuadran con la demanda, nada inventado y lo firma usted",
+      "caption": "Cinco comprobaciones antes de radicar."
+    },
+    {
+      "type": "paragraph",
+      "text": "Los modelos de lenguaje redactan con seguridad aunque se equivoquen. En una contestación, los errores que más pesan son estos:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Qué revisar",
+        "Cómo comprobarlo"
+      ],
+      "rows": [
+        [
+          "Que estén todos los hechos",
+          "Cuente los hechos de la demanda y los de la contestación: deben coincidir"
+        ],
+        [
+          "Normas y sentencias citadas",
+          "Abra cada una en la fuente oficial y lea el aparte que cita"
+        ],
+        [
+          "Fechas, valores y nombres",
+          "Compárelos con la demanda, los anexos y los documentos del cliente"
+        ],
+        [
+          "Pruebas pedidas",
+          "Que existan, estén en su poder o pueda explicar por qué no"
+        ],
+        [
+          "Hechos nuevos",
+          "Borre lo que la IA agregó y su cliente no le contó"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Las citas son el punto más delicado. En el Auto AC739-2026, la Sala de Casación Civil, Agraria y Rural de la Corte Suprema de Justicia multó con 15 salarios mínimos legales mensuales vigentes, por temeridad procesal, a un abogado que citó textos legales y referencias jurisprudenciales inexistentes generadas con IA, y compulsó copias a la Comisión Seccional de Disciplina Judicial de Bogotá. Busque cada sentencia en la relatoría de la corporación que la expidió antes de dejarla en el escrito:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Búsqueda de jurisprudencia con IA: cómo verificar cada cita",
+      "href": "https://blog.wabog.com/busqueda-de-jurisprudencia-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué datos del cliente no subir a la IA"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una demanda trae datos personales de su cliente y de terceros. La Ley 1581 de 2012 exige tratarlos con seguridad y confidencialidad y protege de forma especial los datos sensibles y los de niños, niñas y adolescentes. La Superintendencia de Industria y Comercio, en la Circular Externa 002 de 2024, pidió que el tratamiento de datos personales en sistemas de inteligencia artificial sea idóneo, necesario, razonable y proporcional. En la práctica:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Reemplace nombres, cédulas y direcciones por etiquetas (DEMANDANTE, DEMANDADO, INMUEBLE 1) antes de pegar la demanda.",
+        "No suba historias clínicas, datos de menores ni procesos con reserva a herramientas gratuitas o de uso general.",
+        "Revise si la herramienta usa lo que usted sube para entrenar sus modelos y desactívelo si puede.",
+        "Vuelva a poner los datos reales en el borrador final, en su procesador de texto."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué dicen la Rama Judicial y la Corte Constitucional"
+    },
+    {
+      "type": "paragraph",
+      "text": "No hay una norma que prohíba a los abogados usar IA para redactar memoriales. Las reglas que existen marcan el estándar. El Consejo Superior de la Judicatura, en el Acuerdo PCSJA24-12243 de diciembre de 2024, fijó lineamientos para que jueces y empleados usen la IA generativa como apoyo, con supervisión y verificación humana y protección de datos personales. La Corte Constitucional, en la sentencia T-323 de 2024, aceptó la IA como herramienta de apoyo siempre que no reemplace el razonamiento de quien decide. Aplicado a su contestación: la IA puede proponer, pero el escrito que firma es suyo."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Del auto admisorio al borrador con Wabog"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según su página de IA para abogados (consultada el 8 de diciembre de 2026), Wabog vigila los procesos en la Rama Judicial, Publicaciones Procesales, SAMAI, SIUGJ y los casos de la Fiscalía, lee cada auto nuevo y lo resume con el fragmento y la página de donde sale cada dato, y propone el término para que usted lo confirme en su agenda. También genera borradores de contestación y de recursos a partir de la providencia, que usted revisa y ajusta antes de radicar. El aviso llega por WhatsApp o correo, y hay prueba gratis de 15 días."
+    },
+    {
+      "type": "cta_pill",
+      "label": "IA para abogados: del auto admisorio al borrador de contestación",
+      "href": "https://wabog.com/ia-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Puedo usar IA para contestar una demanda en Colombia?",
+          "answer": "Sí. Ninguna norma lo prohíbe. Usted sigue respondiendo por el contenido del escrito: debe verificar cada hecho, cita y prueba antes de radicarlo. La Corte Suprema, en el Auto AC739-2026, sancionó a un abogado por citar sentencias inexistentes generadas con IA."
+        },
+        {
+          "question": "¿Qué pasa si la contestación no se pronuncia sobre un hecho?",
+          "answer": "Según el artículo 97 del Código General del Proceso, la falta de pronunciamiento expreso sobre los hechos hace presumir ciertos los hechos susceptibles de confesión contenidos en la demanda, salvo que la ley le atribuya otro efecto."
+        },
+        {
+          "question": "¿Cuántos días tengo para contestar la demanda?",
+          "answer": "Depende del proceso. En el proceso verbal el traslado es de 20 días (art. 369 CGP) y en el verbal sumario de 10 días (art. 391 CGP). Cuente el término desde la notificación del auto admisorio, con las reglas de la Ley 2213 de 2022 si fue por correo."
+        },
+        {
+          "question": "¿Las excepciones previas van en la contestación?",
+          "answer": "En el proceso verbal se formulan dentro del término del traslado, pero en escrito separado que exprese las razones y los hechos en que se fundamentan (art. 101 CGP). En el verbal sumario se alegan mediante recurso de reposición contra el auto admisorio."
+        },
+        {
+          "question": "¿Puedo pegar la demanda completa en ChatGPT?",
+          "answer": "Mejor no con los datos reales. Reemplace nombres, cédulas, direcciones y datos sensibles por etiquetas antes de subirla, y revise si la herramienta usa sus conversaciones para entrenar. La Ley 1581 de 2012 exige tratar los datos personales con seguridad y confidencialidad."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=48425",
+      "title": "Función Pública – Código General del Proceso, Ley 1564 de 2012 (arts. 96, 97, 101, 369 y 391)"
+    },
+    {
+      "type": "embed",
+      "url": "https://procesal.uexternado.edu.co/codigo-general/articulo-97-falta-de-contestacion-o-contestacion-deficiente-de-la-demanda/",
+      "title": "Universidad Externado – Art. 97 CGP: falta de contestación o contestación deficiente de la demanda"
+    },
+    {
+      "type": "embed",
+      "url": "https://procesal.uexternado.edu.co/codigo-general/articulo-101-oportunidad-y-tramite-de-las-excepciones-previas/",
+      "title": "Universidad Externado – Art. 101 CGP: oportunidad y trámite de las excepciones previas"
+    },
+    {
+      "type": "embed",
+      "url": "https://procesal.uexternado.edu.co/codigo-general/articulo-369-traslado-de-la-demanda/",
+      "title": "Universidad Externado – Art. 369 CGP: traslado de la demanda en el proceso verbal"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=187626",
+      "title": "Función Pública – Ley 2213 de 2022 (art. 3, deberes de los sujetos procesales; art. 8, notificaciones personales)"
+    },
+    {
+      "type": "embed",
+      "url": "https://cortesuprema.gov.co/sala-civil-agraria-y-rural-sanciona-a-abogado-por-temeridad-procesal-al-citar-textos-legales-y-referencias-jurisprudenciales-apocrifas-generadas-por-la-ia/",
+      "title": "Corte Suprema – Sala Civil sanciona a abogado por citas apócrifas generadas por IA (Auto AC739-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/consejo-superior-de-la-judicatura/-/consejo-superior-de-la-judicatura-expidi%C3%B3-lineamientos-para-el-uso-responsable-y-seguro-de-la-ia-generativa-en-la-rama-judicial",
+      "title": "Consejo Superior de la Judicatura – Lineamientos para el uso de la IA generativa en la Rama Judicial (Acuerdo PCSJA24-12243)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2024/T-323-24.htm",
+      "title": "Corte Constitucional – Sentencia T-323 de 2024 (uso de IA generativa en un proceso de tutela)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html",
+      "title": "Secretaría del Senado – Ley Estatutaria 1581 de 2012 (protección de datos personales)"
+    },
+    {
+      "type": "embed",
+      "url": "https://sedeelectronica.sic.gov.co/sites/default/files/normativa/Circular%20Externa%20No.%20002%20del%2021%20de%20agosto%20de%202024.pdf",
+      "title": "Superintendencia de Industria y Comercio – Circular Externa 002 de 2024 (datos personales en sistemas de IA)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/ia-para-abogados/",
+      "title": "Wabog – IA para abogados: vigilancia, resúmenes de autos y borradores de contestación (consultado el 8-dic-2026)"
+    }
+  ]
+}
