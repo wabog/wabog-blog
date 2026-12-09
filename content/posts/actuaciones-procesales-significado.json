@@ -1,0 +1,322 @@
+{
+  "slug": "actuaciones-procesales-significado",
+  "title": "Actuaciones procesales: qué significa «al despacho» y más",
+  "date": "2026-12-09",
+  "tags": [
+    {
+      "slug": "vigilancia-judicial",
+      "name": "Vigilancia judicial"
+    }
+  ],
+  "excerpt": "Actuaciones procesales y su significado: qué es al despacho, fijación en estado, constancia secretarial, traslado o envío al superior, y qué hacer.",
+  "coverImage": "/covers/actuaciones-procesales-significado.webp",
+  "readingTime": 9,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "Las actuaciones procesales que aparecen en la consulta de procesos son el registro de lo que pasa en el expediente. «Al despacho» significa que el expediente pasó al juez para que decida: según el artículo 120 del CGP, tiene 10 días para dictar un auto y 40 para una sentencia fuera de audiencia. «Fijación estado» indica que la providencia se notificó por estado, y desde el día siguiente corre el término (artículos 295 y 118). Un «traslado» abre un plazo para pronunciarse, por regla general de tres días. La consulta informa; lo que cuenta para los términos es el estado."
+    },
+    {
+      "type": "paragraph",
+      "text": "Las actuaciones procesales son las anotaciones que el despacho registra cada vez que pasa algo en un proceso: llega un memorial, el expediente entra al juez, se dicta un auto, se notifica por estado o se envía al superior. En la Consulta de Procesos Nacional Unificada, en SAMAI, en SIUGJ o en TYBA ese historial aparece como el «movimiento del proceso», y entender qué significa cada línea es lo que permite saber si hay un plazo corriendo. Esta guía explica el significado de las actuaciones más frecuentes, qué norma las regula y qué hacer con cada una."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo leer el movimiento de un proceso en la consulta"
+    },
+    {
+      "type": "paragraph",
+      "text": "En la Consulta de Procesos Nacional Unificada (CPNU), la pestaña de actuaciones muestra una tabla con estas columnas: fecha de actuación, actuación, anotación, fecha en que inicia el término, fecha en que finaliza el término y fecha de registro. Así se ve en las capturas de la consulta que los propios juzgados publican en ramajudicial.gov.co."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Fecha de actuación: el día en que ocurrió el hecho, por ejemplo la fecha del auto.",
+        "Actuación: el nombre corto de lo que pasó («Auto admite demanda», «Fijación estado», «Al despacho»).",
+        "Anotación: el detalle que agrega el despacho; a veces trae lo decidido o la fecha de una audiencia.",
+        "Fecha inicia y finaliza término: cuando el despacho las diligencia, marcan el plazo que abrió la actuación. Si están vacías, no significa que no haya plazo.",
+        "Fecha de registro: el día en que el despacho cargó la actuación en el sistema, que puede ser posterior a la fecha de actuación."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "La consulta informa; el estado notifica",
+      "text": "La Corte Constitucional, en la Sentencia T-398 de 2023, describió la consulta de procesos como un registro que da publicidad a las actuaciones y facilita la consulta. Los autos que no se notifican de otra forma se notifican por estado (artículo 295 del CGP). Si la consulta y el estado no coinciden, el término se cuenta desde el estado."
+    },
+    {
+      "type": "image",
+      "src": "/images/actuaciones-procesales-significado/ciclo-de-una-actuacion.webp",
+      "alt": "Ciclo de una actuación en un proceso judicial: llega un memorial, el expediente pasa al despacho, el juez dicta un auto, se fija en estado y desde el día hábil siguiente corre el término",
+      "caption": "El orden habitual de las anotaciones: del memorial al término."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué significa cada actuación procesal"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Recepción de memorial"
+    },
+    {
+      "type": "paragraph",
+      "text": "Indica que una parte o un tercero presentó un escrito. Según el artículo 109 del Código General del Proceso, el secretario deja constancia de la fecha y hora de presentación y agrega el escrito al expediente; solo lo ingresa de inmediato al despacho cuando el juez debe pronunciarse sobre él fuera de audiencia. El mismo artículo dice que los memoriales se entienden presentados a tiempo si se reciben antes del cierre del despacho del día en que vence el término. Qué hacer: si el memorial es de la contraparte, pida o descargue el escrito; puede venir un traslado."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Al despacho"
+    },
+    {
+      "type": "paragraph",
+      "text": "Es una de las anotaciones que más dudas genera. «Al despacho» (o «ingreso al despacho») significa que el expediente pasó de la secretaría al juez para que tome una decisión: admitir la demanda, resolver una solicitud o un recurso, o dictar sentencia. No es una decisión en sí misma. El artículo 120 del CGP dice que, en las actuaciones por fuera de audiencia, los jueces deben dictar los autos en 10 días y las sentencias en 40, contados desde que el expediente pasa al despacho. Qué hacer: esperar el auto y revisar los estados de los días siguientes. A veces la anotación precisa el motivo, como «al despacho para sentencia»."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Constancia o informe secretarial"
+    },
+    {
+      "type": "paragraph",
+      "text": "Es la nota con la que el secretario deja registro de un hecho del expediente y lo pone en conocimiento del juez. En las providencias que publican los juzgados suele empezar con «Informe secretarial» o «Constancia secretarial» y la fórmula «al despacho del señor juez», e informa, por ejemplo, que venció un término sin que la parte se pronunciara o que llegó una contestación. Qué hacer: leerla con cuidado, porque anticipa la decisión que viene; si dice que un término venció en silencio y usted sí actuó, conviene advertirlo al despacho cuanto antes."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Auto que admite, inadmite o rechaza la demanda"
+    },
+    {
+      "type": "paragraph",
+      "text": "Es la primera decisión del juez sobre la demanda. Según el artículo 90 del CGP, si la inadmite debe señalar con precisión los defectos, y el demandante tiene cinco días para subsanarlos so pena de rechazo; vencido ese plazo, el juez decide si la admite o la rechaza. El auto de inadmisión no admite recursos. Qué hacer: abrir el auto el mismo día y contar los cinco días desde el día siguiente a su notificación por estado."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Fijación en estado"
+    },
+    {
+      "type": "paragraph",
+      "text": "Significa que una providencia se notificó por estado. El artículo 295 del CGP dice que el estado se publica el día siguiente a la fecha de la providencia, y el artículo 118 que el término concedido fuera de audiencia corre desde el día siguiente al de la notificación. Desde la Ley 2213 de 2022 (artículo 9), el estado se fija virtualmente y con la providencia insertada, salvo las que decretan medidas cautelares, mencionan a menores o tienen reserva. Qué hacer: anotar el vencimiento ese mismo día. Dónde se publican los estados según el despacho lo explicamos en otra guía:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Estados electrónicos de la Rama Judicial: dónde consultarlos",
+      "href": "https://blog.wabog.com/estados-electronicos-rama-judicial/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Traslado y fijación en lista"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un traslado abre la oportunidad para que una parte se pronuncie sobre un escrito, como un recurso o unas excepciones. Según el artículo 110 del CGP, salvo norma en contrario, el traslado por fuera de audiencia se surte en secretaría por tres días, no requiere auto y se incluye en una lista que se mantiene un día a disposición de las partes; el término corre desde el día siguiente. Por eso en la consulta puede verse «Fijación en lista» o «Traslado art. 110». Si la parte que presentó el escrito lo envió a las demás por canal digital, el artículo 9 de la Ley 2213 de 2022 dice que el traslado se entiende hecho dos días hábiles después del envío. Qué hacer: revisar si el escrito le llegó al correo y contar desde la fecha que corresponda."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Envío al superior"
+    },
+    {
+      "type": "paragraph",
+      "text": "Indica que el expediente, o una copia, se remitió al tribunal o juez de segunda instancia, casi siempre por una apelación. El artículo 324 del CGP dice que el secretario debe remitirlo dentro de los cinco días siguientes al momento que señala la norma (para los autos, una vez surtido el traslado de la sustentación). Qué hacer: averiguar el despacho de segunda instancia y empezar a vigilar el proceso allí, porque las actuaciones siguientes ya no aparecen en el juzgado de origen."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Archivo"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según el artículo 122 del CGP, el expediente de cada proceso concluido se archiva conforme a la reglamentación del Consejo Superior de la Judicatura. En la consulta suele verse como «Archivo» o «Archivo definitivo». Qué hacer: si no esperaba que el proceso terminara, revise las actuaciones anteriores (una sentencia, una terminación por pago o un desistimiento tácito) y pida la providencia al despacho."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Resumen: actuación, significado y qué hacer"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Actuación",
+        "Qué significa",
+        "Qué hacer"
+      ],
+      "rows": [
+        [
+          "Recepción de memorial",
+          "Llegó un escrito al expediente (CGP 109)",
+          "Leerlo; puede venir un traslado"
+        ],
+        [
+          "Al despacho",
+          "El expediente pasó al juez para decidir (CGP 120)",
+          "Revisar los estados de los días siguientes"
+        ],
+        [
+          "Constancia secretarial",
+          "Nota del secretario al juez sobre un hecho del proceso",
+          "Leerla: anticipa la decisión"
+        ],
+        [
+          "Auto inadmite demanda",
+          "Hay defectos que corregir (CGP 90)",
+          "Subsanar en 5 días desde la notificación"
+        ],
+        [
+          "Fijación estado",
+          "La providencia quedó notificada (CGP 295)",
+          "Contar el término desde el día siguiente"
+        ],
+        [
+          "Traslado / fijación en lista",
+          "Corre un plazo para pronunciarse (CGP 110)",
+          "Contestar dentro del término"
+        ],
+        [
+          "Envío al superior",
+          "El expediente va a segunda instancia (CGP 324)",
+          "Vigilar el proceso en el despacho superior"
+        ],
+        [
+          "Archivo",
+          "El proceso concluyó (CGP 122)",
+          "Confirmar el motivo con la providencia"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cuando no hay movimiento en el proceso"
+    },
+    {
+      "type": "paragraph",
+      "text": "Que la consulta no muestre actuaciones nuevas no siempre es buena noticia. Un proceso quieto mucho tiempo por inactividad de la parte puede terminar por desistimiento tácito, y un proceso que no aparece puede estar en otro sistema (SAMAI para lo contencioso administrativo, SIUGJ en los despachos que ya migraron). Antes de concluir que no hay novedades, revise el estado del día y el portal correcto. Lo explicamos en la guía de seguimiento por portal:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Seguimiento de procesos judiciales: guía por portal",
+      "href": "https://blog.wabog.com/seguimiento-de-procesos-judiciales/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Vigilancia de procesos judiciales sin revisar cada actuación a mano"
+    },
+    {
+      "type": "paragraph",
+      "text": "Leer una actuación toma un minuto. Lo difícil es revisar el movimiento de 50 o 100 procesos cada día hábil, en varios portales, y no pasar por alto un «Fijación estado» o un traslado. Para eso muchas firmas y casas de cobranza usan un software de vigilancia judicial. Según wabog.com, Wabog consulta todos los días, incluidos sábados y domingos, la Consulta de Procesos Nacional Unificada, Publicaciones Procesales, SAMAI, SIUGJ y TYBA, y cuando hay una actuación nueva avisa por WhatsApp o correo con un resumen del auto hecho con IA. Se puede probar 15 días gratis."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Vigilancia de procesos judiciales: software de vigilancia judicial para abogados y firmas",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si todavía consulta sus procesos a mano en la CPNU, esta guía explica la búsqueda por radicado y por nombre:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Consulta de Procesos Nacional Unificada: cómo usarla",
+      "href": "https://blog.wabog.com/consulta-de-procesos-nacional-unificada/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Qué significa «al despacho» en un proceso judicial?",
+          "answer": "Que el expediente pasó de la secretaría al juez para que tome una decisión, como admitir la demanda, resolver un recurso o dictar sentencia. Según el artículo 120 del CGP, fuera de audiencia el juez tiene 10 días para dictar un auto y 40 para una sentencia desde que el expediente pasa al despacho."
+        },
+        {
+          "question": "¿Qué significa «fijación estado» en la consulta de procesos?",
+          "answer": "Que una providencia se notificó por estado (artículo 295 del CGP). El término que concede corre desde el día hábil siguiente a la notificación (artículo 118)."
+        },
+        {
+          "question": "¿Desde cuándo cuento el término: desde la fecha de actuación o desde la de registro?",
+          "answer": "Desde ninguna de las dos: desde el día siguiente a la notificación, que para los autos fuera de audiencia es el estado. La fecha de registro solo indica cuándo el despacho cargó la actuación en el sistema."
+        },
+        {
+          "question": "¿Qué es el movimiento de un proceso en la Rama Judicial?",
+          "answer": "Es el historial de actuaciones que el despacho registra en la consulta de procesos: memoriales, ingresos al despacho, autos, estados, traslados y envíos al superior, con su fecha y anotación."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "https://procesal.uexternado.edu.co/codigo-general/articulo-109-presentacion-y-tramite-de-memoriales-e-incorporacion-de-escritos-y-comunicaciones/",
+      "title": "Universidad Externado – Código General del Proceso, artículo 109: presentación y trámite de memoriales"
+    },
+    {
+      "type": "embed",
+      "url": "https://procesal.uexternado.edu.co/codigo-general/articulo-120-terminos-para-dictar-las-providencias-judiciales-por-fuera-de-audiencia/",
+      "title": "Universidad Externado – Código General del Proceso, artículo 120: términos para dictar providencias fuera de audiencia"
+    },
+    {
+      "type": "embed",
+      "url": "https://procesal.uexternado.edu.co/codigo-general/articulo-122-formacion-y-archivo-de-los-expedientes/",
+      "title": "Universidad Externado – Código General del Proceso, artículo 122: formación y archivo de los expedientes"
+    },
+    {
+      "type": "embed",
+      "url": "https://procesal.uexternado.edu.co/codigo-general/articulo-295-notificaciones-por-estado/",
+      "title": "Universidad Externado – Código General del Proceso, artículo 295: notificaciones por estado"
+    },
+    {
+      "type": "embed",
+      "url": "https://procesal.uexternado.edu.co/codigo-general/articulo-118-computo-de-terminos/",
+      "title": "Universidad Externado – Código General del Proceso, artículo 118: cómputo de términos"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=48425",
+      "title": "Función Pública – Ley 1564 de 2012, Código General del Proceso (artículos 90, 110 y 324)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=187626",
+      "title": "Función Pública – Ley 2213 de 2022 (artículo 9, notificación por estado y traslados)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2023/T-398-23.htm",
+      "title": "Corte Constitucional – Sentencia T-398 de 2023"
+    },
+    {
+      "type": "embed",
+      "url": "https://consultaprocesos.ramajudicial.gov.co/Procesos/NumeroRadicacion",
+      "title": "Rama Judicial – Consulta de Procesos Nacional Unificada (búsqueda por radicación)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/36156152/120930362/Corre+Traslado+Excepciones+Previas.+Proceso+049-2021-00283-00.pdf/9c07e33c-690f-4a6f-9859-0b7e96806934",
+      "title": "Rama Judicial – Captura de actuaciones de la consulta de procesos publicada por un juzgado (columnas de la tabla)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/36546767/59269714/providenciasunidas.pdf/994c6e96-fbd0-4860-8b35-272886d9719d",
+      "title": "Rama Judicial – Providencias de un juzgado con informe secretarial «al despacho del señor juez»"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/vigilancia-judicial/",
+      "title": "Wabog – Software de vigilancia judicial (consultado el 9-dic-2026)"
+    }
+  ]
+}
