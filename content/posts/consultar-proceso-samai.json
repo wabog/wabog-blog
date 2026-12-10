@@ -1,14 +1,15 @@
 {
   "slug": "consultar-proceso-samai",
-  "title": "Cómo consultar un proceso en SAMAI paso a paso",
+  "title": "SAMAI consulta de procesos por radicado, nombre y estados",
   "date": "2026-11-24",
+  "updatedAt": "2026-12-10",
   "tags": [
     {
       "slug": "vigilancia-judicial",
       "name": "Vigilancia judicial"
     }
   ],
-  "excerpt": "Cómo consultar un proceso en SAMAI: radicado de 23 dígitos, actuaciones, estados y documentos del Consejo de Estado y juzgados administrativos.",
+  "excerpt": "SAMAI consulta de procesos paso a paso: busque por radicado de 23 dígitos o por nombre de la parte, lea actuaciones y estados y reciba avisos de cambios.",
   "coverImage": "/covers/consultar-proceso-samai.webp",
   "readingTime": 7,
   "author": "Wabog",
@@ -62,7 +63,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Cómo consultar un proceso en SAMAI paso a paso"
+      "text": "SAMAI consulta de procesos por radicado, paso a paso"
     },
     {
       "type": "paragraph",
@@ -87,7 +88,7 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "Si no tiene el radicado"
+      "text": "Consulta de procesos en SAMAI por nombre de la parte"
     },
     {
       "type": "paragraph",
@@ -105,7 +106,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Cómo leer las actuaciones y los estados en SAMAI"
+      "text": "SAMAI estados y actuaciones: cómo leerlos"
     },
     {
       "type": "paragraph",
@@ -178,6 +179,11 @@
       "type": "cta_pill",
       "label": "Vigilancia de procesos en SAMAI para abogados y firmas",
       "href": "https://wabog.com/vigilancia-samai/"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Software de vigilancia judicial: SAMAI, SIUGJ y Rama Judicial en un solo lugar",
+      "href": "https://wabog.com/vigilancia-judicial/"
     },
     {
       "type": "paragraph",
