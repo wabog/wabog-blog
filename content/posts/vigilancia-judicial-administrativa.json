@@ -8,9 +8,9 @@
       "name": "Vigilancia judicial"
     }
   ],
-  "excerpt": "Vigilancia judicial administrativa en Colombia: qué es, cuándo pedirla ante el Consejo Seccional, requisitos, cómo radicarla en línea y plazos del trámite.",
+  "excerpt": "Vigilancia judicial administrativa: qué es, requisitos del Acuerdo PSAA11-8716, cómo radicarla en línea (también en Bogotá) y plazos del trámite.",
   "coverImage": "/covers/vigilancia-judicial-administrativa.webp",
-  "readingTime": 7,
+  "readingTime": 8,
   "author": "Wabog",
   "blocks": [
     {
@@ -66,7 +66,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Requisitos de la solicitud de vigilancia judicial administrativa"
+      "text": "Requisitos de la vigilancia judicial: artículo 3 del Acuerdo PSAA11-8716"
     },
     {
       "type": "paragraph",
@@ -111,6 +111,19 @@
     {
       "type": "paragraph",
       "text": "Según la Rama Judicial, el servicio en línea es gratuito. Algunos Consejos Seccionales todavía publican formatos en PDF o Word para enviar por correo o radicar en ventanilla; antes de usarlos, revise en la página de su seccional si siguen vigentes, porque el canal general ya es el aplicativo."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Vigilancia judicial administrativa en Bogotá"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si el despacho está en Bogotá, la solicitud se dirige al Consejo Seccional de la Judicatura de Bogotá, que publica en su página de la Rama Judicial una sección de Vigilancia Judicial. El canal es el mismo aplicativo nacional: en vigilancias.ramajudicial.gov.co se elige «Radicar solicitud», luego el Consejo Seccional de Bogotá y después el despacho. Según el manual de usuario ciudadano, el sistema pide el tipo y número de identificación, el nombre completo, un correo y un teléfono de contacto; al terminar muestra el número de radicado de la vigilancia y envía al correo una confirmación con ese número y un resumen de lo registrado."
+    },
+    {
+      "type": "paragraph",
+      "text": "¿Se puede radicar por correo electrónico? No encontramos una fuente oficial que indique un correo de la seccional de Bogotá para recibir vigilancias: los correos institucionales que aparecen en los directorios de la Rama Judicial son de correspondencia general. Por eso conviene usar el aplicativo y guardar la confirmación. El trámite en Bogotá sigue el mismo Acuerdo PSAA11-8716: en una resolución publicada por la seccional, por ejemplo, el Consejo decidió no abrir una vigilancia con base en el artículo 6 del acuerdo."
     },
     {
       "type": "heading",
@@ -233,6 +246,10 @@
           "answer": "En línea, en vigilancias.ramajudicial.gov.co, opción «Radicar solicitud», eligiendo el Consejo Seccional del distrito donde está el despacho. Con el número de radicado que asigna el sistema se consulta después el estado."
         },
         {
+          "question": "¿Cómo se radica una vigilancia judicial en Bogotá?",
+          "answer": "En el aplicativo vigilancias.ramajudicial.gov.co, opción «Radicar solicitud», eligiendo el Consejo Seccional de la Judicatura de Bogotá y el despacho. El sistema asigna un número de radicado y envía la confirmación al correo registrado."
+        },
+        {
           "question": "¿Quién puede pedir una vigilancia judicial administrativa?",
           "answer": "Quien aduzca un interés legítimo en el proceso, como las partes o sus apoderados. El Consejo Seccional también puede iniciarla de oficio."
         },
@@ -269,6 +286,16 @@
       "type": "embed",
       "url": "https://www.ramajudicial.gov.co/web/ventanilla/servicios/-/asset_publisher/kzguQDYxYEvs/content/id/157267327",
       "title": "Rama Judicial – Ventanilla de servicios: Vigilancia Judicial Administrativa"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/consejo-seccional-de-la-judicatura-de-bogota/vigilancia-judicial",
+      "title": "Rama Judicial – Consejo Seccional de la Judicatura de Bogotá: Vigilancia Judicial"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/3196516/19380225/VIGILANCIA.pdf/01abb126-db66-4bca-be33-cd9f5c0672b7",
+      "title": "Consejo Seccional de la Judicatura de Bogotá – Resolución de vigilancia judicial (no apertura, art. 6 del Acuerdo PSAA11-8716)"
     },
     {
       "type": "embed",
