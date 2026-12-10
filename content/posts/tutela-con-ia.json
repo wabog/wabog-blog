@@ -1,0 +1,298 @@
+{
+  "slug": "tutela-con-ia",
+  "title": "Tutela con IA: cómo redactarla y qué verificar",
+  "date": "2026-12-10",
+  "tags": [
+    {
+      "slug": "ia-legal",
+      "name": "IA para abogados"
+    },
+    {
+      "slug": "legaltech",
+      "name": "LegalTech"
+    }
+  ],
+  "excerpt": "Tutela con IA: qué exige el Decreto 2591, qué partes puede redactar la IA, un prompt de ejemplo, cómo verificar las citas y qué dijo la Corte en la T-323.",
+  "coverImage": "/covers/tutela-con-ia.webp",
+  "readingTime": 8,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "Redactar una tutela con IA es posible y puede ahorrarle tiempo, pero la acción sigue siendo suya. El Decreto 2591 de 1991 pide poco y no exige apoderado. La IA sirve para ordenar los hechos y proponer derechos y pretensiones; usted argumenta la procedencia (subsidiariedad e inmediatez), verifica cada sentencia en la relatoría y hace el juramento del artículo 37. La Corte Constitucional, en la T-323 de 2024, dejó claro que la IA apoya, pero no reemplaza el criterio de quien decide."
+    },
+    {
+      "type": "paragraph",
+      "text": "La tutela con IA es un uso frecuente de la inteligencia artificial entre abogados en Colombia: un asistente convierte en minutos el relato del cliente en hechos numerados, derechos y pretensiones. El riesgo también es claro: si la IA inventa una sentencia o elige mal el derecho, el error lo firma usted. Esta guía explica cómo repartir el trabajo y qué verificar."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué exige la ley a una acción de tutela"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 86 de la Constitución permite a toda persona reclamar ante los jueces, en todo momento y lugar, la protección inmediata de sus derechos fundamentales. El Decreto 2591 de 1991 la reglamenta y, en su artículo 14, fija el contenido de la solicitud, que debe expresar con la mayor claridad posible:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "La acción o la omisión que la motiva.",
+        "El derecho que se considera violado o amenazado.",
+        "El nombre de la autoridad pública o del particular autor de la amenaza o del agravio, si es posible identificarlo.",
+        "Las demás circunstancias relevantes para decidir.",
+        "El nombre y el lugar de residencia del solicitante."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "La misma norma consagra la informalidad: la tutela no necesita apoderado ni fórmulas especiales. Si la solicitud no permite saber qué se pide, el artículo 17 ordena al juez prevenir al solicitante para que la corrija en tres días; si no lo hace, se rechaza de plano."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Juramento y temeridad",
+      "text": "El artículo 37 del Decreto 2591 exige manifestar bajo juramento que no se ha presentado otra tutela por los mismos hechos y derechos, y el artículo 38 sanciona la actuación temeraria: si la misma tutela se presenta ante varios jueces sin motivo justificado, se rechazan o se deciden desfavorablemente todas. Pregúntele usted a su cliente."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Tutela con IA: qué partes puede preparar y cuáles son suyas"
+    },
+    {
+      "type": "image",
+      "src": "/images/tutela-con-ia/ia-y-abogado-en-la-tutela.webp",
+      "alt": "Reparto del trabajo en una tutela con IA: la IA ordena los hechos y propone derechos y pretensiones; el abogado argumenta subsidiariedad e inmediatez, verifica cada cita en la relatoría y hace el juramento y la firma",
+      "caption": "La IA acelera los pasos 1 y 2; del 3 al 5 son suyos."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Parte de la tutela",
+        "Papel de la IA"
+      ],
+      "rows": [
+        [
+          "Hechos",
+          "Los ordena en forma cronológica a partir de los documentos que usted le dé"
+        ],
+        [
+          "Derechos vulnerados",
+          "Propone cuáles; usted decide y descarta los que no pueda sostener"
+        ],
+        [
+          "Pretensiones",
+          "Redacta órdenes concretas; usted revisa que sean cumplibles"
+        ],
+        [
+          "Procedencia",
+          "Ayuda a estructurarla; los argumentos de subsidiariedad e inmediatez son suyos"
+        ],
+        [
+          "Jurisprudencia",
+          "Solo la que usted encuentre y lea en la relatoría oficial"
+        ],
+        [
+          "Juramento y firma",
+          "Ninguno: los hace el accionante o su apoderado"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo redactar una tutela con IA, paso a paso"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Reúna los soportes. La respuesta de la EPS, el derecho de petición sin respuesta o el acto que causa el daño, con sus fechas.",
+        "Quite los datos que no hacen falta. Reemplace nombres, cédulas, diagnósticos y datos de menores por etiquetas antes de pegar el texto (ver la sección de datos más abajo).",
+        "Pida los hechos numerados. Que la IA los ordene por fecha, uno por hecho, y marque lo que falte por soportar.",
+        "Decida derechos y pretensiones. Pida a la IA alternativas y escoja usted; una pretensión debe decir qué orden concreta se espera del juez y en qué plazo.",
+        "Escriba usted la procedencia. Explique por qué no hay otro medio eficaz o por qué hay un perjuicio irremediable, y por qué la tutela se presenta en un plazo razonable.",
+        "Verifique y radique. Revise cada cita, agregue el juramento del artículo 37 y radique por el canal del despacho o por la recepción de tutelas en línea de la Rama Judicial."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Una instrucción como esta sirve para el paso 3 (pegue debajo el relato y los documentos sin datos personales):"
+    },
+    {
+      "type": "code",
+      "lang": "text",
+      "code": "Actúa como abogado en Colombia.\nCon el relato de abajo, redacta\nlos hechos de una acción de\ntutela: numerados, en orden de\nfecha, uno por hecho, en tercera\npersona. Al final de cada hecho\nindica el documento que lo\nsoporta o escribe «FALTA\nSOPORTE». No cites sentencias\nni normas. No inventes fechas."
+    },
+    {
+      "type": "paragraph",
+      "text": "Separar hechos y derecho evita que la IA complete con jurisprudencia que no existe. Más plantillas de este tipo:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Prompts para abogados: 7 plantillas para litigar",
+      "href": "https://blog.wabog.com/prompts-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Procedencia: subsidiariedad e inmediatez"
+    },
+    {
+      "type": "paragraph",
+      "text": "Aquí se caen muchas tutelas, y la IA ayuda poco porque todo depende de los hechos. La subsidiariedad viene del propio artículo 86: la tutela solo procede cuando el afectado no dispone de otro medio de defensa judicial, salvo que se use como mecanismo transitorio para evitar un perjuicio irremediable. Según el artículo 6 del Decreto 2591, ese otro medio se aprecia en concreto, según su eficacia."
+    },
+    {
+      "type": "paragraph",
+      "text": "La inmediatez es creación de la jurisprudencia. La tutela no tiene término de caducidad, pero la Corte Constitucional, desde la sentencia SU-961 de 1999, exige presentarla en un plazo razonable, que el juez valora según las circunstancias de cada caso. Si entre el hecho y la tutela pasó mucho tiempo, explique por qué: un asistente de IA no conoce esas razones."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué verificar antes de radicar"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Cada sentencia citada existe y dice lo que el escrito afirma: búsquela por número en la relatoría de la Corte Constitucional y lea el aparte.",
+        "Las fechas, valores y nombres del escrito coinciden con los documentos.",
+        "Los derechos invocados corresponden a los hechos y no hay pretensiones que el juez de tutela no pueda conceder.",
+        "El juramento del artículo 37 está y es cierto.",
+        "No quedaron etiquetas ni frases de la IA en el escrito final."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "El riesgo de las citas no es teórico. En el Auto AC739-2026 la Sala de Casación Civil de la Corte Suprema multó con 15 salarios mínimos a un abogado que citó sentencias inexistentes generadas con IA. Cómo buscar y comprobar jurisprudencia con estas herramientas:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Búsqueda de jurisprudencia con IA: cómo verificar cada cita",
+      "href": "https://blog.wabog.com/busqueda-de-jurisprudencia-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Los datos del accionante"
+    },
+    {
+      "type": "paragraph",
+      "text": "Muchas tutelas tratan de salud, de menores o de situaciones de vulnerabilidad, que son datos sensibles. La Ley 1581 de 2012 les da protección especial, y la Superintendencia de Industria y Comercio, en la Circular Externa 002 de 2024, pidió que el tratamiento de datos personales en sistemas de inteligencia artificial sea idóneo, necesario, razonable y proporcional. Use etiquetas (ACCIONANTE, EPS, MENOR) y no suba historias clínicas a herramientas de uso general."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Lo que enseña la T-323 de 2024"
+    },
+    {
+      "type": "paragraph",
+      "text": "El caso de referencia sobre IA en Colombia es, precisamente, una tutela. Un menor diagnosticado con trastorno del espectro autista pidió que se le exonerara de copagos y cuotas moderadoras, y el juez de segunda instancia consultó ChatGPT e incluyó las preguntas y respuestas en la motivación de su fallo. La Sala Segunda de Revisión de la Corte Constitucional, en la sentencia T-323 del 2 de agosto de 2024, concluyó que no hubo reemplazo de la función judicial porque el juez usó la herramienta después de tomar la decisión, pero encontró que no se cumplieron a cabalidad los principios de transparencia y responsabilidad. Ordenó al Consejo Superior de la Judicatura divulgar lineamientos sobre la IA generativa en la Rama Judicial, que se expidieron en el Acuerdo PCSJA24-12243."
+    },
+    {
+      "type": "paragraph",
+      "text": "La lección vale también para el abogado: el razonamiento y la responsabilidad no se delegan. La misma lógica, aplicada a otro escrito:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Contestación de demanda con IA: guía paso a paso",
+      "href": "https://blog.wabog.com/contestar-demanda-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Después de radicar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según el artículo 86, entre la solicitud de tutela y su resolución no pueden pasar más de diez días; la Corte Constitucional, en la sentencia C-122 de 2018, precisó que ese plazo rige el fallo de primera instancia. El artículo 31 del Decreto 2591 permite impugnar el fallo dentro de los tres días siguientes a su notificación. Son plazos cortos."
+    },
+    {
+      "type": "paragraph",
+      "text": "Según su página de IA para abogados (consultada el 10 de diciembre de 2026), Wabog vigila los procesos por su radicado en la Rama Judicial, Publicaciones Procesales, SAMAI y SIUGJ, lee cada auto nuevo, lo resume con el fragmento y la página de donde sale cada dato y avisa por WhatsApp o correo. Su Asistente IA busca jurisprudencia con enlaces para verificar cada fuente y redacta borradores (un derecho de petición, un memorial) que usted revisa. Tiene prueba gratis de 15 días."
+    },
+    {
+      "type": "cta_pill",
+      "label": "IA para abogados: jurisprudencia con fuentes y borradores que usted revisa",
+      "href": "https://wabog.com/ia-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Se puede redactar una tutela con inteligencia artificial?",
+          "answer": "Sí. Ninguna norma lo prohíbe. Quien presenta la tutela responde por su contenido: debe verificar los hechos, las citas y el juramento del artículo 37 del Decreto 2591 de 1991 antes de radicarla."
+        },
+        {
+          "question": "¿La IA puede buscar la jurisprudencia para la tutela?",
+          "answer": "Puede ayudar a encontrarla, pero cada sentencia debe comprobarse en la relatoría oficial antes de citarla. En el Auto AC739-2026 la Corte Suprema multó a un abogado por citar sentencias inexistentes generadas con IA."
+        },
+        {
+          "question": "¿Qué dijo la Corte Constitucional sobre el uso de ChatGPT en una tutela?",
+          "answer": "En la sentencia T-323 de 2024 aceptó que la IA generativa puede apoyar la labor judicial, pero no reemplazar el razonamiento del juez, y exigió transparencia y responsabilidad en su uso."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_2591_1991.html",
+      "title": "Secretaría del Senado – Decreto 2591 de 1991 (arts. 6, 14, 17, 31, 37 y 38)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2018/c-122-18.htm",
+      "title": "Corte Constitucional – Sentencia C-122 de 2018 (plazo de diez días del artículo 86)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/1999/su961-99.htm",
+      "title": "Corte Constitucional – Sentencia SU-961 de 1999 (inmediatez y plazo razonable)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2024/T-323-24.htm",
+      "title": "Corte Constitucional – Sentencia T-323 de 2024 (uso de IA generativa en un proceso de tutela)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/consejo-superior-de-la-judicatura/-/consejo-superior-de-la-judicatura-expidi%C3%B3-lineamientos-para-el-uso-responsable-y-seguro-de-la-ia-generativa-en-la-rama-judicial",
+      "title": "Consejo Superior de la Judicatura – Lineamientos para el uso de la IA generativa en la Rama Judicial (Acuerdo PCSJA24-12243)"
+    },
+    {
+      "type": "embed",
+      "url": "https://cortesuprema.gov.co/sala-civil-agraria-y-rural-sanciona-a-abogado-por-temeridad-procesal-al-citar-textos-legales-y-referencias-jurisprudenciales-apocrifas-generadas-por-la-ia/",
+      "title": "Corte Suprema – Sala Civil sanciona a abogado por citas apócrifas generadas por IA (Auto AC739-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html",
+      "title": "Secretaría del Senado – Ley Estatutaria 1581 de 2012 (protección de datos personales)"
+    },
+    {
+      "type": "embed",
+      "url": "https://sedeelectronica.sic.gov.co/sites/default/files/normativa/Circular%20Externa%20No.%20002%20del%2021%20de%20agosto%20de%202024.pdf",
+      "title": "Superintendencia de Industria y Comercio – Circular Externa 002 de 2024 (datos personales en sistemas de IA)"
+    },
+    {
+      "type": "embed",
+      "url": "https://procesojudicial.ramajudicial.gov.co/TutelaEnLinea",
+      "title": "Rama Judicial – Recepción de tutela y hábeas corpus en línea"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/ia-para-abogados/",
+      "title": "Wabog – IA para abogados (consultado el 10-dic-2026)"
+    }
+  ]
+}
