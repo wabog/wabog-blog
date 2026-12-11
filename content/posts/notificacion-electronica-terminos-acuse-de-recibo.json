@@ -200,6 +200,11 @@
     },
     {
       "type": "cta_pill",
+      "label": "Vigilancia de procesos judiciales: el término corre desde el estado",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "cta_pill",
       "label": "Deja de revisar la Rama Judicial a mano",
       "href": "https://blog.wabog.com/como-dejar-de-revisar-manualmente-la-rama-judicial-todos-los-dias/"
     },
