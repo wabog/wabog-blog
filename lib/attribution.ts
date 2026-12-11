@@ -40,7 +40,8 @@ export function captureAttribution(): Attribution {
 }
 
 export function decorateOutboundLinks(attribution: Attribution) {
-  if (!attribution.first) return;
+  // GROWTH-97: sin campaña, igual se decora si hay referrer externo (p. ej. ChatGPT).
+  if (!attribution.first && !core.externalReferrer(attribution.referrer)) return;
   document.querySelectorAll<HTMLAnchorElement>("a[href]").forEach((link) => {
     try {
       const url = new URL(link.getAttribute("href") || "", window.location.href);

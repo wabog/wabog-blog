@@ -18,3 +18,15 @@ test('unknown payload fields and invalid envelope dates are never forwarded',()=
  assert(!core.appUrl(data).includes('private'));
  assert.equal(core.capture(null,'?wbg_touches=bad','/','',last).first,undefined);
 });
+test('GROWTH-97: an AI arrival without campaign forwards only the referrer origin',()=>{
+ const data=core.capture(null,'','/blog/articulo','https://chatgpt.com/c/123?q=privado',first);
+ assert.equal(data.first,undefined);
+ assert.equal(core.externalReferrer(data.referrer),'https://chatgpt.com/');
+ const url=new URL(core.decorateUrl('https://app.wabog.com/',data));
+ assert.equal(url.searchParams.get('wbg_referrer'),'https://chatgpt.com/');
+ assert.equal(url.searchParams.get('wbg_first_seen'),first);
+ assert.equal(url.searchParams.get('wbg_landing'),'/blog/articulo');
+ assert.equal(url.searchParams.has('wbg_touches'),false);
+ assert(!url.toString().includes('privado'));
+ assert.equal(core.decorateUrl('https://app.wabog.com/',core.capture(null,'','/','https://wabog.com/',first)),'https://app.wabog.com/');
+});
