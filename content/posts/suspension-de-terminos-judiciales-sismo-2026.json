@@ -187,6 +187,11 @@
     },
     {
       "type": "cta_pill",
+      "label": "Software de vigilancia judicial: vigilancia de procesos judiciales en todos sus juzgados",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "cta_pill",
       "label": "Cómo dejar de revisar manualmente la Rama Judicial",
       "href": "https://blog.wabog.com/como-dejar-de-revisar-manualmente-la-rama-judicial-todos-los-dias/"
     },
