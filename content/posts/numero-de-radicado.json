@@ -1,0 +1,332 @@
+{
+  "slug": "numero-de-radicado",
+  "title": "Número de radicado: qué significan sus 23 dígitos",
+  "date": "2026-12-11",
+  "tags": [
+    {
+      "slug": "vigilancia-judicial",
+      "name": "Vigilancia judicial"
+    }
+  ],
+  "excerpt": "Número de radicado de 23 dígitos: qué significa cada parte (despacho, año, consecutivo e instancia), dónde encontrarlo y errores comunes al consultarlo.",
+  "coverImage": "/covers/numero-de-radicado.webp",
+  "readingTime": 7,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "El número de radicado de un proceso judicial en Colombia tiene 23 dígitos. Los 12 primeros identifican el despacho: código DANE del municipio (5), corporación o juzgado (2), especialidad (2) y número del despacho (3). Los 11 restantes identifican el proceso: año (4), consecutivo de radicación (5) y consecutivo de recursos o instancia (2). Lo fijó el Acuerdo 201 de 1997 del Consejo Superior de la Judicatura y lo recordó la Circular PCSJC19-7 de 2019. Se encuentra en el acta de reparto y en el encabezado de autos y actas, y se escribe completo, sin guiones ni espacios, en la Consulta de Procesos Nacional Unificada, SAMAI, SIUGJ y TYBA."
+    },
+    {
+      "type": "paragraph",
+      "text": "El número de radicado es la cédula del proceso: con él se consulta el expediente, se radican memoriales y se hace la vigilancia de procesos judiciales en cualquier portal de la Rama Judicial. Sin embargo, pocas veces se explica qué significa cada parte de sus 23 dígitos. Entenderlo sirve para algo muy práctico: saber de un vistazo en qué ciudad y en qué juzgado está un proceso, detectar un dígito mal copiado y entender por qué un proceso «no aparece» cuando cambia de instancia."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué es el número de radicado de 23 dígitos"
+    },
+    {
+      "type": "paragraph",
+      "text": "Es el Código Único de Radicación de Procesos. Lo creó el Consejo Superior de la Judicatura con el Acuerdo 201 de 1997, que definió un código para cada corporación, juzgado y entidad de la Rama Judicial y, a continuación, un código para cada proceso. El acuerdo lo hizo obligatorio desde el 1.º de enero de 1998 para todos los despachos, estuvieran o no sistematizados."
+    },
+    {
+      "type": "paragraph",
+      "text": "En mayo de 2019, la Circular PCSJC19-7 recordó la regla, según la transcribe el boletín Judinotas de la Rama Judicial: el código se estructura en 23 dígitos; los doce primeros identifican la ubicación geográfica de los despachos judiciales en el territorio nacional y los once restantes son el código del proceso, que contiene el año, el número consecutivo de radicación y el consecutivo de recursos."
+    },
+    {
+      "type": "image",
+      "src": "/images/numero-de-radicado/radicado-23-digitos-por-bloques.webp",
+      "alt": "Esquema del número de radicado de 23 dígitos dividido en cuatro bloques con el ejemplo 11001-31-03-005-2024-00123-00: lugar (11001, código DANE de Bogotá), despacho (31, 03 y 005: juzgado de circuito, civil, número 5), proceso (2024 y 00123: año y consecutivo) y recursos (00, cambia con la instancia)",
+      "caption": "Los 23 dígitos en cuatro bloques. Ejemplo ilustrativo construido con los códigos del Acuerdo 201 de 1997."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué significa cada parte del número de radicado"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tome como ejemplo ilustrativo el radicado 11001-31-03-005-2024-00123-00. Los guiones solo se ponen aquí para leerlo; en los portales se escribe seguido."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dígitos",
+        "Ejemplo",
+        "Qué indica"
+      ],
+      "rows": [
+        [
+          "1 a 5",
+          "11001",
+          "Código DANE del municipio donde está el despacho (11001 es Bogotá)"
+        ],
+        [
+          "6 y 7",
+          "31",
+          "Corporación o juzgado: 31 es juzgado de circuito"
+        ],
+        [
+          "8 y 9",
+          "03",
+          "Sala o especialidad: 03 es civil"
+        ],
+        [
+          "10 a 12",
+          "005",
+          "Número del despacho: juzgado quinto"
+        ],
+        [
+          "13 a 16",
+          "2024",
+          "Año en que se radicó el proceso"
+        ],
+        [
+          "17 a 21",
+          "00123",
+          "Consecutivo de radicación del año en ese despacho"
+        ],
+        [
+          "22 y 23",
+          "00",
+          "Consecutivo de recursos: cambia con la instancia"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Los 12 primeros dígitos: el despacho"
+    },
+    {
+      "type": "paragraph",
+      "text": "El Acuerdo 201 de 1997 los divide en cuatro bloques: cinco dígitos para el código DANE del municipio, dos para el código de la corporación, juzgado o entidad, dos para la sala o especialidad y tres para el consecutivo del despacho. Algunos códigos de la tabla original del acuerdo:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Corporación o juzgado: 02 Corte Suprema de Justicia, 03 Consejo de Estado, 22 tribunal superior, 23 tribunal administrativo, 31 juzgado de circuito, 33 juzgado administrativo y 40 juzgado municipal.",
+        "Especialidad: 03 civil y 04 penal en juzgados de circuito y municipales, 05 laboral y 10 familia en juzgados de circuito; el tribunal superior usa 03, 04 y 05 para sus salas civil, penal y laboral.",
+        "Despacho: el número del juzgado, con tres dígitos (001, 005, 034)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "La tabla del acuerdo es de 1997 y desde entonces se han creado despachos y especialidades nuevas, así que no todos los códigos que verá en un radicado actual están en esa lista. Por eso, el bloque de 12 dígitos se copia tal como viene: una guía de consulta de expedientes publicada en la Rama Judicial para un juzgado administrativo de Bogotá lo llama «los primeros 12 números son fijos»."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "En los tribunales, las posiciones 10 a 12 van en 000",
+      "text": "La Circular PCSJC19-7 aclara que, cuando el proceso se radica en un tribunal superior o en un tribunal administrativo, las posiciones 10 a 12 se diligencian con 000 y no con el número del despacho del magistrado que lo recibe, y pidió corregir los procesos en trámite que no cumplieran la regla."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Los 11 últimos dígitos: el proceso"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los cuatro primeros son el año en que nace el proceso. Los cinco siguientes son el consecutivo de radicación: según el Acuerdo 201, lo asigna el despacho al que se reparte el asunto en primera o única instancia, es único y la numeración se reinicia cada año. El acuerdo original le dio cuatro dígitos al consecutivo; el formato vigente de 23 dígitos le deja cinco, como lo explica la guía de consulta de expedientes: cuatro números para el año de radicación y cinco para la asignación de reparto."
+    },
+    {
+      "type": "paragraph",
+      "text": "Los dos últimos dígitos son el consecutivo de recursos, que según el acuerdo varía conforme a los recursos interpuestos. La misma guía lo resume así: 00, 01 o 02, según la instancia en que se encuentre el expediente."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Dónde encontrar el número de radicado de un proceso"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Acta u hoja de reparto: es el documento que asigna la demanda a un despacho. La guía de consulta de la Rama indica que los 23 dígitos «se encuentran en la hoja de reparto».",
+        "Autos, actas y oficios del juzgado: los despachos suelen poner el radicado en el encabezado de cada providencia y de las actas de audiencia.",
+        "Estados electrónicos y traslados: cada anotación identifica el proceso por su radicado.",
+        "Consulta por nombre: si no tiene el número, la Consulta de Procesos Nacional Unificada permite buscar por el nombre o la razón social de una de las partes; confirme el despacho y anote el radicado para las próximas consultas."
+      ]
+    },
+    {
+      "type": "cta_pill",
+      "label": "Consulta de Procesos Nacional Unificada: búsqueda por radicado y por nombre",
+      "href": "https://blog.wabog.com/consulta-de-procesos-nacional-unificada/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Errores comunes al registrar un radicado"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Copiar 22 o 24 dígitos. Un cero de más o de menos en el consecutivo (00123 contra 0123) basta para que la consulta no devuelva nada. Cuente los dígitos antes de buscar.",
+        "Escribir puntos, guiones o espacios. La CPNU, TYBA y SAMAI piden el número seguido; los guiones solo ayudan a leerlo.",
+        "Usar la terminación equivocada. Los dos últimos dígitos cambian con los recursos: si el proceso subió en apelación, el número que busca puede terminar en 01 y no en 00, o al revés.",
+        "Confundirlo con el NUNC de la Fiscalía. La noticia criminal tiene 21 dígitos y se consulta en la Fiscalía; el radicado judicial de 23 dígitos aparece cuando el caso llega a un juez.",
+        "Tomar el número del despacho del magistrado. En los tribunales, las posiciones 10 a 12 van en 000, según la Circular PCSJC19-7.",
+        "Confiar en un Excel sin revisar. Un dígito traspuesto en la hoja de control deja un proceso sin vigilar sin que nadie lo note."
+      ]
+    },
+    {
+      "type": "cta_pill",
+      "label": "Cómo consultar una noticia criminal con el NUNC de 21 dígitos",
+      "href": "https://blog.wabog.com/consultar-noticia-criminal-fiscalia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "En qué portal se usa el radicado de 23 dígitos"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Portal",
+        "Uso del radicado"
+      ],
+      "rows": [
+        [
+          "Consulta de Procesos Nacional Unificada",
+          "Búsqueda por número de radicación, para la justicia ordinaria"
+        ],
+        [
+          "SAMAI (Consejo de Estado)",
+          "Acepta parte o la totalidad de los 23 dígitos, según el Consejo de Estado"
+        ],
+        [
+          "SIUGJ",
+          "Búsqueda por número de radicación, nombre o documento"
+        ],
+        [
+          "TYBA (Justicia XXI Web)",
+          "Búsqueda por código del proceso de 23 dígitos o por ciudadano"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "El paso a paso de cada portal está en la guía de seguimiento de procesos judiciales. Lo que cambia entre ellos es la pantalla, no el número: el mismo radicado identifica el proceso en todos."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Seguimiento de procesos judiciales: guía por portal",
+      "href": "https://blog.wabog.com/seguimiento-de-procesos-judiciales/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "El radicado en la vigilancia de procesos judiciales"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una vez tiene el radicado bien escrito, el trabajo que queda es revisar cada día si el despacho publicó algo nuevo. Con pocos procesos se hace a mano; con 50 o 100, entrar radicado por radicado en varios portales consume horas y deja espacio para que se pase un término."
+    },
+    {
+      "type": "paragraph",
+      "text": "En Wabog, por ejemplo, cada proceso se registra con el número completo de 23 dígitos: el campo muestra un contador (23/23) que activa la sincronización, y para varios procesos hay una plantilla de Excel con las columnas radicado y alias, que marca como inválida la fila cuyo radicado no tenga 23 dígitos. Para la Fiscalía se usa la noticia criminal de 21 dígitos. Wabog revisa los procesos dos veces al día, avisa por WhatsApp o por correo cuando hay una actuación nueva, solo consulta información pública y se puede probar 15 días gratis."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Vigilancia de procesos judiciales: software de vigilancia judicial para abogados y firmas",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Y cuando llegue el aviso, esta guía explica qué significa cada anotación del proceso:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Actuaciones procesales: qué significa «al despacho» y más",
+      "href": "https://blog.wabog.com/actuaciones-procesales-significado/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Cuántos dígitos tiene el número de radicado de un proceso judicial?",
+          "answer": "Veintitrés. Los 12 primeros identifican el despacho (municipio, corporación o juzgado, especialidad y número del despacho) y los 11 restantes el proceso (año, consecutivo de radicación y consecutivo de recursos), según el Acuerdo 201 de 1997 y la Circular PCSJC19-7 de 2019 del Consejo Superior de la Judicatura."
+        },
+        {
+          "question": "¿Qué significan los dos últimos dígitos del radicado?",
+          "answer": "Son el consecutivo de recursos del proceso, que varía conforme a los recursos interpuestos. En la práctica se leen como la instancia: 00, 01 o 02, según dónde esté el expediente."
+        },
+        {
+          "question": "¿Dónde encuentro el número de radicado de mi proceso?",
+          "answer": "En el acta u hoja de reparto, en el encabezado de los autos y actas del juzgado y en los estados electrónicos. Si no lo tiene, búsquelo por el nombre de una de las partes en la Consulta de Procesos Nacional Unificada."
+        },
+        {
+          "question": "¿El radicado de 23 dígitos es lo mismo que el número de la Fiscalía?",
+          "answer": "No. La Fiscalía usa el Número Único de Noticia Criminal (NUNC) de 21 dígitos. El radicado judicial de 23 dígitos aparece cuando el caso llega a un juez y se consulta en los portales de la Rama Judicial."
+        },
+        {
+          "question": "¿Por qué no aparece mi proceso si el radicado está bien?",
+          "answer": "Revise que tenga exactamente 23 dígitos, sin puntos ni espacios, y que la terminación corresponda a la instancia actual. Si sigue sin aparecer, puede estar en otro portal: SAMAI para lo contencioso administrativo, SIUGJ o TYBA según el despacho."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "https://actosadministrativos.ramajudicial.gov.co/Home/GetFile?nombreArchivo=Extra14-97.pdf",
+      "title": "Consejo Superior de la Judicatura – Gaceta de la Judicatura, Acuerdo 201 de 1997 (código único de identificación y número de radicación de procesos)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/2314606/33859921/JUDINOTAS_No.+05-2019+Mayo.pdf/d5d69ebf-30ce-47fe-8b0e-e4a6410e141a",
+      "title": "Rama Judicial – Judinotas n.º 05 de 2019, texto de la Circular PCSJC19-7 sobre el Código Único de Radicación"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/consejo-superior-de-la-judicatura/historico-de-noticias/-/asset_publisher/zai7DnULM0bX/content/id/23629119",
+      "title": "Consejo Superior de la Judicatura – Circulares 2019 (PCSJC19-7, 3 de mayo de 2019)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/2402643/17404167/CONSULTA+DE+EXPEDIENTES.pdf/7aed07ac-f02e-4d03-9357-df08c9caf810",
+      "title": "Rama Judicial – Guía de consulta de expedientes: los 23 dígitos de la hoja de reparto"
+    },
+    {
+      "type": "embed",
+      "url": "https://consultaprocesos.ramajudicial.gov.co/Procesos/NumeroRadicacion",
+      "title": "Rama Judicial – Consulta de Procesos Nacional Unificada (búsqueda por número de radicación)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.consejodeestado.gov.co/manuales/manualsujetos/knowledge-base/como-buscar-un-proceso-judicial/",
+      "title": "Consejo de Estado – SAMAI: cómo buscar un proceso judicial"
+    },
+    {
+      "type": "embed",
+      "url": "https://ayuda.wabog.com/primeros-pasos/como-agregar-un-proceso/",
+      "title": "Wabog – Cómo agregar un proceso (consultado el 11-dic-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://ayuda.wabog.com/primeros-pasos/como-agregar-procesos-en-lote/",
+      "title": "Wabog – Cómo agregar varios procesos a la vez (consultado el 11-dic-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://ayuda.wabog.com/procesos/frecuencia-de-revision/",
+      "title": "Wabog – Con qué frecuencia revisa Wabog los procesos (consultado el 11-dic-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/vigilancia-judicial/",
+      "title": "Wabog – Software de vigilancia judicial (consultado el 11-dic-2026)"
+    }
+  ]
+}
