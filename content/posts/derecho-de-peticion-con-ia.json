@@ -1,0 +1,295 @@
+{
+  "slug": "derecho-de-peticion-con-ia",
+  "title": "Derecho de petición con IA: cómo redactarlo y qué verificar",
+  "date": "2026-12-12",
+  "tags": [
+    {
+      "slug": "ia-legal",
+      "name": "IA para abogados"
+    },
+    {
+      "slug": "legaltech",
+      "name": "LegalTech"
+    }
+  ],
+  "excerpt": "Derecho de petición con IA: qué exige la Ley 1755 de 2015, qué partes puede redactar la IA, un prompt de ejemplo, los plazos y qué hacer si no responden.",
+  "coverImage": "/covers/derecho-de-peticion-con-ia.webp",
+  "readingTime": 7,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "Un derecho de petición con IA se redacta en minutos, pero la petición sigue siendo suya. La Ley 1755 de 2015 pide seis elementos (artículo 16) y no exige abogado. La IA sirve para ordenar los hechos y formular las solicitudes de forma clara; usted elige el destinatario correcto, decide qué pedir, revisa las normas citadas y cuida los datos personales. La regla general es responder en 15 días; 10 para documentos e información y 30 para consultas. Si el plazo vence sin respuesta de fondo, procede la tutela."
+    },
+    {
+      "type": "paragraph",
+      "text": "Redactar un derecho de petición con IA es uno de los usos más sencillos de la inteligencia artificial para abogados en Colombia: el escrito es corto, la ley no exige fórmulas y lo que importa es pedir con claridad. Precisamente por eso conviene saber qué partes puede preparar un asistente y cuáles no se delegan, porque una petición mal dirigida o mal formulada pierde semanas de plazo. Esta guía explica qué exige la ley, cómo trabajar con la IA paso a paso y qué revisar antes de radicar."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué exige la ley a un derecho de petición"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 23 de la Constitución reconoce a toda persona el derecho a presentar peticiones respetuosas a las autoridades y a obtener pronta resolución. La Ley 1755 de 2015, ley estatutaria que sustituyó el título del CPACA sobre el tema, lo reglamenta. Su artículo 13 aclara que el derecho de petición es gratuito, que no necesita abogado y que con él se puede pedir el reconocimiento de un derecho, información, copias de documentos, consultas o la intervención de una entidad, entre otras cosas."
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 16 fija el contenido mínimo de toda petición:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "La designación de la autoridad a la que se dirige.",
+        "Los nombres y apellidos completos del solicitante y de su apoderado, si lo hay, con documento de identidad y dirección para recibir correspondencia (puede agregar el correo electrónico).",
+        "El objeto de la petición.",
+        "Las razones en las que se fundamenta.",
+        "La relación de los documentos que se aportan.",
+        "La firma del peticionario, cuando sea el caso."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "La misma norma protege al peticionario: la autoridad debe examinar la petición en forma integral y no puede rechazarla por una fundamentación inadecuada o incompleta. Según el artículo 19, solo se devuelve para corregirla cuando no se entiende su finalidad u objeto. La claridad del objeto es, entonces, lo que más cuenta, y ahí la IA ayuda."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "También ante particulares",
+      "text": "El artículo 32 permite presentar derechos de petición ante organizaciones privadas (sociedades, cooperativas, entidades financieras, clubes) para garantizar derechos fundamentales, y el artículo 33 los aplica a cajas de compensación, entidades de seguridad social, del sistema financiero y empresas de servicios públicos en su relación con los usuarios."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Derecho de petición con IA: qué partes puede preparar y cuáles son suyas"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Parte de la petición",
+        "Papel de la IA"
+      ],
+      "rows": [
+        [
+          "Destinatario",
+          "Ninguno: usted identifica la entidad y la dependencia competentes"
+        ],
+        [
+          "Hechos",
+          "Los ordena por fecha a partir de los documentos que usted le dé"
+        ],
+        [
+          "Solicitudes",
+          "Las redacta numeradas y concretas; usted decide qué se pide"
+        ],
+        [
+          "Fundamentos",
+          "Propone la estructura; usted verifica cada norma citada"
+        ],
+        [
+          "Anexos",
+          "Arma la relación a partir de su lista"
+        ],
+        [
+          "Datos del peticionario y firma",
+          "Ninguno: los completa usted al final"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo redactar un derecho de petición con IA, paso a paso"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Defina qué quiere obtener. Una copia, una respuesta de fondo, el reconocimiento de un derecho o una consulta: el tipo de petición cambia el plazo de respuesta.",
+        "Identifique el destinatario. Busque en el sitio de la entidad el canal oficial de peticiones (PQRSD) y la dependencia que resuelve el asunto.",
+        "Quite los datos que no hacen falta. Reemplace nombres, cédulas y datos de salud por etiquetas antes de pegar el texto (ver la sección de datos más abajo).",
+        "Pida a la IA hechos y solicitudes. Hechos por fecha y solicitudes numeradas, una por punto, que se puedan contestar con sí, no o un documento.",
+        "Revise y complete. Verifique cada norma que la IA haya citado, agregue sus datos, los anexos y la firma.",
+        "Radique y guarde la constancia. La fecha de radicación es la que inicia el plazo de respuesta."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Una instrucción como esta sirve para el paso 4 (pegue debajo el relato y los documentos sin datos personales):"
+    },
+    {
+      "type": "code",
+      "lang": "text",
+      "code": "Actúa como abogado en Colombia.\nCon el relato de abajo, redacta\nun derecho de petición dirigido\na ENTIDAD. Incluye: hechos\nnumerados en orden de fecha y\nsolicitudes numeradas, cada una\nconcreta y que se pueda\nresponder por separado. No\ncites sentencias. Si citas una\nnorma, márcala con «VERIFICAR».\nNo inventes fechas ni datos."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pedir solicitudes numeradas y separadas tiene una razón práctica: si la entidad contesta solo una parte, queda claro qué quedó sin respuesta. Más plantillas de este tipo:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Prompts para abogados: 7 plantillas para litigar",
+      "href": "https://blog.wabog.com/prompts-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Plazos para responder un derecho de petición"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 14 de la Ley 1755 fija los términos, salvo norma legal especial y so pena de sanción disciplinaria para el servidor que no los cumpla:"
+    },
+    {
+      "type": "image",
+      "src": "/images/derecho-de-peticion-con-ia/plazos-derecho-de-peticion.webp",
+      "alt": "Plazos para responder un derecho de petición según el artículo 14 de la Ley 1755 de 2015: 15 días como regla general, 10 días para documentos e información y 30 días para consultas; si no alcanza, la entidad avisa antes del vencimiento y el plazo puede llegar al doble",
+      "caption": "Los plazos se cuentan desde la recepción de la petición (art. 14, Ley 1755 de 2015)."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Regla general: 15 días siguientes a la recepción.",
+        "Peticiones de documentos y de información: 10 días. Si no hay respuesta en ese lapso, la ley entiende aceptada la solicitud y las copias se entregan dentro de los 3 días siguientes.",
+        "Consultas a las autoridades sobre materias a su cargo: 30 días.",
+        "Si la entidad no alcanza a resolver, debe avisarlo antes de que venza el término, explicar el motivo y fijar un nuevo plazo, que no puede exceder el doble del inicial."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Si la petición llega a una entidad que no es la competente, el artículo 21 le da cinco días para remitirla a la que sí lo es y avisarle al peticionario; el plazo para responder corre desde que la recibe la autoridad competente. Por eso el destinatario es una decisión suya y no de la IA."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué verificar antes de radicar"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "El destinatario es la entidad competente y el canal es el oficial.",
+        "Cada solicitud es concreta y corresponde a lo que el cliente necesita.",
+        "Cada norma o sentencia citada existe y dice lo que el escrito afirma: búsquela en la fuente oficial.",
+        "Están los seis elementos del artículo 16, con la dirección o el correo para la respuesta.",
+        "Los anexos que se relacionan son los que efectivamente se adjuntan.",
+        "No quedaron etiquetas, marcas de «VERIFICAR» ni frases de la IA en el escrito final."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "El riesgo de las citas no es teórico. En el Auto AC739-2026 la Sala de Casación Civil de la Corte Suprema multó con 15 salarios mínimos a un abogado que citó sentencias inexistentes generadas con IA. Cómo comprobar jurisprudencia con estas herramientas:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Búsqueda de jurisprudencia con IA: cómo verificar cada cita",
+      "href": "https://blog.wabog.com/busqueda-de-jurisprudencia-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Los datos del peticionario"
+    },
+    {
+      "type": "paragraph",
+      "text": "Muchos derechos de petición tratan de salud, pensiones o deudas. La Ley 1581 de 2012 protege los datos personales y da especial protección a los sensibles, y la Superintendencia de Industria y Comercio, en la Circular Externa 002 de 2024, pidió que el tratamiento de datos personales en sistemas de inteligencia artificial sea idóneo, necesario, razonable y proporcional. Use etiquetas (PETICIONARIO, ENTIDAD, CÉDULA) mientras trabaja con la IA y complete los datos reales al final, fuera de la herramienta."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Si no responden: la tutela"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Corte Constitucional, en la sentencia C-951 de 2014 (que revisó la Ley 1755 antes de su sanción), recordó que el núcleo esencial del derecho de petición comprende la formulación de la petición, la pronta resolución, la respuesta de fondo y su notificación al peticionario. También precisó que, mientras no venza el plazo legal, no hay vulneración del derecho y no procede la tutela. Vencido el término sin una respuesta de fondo, clara y congruente con lo pedido, la acción de tutela es la vía para exigirla, y la constancia de radicación es su prueba principal."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Tutela con IA: cómo redactarla y qué verificar",
+      "href": "https://blog.wabog.com/tutela-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Borradores con IA para abogados en Wabog"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según su página de IA para abogados (consultada el 12 de diciembre de 2026), el Asistente IA de Wabog redacta borradores como un derecho de petición, un poder o un memorial a partir de la descripción que usted le da, como documento de Google que puede copiar a su Drive o descargar en Word. Wabog lo presenta como un punto de partida: el abogado lo revisa, lo ajusta y lo radica. Además, vigila los procesos por su radicado y avisa por WhatsApp o correo. Tiene prueba gratis de 15 días."
+    },
+    {
+      "type": "cta_pill",
+      "label": "IA para abogados: borradores y jurisprudencia con fuentes",
+      "href": "https://wabog.com/ia-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Se puede redactar un derecho de petición con inteligencia artificial?",
+          "answer": "Sí. Ninguna norma lo prohíbe y el derecho de petición no exige fórmulas especiales. Quien lo firma responde por su contenido: debe revisar el destinatario, las solicitudes, las normas citadas y los datos antes de radicarlo."
+        },
+        {
+          "question": "¿Cuánto tiempo tiene una entidad para responder un derecho de petición?",
+          "answer": "Según el artículo 14 de la Ley 1755 de 2015, 15 días como regla general, 10 días para peticiones de documentos e información y 30 días para consultas, salvo norma especial. Si no alcanza, debe avisar antes del vencimiento y el nuevo plazo no puede pasar del doble."
+        },
+        {
+          "question": "¿Se necesita abogado para presentar un derecho de petición?",
+          "answer": "No. El artículo 13 de la Ley 1755 de 2015 dice que el derecho de petición es gratuito y puede ejercerse sin representación de abogado."
+        },
+        {
+          "question": "¿Qué hago si no responden el derecho de petición?",
+          "answer": "Vencido el plazo legal sin una respuesta de fondo, puede presentar una acción de tutela por vulneración del derecho de petición (artículo 23 de la Constitución), con la constancia de radicación como prueba."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1755_2015.html",
+      "title": "Secretaría del Senado – Ley 1755 de 2015 (arts. 13, 14, 16, 19, 21, 32 y 33)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/constitucion_politica_1991.html",
+      "title": "Secretaría del Senado – Constitución Política de 1991 (artículo 23)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2014/C-951-14.htm",
+      "title": "Corte Constitucional – Sentencia C-951 de 2014 (revisión de la ley estatutaria del derecho de petición)"
+    },
+    {
+      "type": "embed",
+      "url": "https://cortesuprema.gov.co/sala-civil-agraria-y-rural-sanciona-a-abogado-por-temeridad-procesal-al-citar-textos-legales-y-referencias-jurisprudenciales-apocrifas-generadas-por-la-ia/",
+      "title": "Corte Suprema – Sala Civil sanciona a abogado por citas apócrifas generadas por IA (Auto AC739-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html",
+      "title": "Secretaría del Senado – Ley Estatutaria 1581 de 2012 (protección de datos personales)"
+    },
+    {
+      "type": "embed",
+      "url": "https://sedeelectronica.sic.gov.co/sites/default/files/normativa/Circular%20Externa%20No.%20002%20del%2021%20de%20agosto%20de%202024.pdf",
+      "title": "Superintendencia de Industria y Comercio – Circular Externa 002 de 2024 (datos personales en sistemas de IA)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/ia-para-abogados/",
+      "title": "Wabog – IA para abogados (consultado el 12-dic-2026)"
+    }
+  ]
+}
