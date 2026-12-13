@@ -162,8 +162,8 @@
     {
       "type": "table",
       "headers": [
-        "Actuación contra una providencia dictada fuera de audiencia",
-        "Plazo según el CGP"
+        "Actuación (auto fuera de audiencia)",
+        "Plazo"
       ],
       "rows": [
         [
