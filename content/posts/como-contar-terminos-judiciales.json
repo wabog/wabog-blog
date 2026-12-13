@@ -1,0 +1,297 @@
+{
+  "slug": "como-contar-terminos-judiciales",
+  "title": "Cómo contar términos judiciales: guía del artículo 118 CGP",
+  "date": "2026-12-13",
+  "tags": [
+    {
+      "slug": "vigilancia-judicial",
+      "name": "Vigilancia judicial"
+    },
+    {
+      "slug": "panorama-juridico",
+      "name": "Panorama jurídico"
+    }
+  ],
+  "excerpt": "Cómo contar términos judiciales según el art. 118 del CGP: desde el estado, solo días hábiles, festivos, vacancia, recursos, ejecutoria y un ejemplo.",
+  "coverImage": "/covers/como-contar-terminos-judiciales.webp",
+  "readingTime": 7,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "Para contar términos judiciales en un proceso civil, la regla está en el artículo 118 del Código General del Proceso: el término concedido fuera de audiencia corre desde el día siguiente a la notificación de la providencia (normalmente, el estado). En los términos de días solo cuentan los días hábiles: no corren sábados, domingos, festivos, vacancia judicial ni días en que el juzgado esté cerrado. Un recurso contra la providencia interrumpe el término y, mientras el expediente está al despacho, no corre. Los autos dictados fuera de audiencia quedan ejecutoriados tres días después de notificados si nadie los recurre (art. 302)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Saber cómo contar términos judiciales es la diferencia entre un recurso oportuno y uno rechazado por extemporáneo: según el artículo 117 del Código General del Proceso (CGP), los términos de las partes son perentorios e improrrogables. Esta guía explica, con el texto de la ley, desde qué día empieza a correr un término, qué días se descuentan, cuándo se interrumpe o se suspende y cuándo queda en firme una providencia, con un ejemplo de diciembre de 2026."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo contar términos judiciales: las cuatro reglas del artículo 118 del CGP"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 118 del CGP regula el cómputo de términos. Sus reglas se pueden resumir en cuatro preguntas que conviene hacerse siempre, en este orden:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "¿Desde cuándo corre? Si el término se concede en audiencia a quienes debían asistir, corre desde que se otorga. Si se concede fuera de audiencia, corre desde el día siguiente al de la notificación de la providencia que lo concedió.",
+        "¿Es común a varias partes? Entonces empieza a correr desde el día siguiente a la notificación a todas.",
+        "¿Hay algo que lo detenga? Un recurso contra la providencia lo interrumpe y la entrada del expediente al despacho lo suspende.",
+        "¿Es de días, meses o años? Los de días se cuentan en días hábiles; los de meses y años, por calendario."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Desde qué día corre un término notificado por estado"
+    },
+    {
+      "type": "paragraph",
+      "text": "La mayoría de los autos que se dictan fuera de audiencia se notifican por estado. Según el artículo 295 del CGP, la anotación en el estado se hace al día siguiente a la fecha de la providencia, y el artículo 9 de la Ley 2213 de 2022 dispone que los estados se fijan virtualmente, con la providencia insertada. Por eso la secuencia práctica es: el juez firma el auto, al día hábil siguiente se publica el estado y al día hábil siguiente empieza a correr el término."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ojo con la fecha que se toma como punto de partida. La que cuenta es la del estado, no la fecha del auto ni el día en que la actuación apareció registrada en la Consulta de Procesos Nacional Unificada. Explicamos dónde se publican los estados de cada despacho en esta guía:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Estados electrónicos de la Rama Judicial: dónde consultarlos",
+      "href": "https://blog.wabog.com/estados-electronicos-rama-judicial/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cuando la providencia se notifica personalmente por correo electrónico, aplica otra regla. Según el artículo 8 de la Ley 2213 de 2022, la notificación personal se entiende realizada dos días hábiles después del envío del mensaje, y los términos empiezan a contarse cuando el remitente recibe acuse de recibo o se puede constatar por otro medio que el destinatario accedió al mensaje."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Días hábiles, meses y años: qué días no cuentan"
+    },
+    {
+      "type": "paragraph",
+      "text": "En los términos de días, el artículo 118 del CGP excluye los días de vacancia judicial y aquellos en que por cualquier circunstancia permanezca cerrado el juzgado. El artículo 62 de la Ley 4 de 1913 trae la regla general para los plazos de días señalados en las leyes: se entienden suprimidos los feriados y de vacantes. En la práctica, no se cuentan los sábados, domingos ni festivos, porque los juzgados no atienden esos días."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Tipo de término",
+        "Cómo se cuenta"
+      ],
+      "rows": [
+        [
+          "De días",
+          "Solo días hábiles; se descuentan festivos, vacancia y días de cierre del juzgado"
+        ],
+        [
+          "De meses o años",
+          "Por calendario: vence el mismo día en que empezó a correr, en el mes o año correspondiente"
+        ],
+        [
+          "De meses que cae en un día que no existe",
+          "Vence el último día de ese mes (p. ej., un 31 en un mes de 30 días)"
+        ],
+        [
+          "Que vence en día inhábil",
+          "Se extiende hasta el primer día hábil siguiente"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ejemplo: un término de 3 días con un festivo en medio"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un auto firmado el jueves 3 de diciembre de 2026 concede un término de tres días y se notifica por estado el viernes 4. El término empieza el lunes 7, que es el día 1. El martes 8 de diciembre es festivo (Inmaculada Concepción, fecha que la Ley 51 de 1983 no traslada al lunes), así que no cuenta. Los días 2 y 3 son el miércoles 9 y el jueves 10, y el término vence el jueves 10 de diciembre."
+    },
+    {
+      "type": "image",
+      "src": "/images/como-contar-terminos-judiciales/ejemplo-termino-con-festivo.webp",
+      "alt": "Ejemplo de cómo contar un término judicial de 3 días: estado publicado el viernes 4 de diciembre de 2026, día 1 el lunes 7, el martes 8 es festivo y no cuenta, y los días 2 y 3 son el miércoles 9 y el jueves 10, cuando vence",
+      "caption": "El festivo del 8 de diciembre corre el vencimiento un día."
+    },
+    {
+      "type": "paragraph",
+      "text": "Si el mismo estado hubiera concedido diez días, el conteo llegaría al viernes 18 de diciembre con nueve días hábiles y se detendría por la vacancia judicial. El décimo día sería el primer día hábil de enero de 2027, que, con el calendario previsto, es el martes 12 de enero. Las fechas de la vacancia y del regreso están en nuestro artículo dedicado, que actualizaremos cuando el Consejo Superior de la Judicatura publique la circular:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Vacancia judicial 2026-2027: cuándo inicia y cuándo vuelven",
+      "href": "https://blog.wabog.com/vacancia-judicial-2026/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cuándo se interrumpe o se suspende un término"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 118 del CGP distingue dos situaciones que en la práctica se confunden:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Interrupción por recurso: si se interpone un recurso contra la providencia que concede el término, o contra el auto desde cuya notificación corre un término legal, el término se interrumpe y vuelve a empezar desde el día siguiente a la notificación del auto que resuelve el recurso. No se reanuda: empieza de nuevo.",
+        "Expediente al despacho: mientras el expediente esté al despacho no corren los términos. Se reanudan el día siguiente a la notificación de la providencia que se dicte, o desde el tercer día siguiente a su fecha si es un auto de cúmplase."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Por eso conviene leer con cuidado las anotaciones del proceso: una actuación «al despacho» puede significar que el término está detenido. Explicamos qué quiere decir cada anotación en esta guía:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Actuaciones procesales: qué significa «al despacho» y más",
+      "href": "https://blog.wabog.com/actuaciones-procesales-significado/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ejecutoria: cuándo queda en firme la providencia"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según el artículo 302 del CGP, las providencias dictadas en audiencia quedan ejecutoriadas una vez notificadas, si no se impugnan o no admiten recursos. Las dictadas fuera de audiencia quedan ejecutoriadas tres días después de notificadas, cuando no tienen recursos, cuando vencieron los términos sin que se interpusieran los procedentes o cuando queda ejecutoriada la providencia que resuelve los recursos interpuestos. Si se pidió aclaración o complementación, la providencia solo queda en firme cuando se resuelve esa solicitud."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Actuación (auto fuera de audiencia)",
+        "Plazo"
+      ],
+      "rows": [
+        [
+          "Recurso de reposición (art. 318)",
+          "3 días siguientes a la notificación del auto"
+        ],
+        [
+          "Apelación de un auto o sentencia notificado por estado (art. 322)",
+          "3 días siguientes a la notificación por estado"
+        ],
+        [
+          "Sustentación de la apelación de un auto (art. 322)",
+          "3 días siguientes a su notificación o a la del auto que niega la reposición"
+        ],
+        [
+          "Ejecutoria si nadie recurre (art. 302)",
+          "3 días después de la notificación"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Hasta qué hora se puede radicar el último día"
+    },
+    {
+      "type": "paragraph",
+      "text": "El último día del término cuenta completo, pero no hasta la medianoche. El artículo 109 del CGP dice que los memoriales, incluidos los mensajes de datos, se entienden presentados oportunamente si se reciben antes del cierre del despacho del día en que vence el término. Un correo enviado después de la hora de cierre del juzgado corre el riesgo de tenerse por extemporáneo, así que conviene conocer el horario del despacho y no esperar a la última hora."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Errores frecuentes al contar términos"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Contar desde la fecha del auto, o desde el mismo día del estado, y no desde el día siguiente al estado.",
+        "Olvidar los festivos que no se trasladan al lunes, como el 8 de diciembre.",
+        "Pausar un término de meses por la vacancia: los de meses y años corren por calendario.",
+        "Suponer que un recurso solo suspende el término: lo interrumpe y vuelve a empezar."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo no perder un término en la vigilancia de procesos judiciales"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ningún cálculo sirve si el estado se ve tarde: con muchos procesos en distintos portales, el riesgo está en enterarse a tiempo. Un software de vigilancia judicial revisa los portales de la Rama Judicial y avisa cuando hay una actuación nueva, para que el término se cuente desde el primer día. Wabog, por ejemplo, envía alertas automáticas de las actuaciones de los procesos que usted registra:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Vigilancia de procesos judiciales con Wabog: software de vigilancia judicial",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Desde cuándo se cuenta un término notificado por estado?",
+          "answer": "Desde el día hábil siguiente al de la publicación del estado (art. 118 del CGP). Si el estado se publica el viernes, el día 1 del término es el lunes siguiente, salvo que sea festivo."
+        },
+        {
+          "question": "¿Los términos judiciales se cuentan en días hábiles o calendario?",
+          "answer": "Los términos de días se cuentan en días hábiles: no corren sábados, domingos, festivos, vacancia judicial ni días en que el juzgado esté cerrado. Los de meses y años se cuentan por calendario y, si vencen en día inhábil, pasan al primer día hábil siguiente."
+        },
+        {
+          "question": "¿Cuándo queda ejecutoriado un auto?",
+          "answer": "Si se dictó fuera de audiencia, tres días después de notificado, cuando no tiene recursos o vencieron los términos sin que se interpusieran. Si se recurrió, cuando queda ejecutoriada la providencia que resuelve el recurso (art. 302 del CGP)."
+        },
+        {
+          "question": "¿Un recurso suspende o interrumpe el término?",
+          "answer": "Lo interrumpe: el término vuelve a correr completo desde el día siguiente a la notificación del auto que resuelve el recurso (art. 118 del CGP)."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr004.html",
+      "title": "Secretaría del Senado – Código General del Proceso (Ley 1564 de 2012), artículos 117 a 121: perentoriedad y cómputo de términos"
+    },
+    {
+      "type": "embed",
+      "url": "https://procesal.uexternado.edu.co/codigo-general/articulo-118-computo-de-terminos/",
+      "title": "Universidad Externado – Código General del Proceso, artículo 118: cómputo de términos"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr010.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículos 295 (notificación por estado) y 302 (ejecutoria)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr011.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículos 318 (reposición) y 322 (apelación)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr003.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículo 109: presentación de memoriales antes del cierre del despacho"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2213_2022.html",
+      "title": "Secretaría del Senado – Ley 2213 de 2022, artículos 8 (notificación personal) y 9 (estados y traslados)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0004_1913_pr001.html",
+      "title": "Secretaría del Senado – Ley 4 de 1913 (Código de Régimen Político y Municipal), artículo 62: cómputo de plazos"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4954",
+      "title": "Función Pública – Ley 51 de 1983: días festivos y cuáles se trasladan al lunes"
+    }
+  ]
+}
