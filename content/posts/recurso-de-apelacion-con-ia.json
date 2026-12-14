@@ -1,0 +1,331 @@
+{
+  "slug": "recurso-de-apelacion-con-ia",
+  "title": "Recurso de apelación con IA: cómo redactarlo y qué verificar",
+  "date": "2026-12-14",
+  "tags": [
+    {
+      "slug": "ia-legal",
+      "name": "IA para abogados"
+    },
+    {
+      "slug": "legaltech",
+      "name": "LegalTech"
+    }
+  ],
+  "excerpt": "Recurso de apelación con IA: qué decisiones son apelables, plazos del CGP y la Ley 2213, cómo pedir los reparos a la IA y qué verificar antes de radicar.",
+  "coverImage": "/covers/recurso-de-apelacion-con-ia.webp",
+  "readingTime": 9,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "Un recurso de apelación con IA se puede preparar en minutos, pero los plazos del Código General del Proceso no esperan y la firma es suya. Contra un auto notificado por estado hay tres días para apelar y sustentar (art. 322); contra una sentencia, tres días para precisar los reparos concretos y, en civil y familia, cinco días para sustentar ante el superior (Ley 2213, art. 12). La IA ayuda a ordenar los reparos a partir del auto o la sentencia; usted decide si el recurso procede, cuenta el término y verifica cada cita antes de radicar."
+    },
+    {
+      "type": "paragraph",
+      "text": "Redactar un recurso de apelación con IA es uno de los usos más útiles de la inteligencia artificial para abogados en Colombia: el abogado parte de una providencia concreta, tiene pocos días y necesita convertir su desacuerdo en reparos claros. Esta guía explica qué recurso procede contra cada decisión, cuáles son los plazos en el Código General del Proceso (CGP), cómo pedirle a la IA un borrador útil y qué debe revisar usted antes de radicarlo. Se limita a los procesos civiles y de familia regidos por el CGP; en lo laboral y en lo contencioso administrativo los recursos tienen reglas propias en sus códigos."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Reposición o apelación: qué recurso procede"
+    },
+    {
+      "type": "paragraph",
+      "text": "Antes de redactar nada hay que saber qué recurso cabe. Según el artículo 318 del CGP, la reposición procede, salvo norma en contrario, contra los autos que dicte el juez, para que él mismo los reforme o revoque. No procede contra los autos que resuelven una apelación, una súplica o una queja, y el auto que decide la reposición no admite recurso, salvo que contenga puntos nuevos."
+    },
+    {
+      "type": "paragraph",
+      "text": "La apelación, en cambio, lleva la decisión al superior. El artículo 320 dice que su objeto es que el superior examine la cuestión decidida «únicamente en relación con los reparos concretos formulados por el apelante», y el artículo 321 fija qué es apelable: las sentencias de primera instancia (salvo las dictadas en equidad) y una lista cerrada de autos de primera instancia, entre ellos:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "El que rechace la demanda, su reforma o la contestación.",
+        "El que niegue el decreto o la práctica de pruebas.",
+        "El que niegue total o parcialmente el mandamiento de pago, o rechace de plano las excepciones de mérito en el ejecutivo.",
+        "El que resuelva sobre una medida cautelar.",
+        "El que por cualquier causa le ponga fin al proceso.",
+        "Los demás que el código señale expresamente."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Contra un auto apelable se puede apelar directamente o en subsidio de la reposición (art. 322, numeral 2). Y si el abogado se equivoca de recurso, el parágrafo del artículo 318 obliga al juez a tramitarlo por las reglas del que sí procede, siempre que se haya interpuesto a tiempo. Eso no reemplaza el análisis: el plazo es lo que no se puede recuperar."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "",
+        "Reposición",
+        "Apelación"
+      ],
+      "rows": [
+        [
+          "Quién decide",
+          "El mismo juez que dictó el auto",
+          "El superior"
+        ],
+        [
+          "Contra qué",
+          "Autos (art. 318)",
+          "Sentencias de primera instancia y autos de la lista del art. 321"
+        ],
+        [
+          "Plazo fuera de audiencia",
+          "3 días tras la notificación",
+          "3 días tras la notificación por estado"
+        ],
+        [
+          "Contenido",
+          "Razones que lo sustentan",
+          "Reparos concretos y su sustentación"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Plazos del recurso de apelación en el CGP"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los plazos son la parte que la IA no puede resolver por usted, porque dependen de cuándo se notificó la providencia y de los días hábiles. Estas son las reglas del artículo 322 del CGP y del artículo 12 de la Ley 2213 de 2022:"
+    },
+    {
+      "type": "image",
+      "src": "/images/recurso-de-apelacion-con-ia/plazos-recurso-de-apelacion.webp",
+      "alt": "Plazos del recurso de apelación en el Código General del Proceso: 3 días para apelar y sustentar un auto notificado por estado, 3 días para precisar los reparos concretos contra la sentencia, 5 días para sustentar ante el superior según la Ley 2213 y, en audiencia, apelación oral apenas se pronuncia la decisión",
+      "caption": "Los términos se cuentan en días hábiles desde el día siguiente a la notificación."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Providencia dictada en audiencia: la apelación se interpone en forma verbal inmediatamente después de pronunciada.",
+        "Auto dictado fuera de audiencia: se apela ante el juez que lo dictó, en el acto de la notificación personal o por escrito dentro de los tres días siguientes a la notificación por estado. La sustentación también va ante ese juez, dentro de los tres días siguientes a la notificación o a la del auto que niega la reposición.",
+        "Sentencia: dentro de los tres días siguientes a la audiencia o a la notificación, el apelante debe precisar de manera breve los reparos concretos. La sustentación de esos reparos se hace ante el superior.",
+        "Sentencia en civil y familia: según el artículo 12 de la Ley 2213, ejecutoriado el auto que admite el recurso (o el que niega las pruebas pedidas), el apelante debe sustentar a más tardar dentro de los cinco días siguientes; de la sustentación se corre traslado a la otra parte por cinco días."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Si no sustenta, el recurso se declara desierto",
+      "text": "El artículo 322 ordena declarar desierta la apelación del auto que no se sustenta en debida forma y a tiempo, y la de la sentencia cuando no se precisan los reparos o no se sustentan ante el superior. El artículo 12 de la Ley 2213 repite la regla para la sustentación de la sentencia."
+    },
+    {
+      "type": "paragraph",
+      "text": "El término corre desde el día hábil siguiente a la notificación, sin sábados, domingos, festivos ni vacancia judicial (art. 118 del CGP). Con la vacancia de fin de año a la vista, un auto notificado en la tercera semana de diciembre puede vencer en enero. El cómputo, con ejemplos, está aquí:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Cómo contar términos judiciales según el artículo 118 del CGP",
+      "href": "https://blog.wabog.com/como-contar-terminos-judiciales/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo redactar un recurso de apelación con IA, paso a paso"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Lea usted la providencia completa. Identifique qué decidió, en qué fecha se notificó y si fue en audiencia o fuera de ella.",
+        "Confirme que la decisión es apelable (art. 321 o norma especial) y decida si conviene reposición con apelación en subsidio.",
+        "Cuente el término y anote el vencimiento en su agenda antes de abrir la herramienta de IA.",
+        "Anonimice el texto: quite nombres, cédulas, direcciones y datos de salud o financieros que no sean necesarios.",
+        "Pida a la IA que extraiga las decisiones de la providencia y que proponga reparos concretos, cada uno ligado a un fragmento de la decisión.",
+        "Elija usted los reparos. Descarte los que no tengan sustento en el expediente y agregue los que la IA no vio.",
+        "Pida el borrador con la estructura del escrito: identificación del proceso, providencia recurrida, reparos numerados y, si es un auto, la sustentación.",
+        "Revise el texto completo, verifique cada norma y sentencia citada en la fuente oficial y radíquelo por el canal del despacho."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Una instrucción como esta sirve para el paso 5 (pegue debajo la parte resolutiva y la motiva de la providencia, sin datos personales):"
+    },
+    {
+      "type": "code",
+      "lang": "text",
+      "code": "Actúa como abogado litigante en\nColombia. Abajo está un auto de\nprimera instancia. 1) Resume en\nuna lista qué decidió el juez.\n2) Propón reparos concretos\ncontra esa decisión, numerados.\nPara cada reparo cita la frase\nexacta del auto que discutes.\nNo cites sentencias ni artículos\nque no estén en el texto. Si\nfalta información, dilo.\n\n[TEXTO DEL AUTO]"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pedir la frase exacta de la providencia por cada reparo tiene una razón: el superior solo se pronuncia sobre los argumentos del apelante (art. 328 del CGP) y, en la apelación de sentencias, el apelante debe sujetar su alegación a desarrollar los argumentos que expuso ante el juez de primera instancia (art. 327). Un reparo vago o uno que aparece por primera vez ante el superior puede no servir. Más plantillas de este tipo:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Prompts para abogados: 7 plantillas para litigar",
+      "href": "https://blog.wabog.com/prompts-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Qué partes del recurso puede preparar la IA y cuáles son suyas"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Parte del recurso",
+        "Papel de la IA"
+      ],
+      "rows": [
+        [
+          "Procedencia del recurso",
+          "Ninguno: usted verifica el art. 321 o la norma especial"
+        ],
+        [
+          "Término y fecha de vencimiento",
+          "Ninguno: usted cuenta los días hábiles"
+        ],
+        [
+          "Resumen de la providencia",
+          "Lo extrae del texto que usted le da"
+        ],
+        [
+          "Reparos concretos",
+          "Los propone; usted elige y completa"
+        ],
+        [
+          "Normas y jurisprudencia",
+          "Solo si usted las verifica en la fuente oficial"
+        ],
+        [
+          "Firma y radicación",
+          "Suyas"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué verificar antes de radicar el recurso"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Que la providencia sea apelable y que el recurso vaya dirigido al juez que la dictó.",
+        "Que la fecha de notificación y el vencimiento del término sean los correctos.",
+        "Que cada reparo corresponda a una decisión que de verdad está en la providencia.",
+        "Que en la apelación de un auto la sustentación vaya en el mismo escrito o dentro del término.",
+        "Que cada artículo y cada sentencia citados existan y digan lo que el escrito afirma.",
+        "Que el escrito no tenga datos del cliente que no hagan falta."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "El riesgo de las citas no es teórico. En el Auto AC739-2026 la Sala de Casación Civil, Agraria y Rural de la Corte Suprema multó con 15 salarios mínimos a un abogado que citó sentencias inexistentes generadas con IA. Cómo comprobar jurisprudencia con estas herramientas:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Búsqueda de jurisprudencia con IA: cómo verificar cada cita",
+      "href": "https://blog.wabog.com/busqueda-de-jurisprudencia-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Los datos del cliente"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una sentencia o un auto trae nombres, documentos de identidad y, a menudo, datos de salud o financieros. La Ley 1581 de 2012 protege los datos personales y da especial protección a los sensibles, y la Superintendencia de Industria y Comercio, en la Circular Externa 002 de 2024, pidió que el tratamiento de datos en sistemas de inteligencia artificial respete esos principios. En la práctica: use herramientas que no entrenen con lo que usted sube y quite lo que la IA no necesita para entender la decisión."
+    },
+    {
+      "type": "paragraph",
+      "text": "Si lo que tiene enfrente es la demanda y no la decisión, el método es parecido, pero los plazos y la estructura cambian:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Contestación de demanda con IA: cómo hacerla y qué revisar",
+      "href": "https://blog.wabog.com/contestar-demanda-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Recursos con IA para abogados en Wabog"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según su página de IA para abogados (consultada el 14 de diciembre de 2026), Wabog vigila los procesos en la Rama Judicial, Publicaciones Procesales, SAMAI, SIUGJ, TYBA y los casos de la Fiscalía, lee cada auto nuevo y muestra qué decidió el juzgado con el fragmento y la página de donde sale cada dato. Propone el término, que usted confirma, y genera borradores de contestación y de recursos a partir de la providencia, que usted revisa y ajusta antes de radicar. Tiene una prueba de 15 días."
+    },
+    {
+      "type": "cta_pill",
+      "label": "IA para abogados: del auto al borrador del recurso",
+      "href": "https://wabog.com/ia-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Se puede redactar un recurso de apelación con inteligencia artificial?",
+          "answer": "Sí. Ninguna norma lo prohíbe, pero quien lo firma responde por su contenido. Debe verificar que la decisión sea apelable, que el término no haya vencido y que cada cita exista. La Corte Suprema sancionó en el Auto AC739-2026 a un abogado por citar sentencias inexistentes generadas con IA."
+        },
+        {
+          "question": "¿Cuántos días hay para apelar un auto en el CGP?",
+          "answer": "Si el auto se dictó fuera de audiencia, tres días siguientes a su notificación por estado para interponer el recurso, y tres días siguientes a la notificación (o a la del auto que niega la reposición) para sustentarlo, según el artículo 322 del CGP. Si se dictó en audiencia, la apelación se interpone verbalmente de inmediato."
+        },
+        {
+          "question": "¿Qué son los reparos concretos de la apelación?",
+          "answer": "Son los puntos específicos de la sentencia con los que el apelante no está de acuerdo. Se precisan de manera breve al apelar (en la audiencia o dentro de los tres días siguientes) y luego se sustentan ante el superior, que solo se pronuncia sobre los argumentos del apelante (arts. 322 y 328 del CGP)."
+        },
+        {
+          "question": "¿Cuándo se sustenta la apelación de una sentencia en un proceso civil?",
+          "answer": "Según el artículo 12 de la Ley 2213 de 2022, a más tardar dentro de los cinco días siguientes a la ejecutoria del auto que admite el recurso o del que niega las pruebas pedidas. Si no se sustenta a tiempo, el recurso se declara desierto."
+        },
+        {
+          "question": "¿Qué pasa si interpongo reposición cuando procedía apelación?",
+          "answer": "El parágrafo del artículo 318 del CGP obliga al juez a tramitar la impugnación por las reglas del recurso que resulte procedente, siempre que se haya interpuesto oportunamente."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr011.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículos 318 a 328 (reposición y apelación)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2213_2022.html",
+      "title": "Secretaría del Senado – Ley 2213 de 2022, artículo 12 (apelación de sentencias en civil y familia)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr004.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículo 118 (cómputo de términos)"
+    },
+    {
+      "type": "embed",
+      "url": "https://cortesuprema.gov.co/sala-civil-agraria-y-rural-sanciona-a-abogado-por-temeridad-procesal-al-citar-textos-legales-y-referencias-jurisprudenciales-apocrifas-generadas-por-la-ia/",
+      "title": "Corte Suprema – Sala Civil sanciona a abogado por citas apócrifas generadas por IA (Auto AC739-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html",
+      "title": "Secretaría del Senado – Ley Estatutaria 1581 de 2012 (protección de datos personales)"
+    },
+    {
+      "type": "embed",
+      "url": "https://sedeelectronica.sic.gov.co/sites/default/files/normativa/Circular%20Externa%20No.%20002%20del%2021%20de%20agosto%20de%202024.pdf",
+      "title": "Superintendencia de Industria y Comercio – Circular Externa 002 de 2024 (datos personales en sistemas de IA)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/ia-para-abogados/",
+      "title": "Wabog – IA para abogados (consultado el 14-dic-2026)"
+    }
+  ]
+}
