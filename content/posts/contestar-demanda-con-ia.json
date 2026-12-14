@@ -221,6 +221,15 @@
       "text": "No hay una norma que prohíba a los abogados usar IA para redactar memoriales. Las reglas que existen marcan el estándar. El Consejo Superior de la Judicatura, en el Acuerdo PCSJA24-12243 de diciembre de 2024, fijó lineamientos para que jueces y empleados usen la IA generativa como apoyo, con supervisión y verificación humana y protección de datos personales. La Corte Constitucional, en la sentencia T-323 de 2024, aceptó la IA como herramienta de apoyo siempre que no reemplace el razonamiento de quien decide. Aplicado a su contestación: la IA puede proponer, pero el escrito que firma es suyo."
     },
     {
+      "type": "paragraph",
+      "text": "Cuando llega la decisión del juez y hay que recurrirla, el método cambia: la apelación tiene plazos de tres días y exige reparos concretos. La guía:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Recurso de apelación con IA: cómo redactarlo y qué verificar",
+      "href": "https://blog.wabog.com/recurso-de-apelacion-con-ia/"
+    },
+    {
       "type": "heading",
       "level": 2,
       "text": "Del auto admisorio al borrador con Wabog"
