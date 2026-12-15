@@ -1,0 +1,318 @@
+{
+  "slug": "como-radicar-un-memorial",
+  "title": "Cómo radicar un memorial: SAMAI, SIUGJ y correo",
+  "date": "2026-12-15",
+  "tags": [
+    {
+      "slug": "vigilancia-judicial",
+      "name": "Vigilancia judicial"
+    },
+    {
+      "slug": "panorama-juridico",
+      "name": "Panorama jurídico"
+    }
+  ],
+  "excerpt": "Cómo radicar un memorial en Colombia: Ventanilla Virtual de SAMAI, SIUGJ, correo del despacho con copia a las partes (Ley 2213), horario y confirmación.",
+  "coverImage": "/covers/como-radicar-un-memorial.webp",
+  "readingTime": 7,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "Para saber cómo radicar un memorial, primero identifique en qué sistema está el proceso. Si está en SAMAI (Consejo de Estado, tribunales y juzgados administrativos), se radica en la Ventanilla de Atención Virtual o dentro de SAMAI con usuario. Si está en SIUGJ, se carga como usuario externo en la pestaña Actuaciones/Escritos. En los demás casos, se envía al canal digital que publica el despacho, con copia simultánea a las demás partes (art. 3 de la Ley 2213 de 2022). Vale si llega antes del cierre del despacho el último día (art. 109 del CGP). Guarde el acuse y revise que aparezca la anotación de recepción del memorial."
+    },
+    {
+      "type": "paragraph",
+      "text": "Saber cómo radicar un memorial parece básico, pero hoy cada despacho recibe los escritos por un canal distinto: la Ventanilla de Atención Virtual de SAMAI, la plataforma SIUGJ, el correo del juzgado o una oficina de apoyo que recibe para varios despachos. Por el canal equivocado, un memorial puede llegar tarde al expediente o no llegar. Esta guía explica qué dice la ley, cómo se radica en cada sistema y cómo comprobar que quedó en el proceso."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué es un memorial y qué dice la ley sobre su radicación"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un memorial es cualquier escrito que una parte, un tercero o un sujeto procesal dirige al despacho dentro de un proceso: un recurso, una solicitud, un descorre de traslado, una sustitución de poder o una liquidación. El procedimiento de recepción de memoriales de la Dirección Ejecutiva de Administración Judicial (Bogotá) lo define como «cualquier comunicación de las partes, terceros o sujetos procesales»."
+    },
+    {
+      "type": "paragraph",
+      "text": "Tres normas dan el marco:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Artículo 109 del Código General del Proceso (CGP): los memoriales pueden presentarse «por cualquier medio idóneo». El secretario deja constancia de la fecha y hora de presentación y los agrega al expediente. Se entienden presentados a tiempo si se reciben antes del cierre del despacho del día en que vence el término.",
+        "Artículo 2 de la Ley 2213 de 2022: las actuaciones no requieren firmas manuscritas o digitales, presentaciones personales ni autenticaciones adicionales, y las autoridades judiciales deben dar a conocer en su página web los canales oficiales por los que prestan el servicio.",
+        "Artículo 3 de la Ley 2213 de 2022: los sujetos procesales deben enviar por sus canales digitales un ejemplar de todos los memoriales a los demás sujetos procesales, simultáneamente con copia incorporada al mensaje enviado a la autoridad judicial."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "La misma Ley 2213 conserva la atención presencial: según su artículo 2, quienes tengan dificultad para usar los medios digitales pueden acudir directamente a los despachos en el horario ordinario."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo radicar un memorial: primero identifique el canal"
+    },
+    {
+      "type": "paragraph",
+      "text": "El paso que más errores evita es saber en qué sistema se lleva el proceso. El canal depende de eso, no de la preferencia del abogado:"
+    },
+    {
+      "type": "image",
+      "src": "/images/como-radicar-un-memorial/canal-para-radicar-memorial.webp",
+      "alt": "Esquema para elegir el canal al radicar un memorial: si el proceso está en SAMAI, Ventanilla de Atención Virtual o SAMAI con usuario; si está en SIUGJ, Actuaciones/Escritos como usuario externo; en los demás casos, el canal digital que publica el despacho, con copia a las demás partes; en todos, guardar el acuse",
+      "caption": "El canal lo define el sistema en el que el despacho lleva el proceso."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dónde está el proceso",
+        "Canal para radicar",
+        "Comprobante"
+      ],
+      "rows": [
+        [
+          "SAMAI (Consejo de Estado y jurisdicción contencioso administrativa)",
+          "Ventanilla de Atención Virtual, opción Memoriales y escritos, o SAMAI con usuario autorizado",
+          "Acuse de recibo al correo registrado"
+        ],
+        [
+          "SIUGJ (sobre todo procesos laborales nuevos)",
+          "SIUGJ como usuario externo: Actuaciones/Escritos, Registrar Nueva Actuación",
+          "Acuse de Registro de Actuación"
+        ],
+        [
+          "Otros despachos (procesos que se consultan en la CPNU o en TYBA)",
+          "Canal digital que el despacho publica o la oficina de apoyo o centro de servicios que recibe para él",
+          "Correo enviado con fecha y hora, y la anotación en la consulta del proceso"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Para saber en qué sistema está un proceso, búsquelo con el número de radicado de 23 dígitos en la Consulta de Procesos Nacional Unificada, en SAMAI o en SIUGJ. Los dígitos del radicado también indican la ciudad y el despacho; lo explicamos aquí:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Número de radicado: qué significa cada uno de sus 23 dígitos",
+      "href": "https://blog.wabog.com/numero-de-radicado/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo radicar un memorial en SAMAI (Ventanilla de Atención Virtual)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El Consejo de Estado ofrece la Ventanilla de Atención Virtual, disponible las 24 horas, con servicios para toda la jurisdicción de lo contencioso administrativo. Su opción Memoriales y escritos permite presentar memoriales, anexos y comunicaciones dirigidas al despacho. Según la guía de la Ventanilla publicada por el Consejo de Estado, el trámite es así:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Entre a la Ventanilla de Atención Virtual y, en solicitudes y otros servicios en línea, elija Memoriales y/o escritos. Acepte la política de tratamiento de datos y complete el captcha.",
+        "Diligencie los datos básicos del autor del memorial: tipo y número de documento, nombre, correo y teléfono.",
+        "Escriba los 23 dígitos del número único de radicación, haga clic en Buscar radicación y compruebe que el actor y la clase de proceso corresponden. Indique su vinculación con el proceso y, si es apoderado, la parte que representa y su tarjeta profesional.",
+        "Seleccione la clase de memorial, adjunte los archivos (PDF, DOCX, DOC o XLSX, máximo 20 MB cada uno) e indique si alguno tiene reserva legal.",
+        "Verifique que todos los archivos quedaron adjuntos, envíe el formulario y espere el acuse de recibo en el correo registrado."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "La guía también pide no radicar de nuevo un memorial ya presentado por otro medio, no adjuntar copias de piezas que ya están en el expediente y separar el memorial de sus anexos. Si un archivo llega en blanco o dañado, la radicación se rechaza y se avisa al correo registrado."
+    },
+    {
+      "type": "paragraph",
+      "text": "Quien ya tiene usuario en SAMAI (se pide en la misma Ventanilla, en Acceso virtual a expedientes) puede cargar el memorial dentro del proceso, en la sección Presentación de memoriales / escritos a este proceso. Según el manual de SAMAI para sujetos procesales, el sistema le pone a cada archivo un nombre con el consecutivo, los 23 dígitos del radicado y la fecha y hora del cargue."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Consultar un proceso en SAMAI paso a paso",
+      "href": "https://blog.wabog.com/consultar-proceso-samai/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo radicar memoriales en SIUGJ como usuario externo"
+    },
+    {
+      "type": "paragraph",
+      "text": "En SIUGJ, el memorial no se manda por correo: se carga en la plataforma. La guía de la Rama Judicial para usuarios externos describe dos momentos. Primero, si aún no tiene acceso al proceso, lo pide en el menú Trámites, opción Solicitud de Acceso al Proceso Judicial, adjuntando el documento de solicitud. Después, con el acceso concedido:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Ingrese con su usuario y busque el proceso por número o por especialidad.",
+        "Abra la pestaña Actuaciones/Escritos y haga clic en Registrar Nueva Actuación.",
+        "Elija el tipo de actuación y, en Registro de Documentos, cargue el escrito en Documentos Obligatorios (el sistema avisa el tamaño máximo).",
+        "Haga clic en Guardar Documentos y luego en Enviar a Despacho.",
+        "Confirme el envío: el sistema genera el Acuse de Registro de Actuación, que conviene descargar o imprimir."
+      ]
+    },
+    {
+      "type": "cta_pill",
+      "label": "Consultar un proceso en SIUGJ: guía completa",
+      "href": "https://blog.wabog.com/consultar-proceso-siugj/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Radicar un memorial por correo electrónico al despacho"
+    },
+    {
+      "type": "paragraph",
+      "text": "Para los procesos que no están en SAMAI ni en SIUGJ, lo habitual es el canal digital que el despacho publica, como ordena el artículo 2 de la Ley 2213. En algunas sedes, una oficina de apoyo o un centro de servicios recibe los memoriales de varios juzgados y los reparte: por ejemplo, la Oficina de Apoyo de los Juzgados Administrativos de Bogotá los recibe por correo, en ventanilla o por correo certificado y los entrega al despacho. El parágrafo del artículo 109 del CGP dice que, en esos casos, la presentación cuenta desde el día en que se radicó en esa dependencia."
+    },
+    {
+      "type": "paragraph",
+      "text": "Al enviar el correo, tenga en cuenta:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Identifique el proceso en el asunto y en el cuerpo: número de radicado de 23 dígitos, partes y despacho. La Dirección Seccional de Bucaramanga, en su servicio de recepción de memoriales, pide verificar que coincidan el radicado, las partes y el número del juzgado.",
+        "Adjunte el memorial en PDF y los anexos en archivos separados, con nombres que digan qué contienen.",
+        "Copie en el mismo mensaje a los demás sujetos procesales (art. 3 de la Ley 2213). El numeral 14 del artículo 78 del CGP exige ese envío a más tardar el día siguiente, salvo cuando se piden medidas cautelares. Incumplirlo no invalida la actuación, pero la parte afectada puede pedir una multa de hasta un salario mínimo por cada infracción.",
+        "No use los buzones de notificaciones judiciales de la Rama: la propia Rama Judicial advierte que no están habilitados para radicar demandas ni memoriales dirigidos a los despachos."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Ojo con el horario",
+      "text": "El correo puede recibir mensajes a cualquier hora, pero el artículo 109 del CGP solo tiene por oportunos los memoriales recibidos antes del cierre del despacho el día del vencimiento. Conozca el horario del despacho y no deje el envío para el final del día."
+    },
+    {
+      "type": "paragraph",
+      "text": "Si el memorial descorre o genera un traslado, la copia por canal digital tiene un efecto adicional. Según el parágrafo del artículo 9 de la Ley 2213, cuando una parte acredita que envió el escrito a los demás sujetos procesales, se prescinde del traslado por secretaría: este se entiende realizado a los dos días hábiles siguientes al envío, y el término empieza a contarse cuando el remitente recibe el acuse de recibo o se puede constatar que el destinatario accedió al mensaje. Explicamos cómo contar esos días aquí:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Cómo contar términos judiciales: guía del artículo 118 CGP",
+      "href": "https://blog.wabog.com/como-contar-terminos-judiciales/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo confirmar que el memorial quedó en el expediente"
+    },
+    {
+      "type": "paragraph",
+      "text": "El envío no termina con el clic. Conviene cerrar el ciclo en tres pasos:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Guarde el comprobante: el acuse de recibo de la Ventanilla de SAMAI, el Acuse de Registro de Actuación de SIUGJ o el correo enviado con su fecha y hora.",
+        "Revise la consulta del proceso en los días siguientes. Según el artículo 109 del CGP, el secretario deja constancia de la fecha y hora de presentación y agrega el memorial al expediente; en la consulta suele aparecer como una anotación de recepción de memorial y, si el juez debe resolver, como un ingreso «al despacho».",
+        "Si la anotación no aparece en un tiempo razonable, comuníquese con la secretaría por el canal oficial y tenga a mano el comprobante del envío."
+      ]
+    },
+    {
+      "type": "cta_pill",
+      "label": "Actuaciones procesales: qué significa «al despacho» y más",
+      "href": "https://blog.wabog.com/actuaciones-procesales-significado/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Con pocos procesos esta revisión se hace a mano. Con decenas, repartidos entre SAMAI, SIUGJ, TYBA y la CPNU, la vigilancia de procesos judiciales es lo que permite ver a tiempo que el memorial entró y, sobre todo, cuándo el despacho lo resuelve. Un software de vigilancia judicial como Wabog revisa esos portales todos los días y avisa por WhatsApp o correo cuando hay una actuación nueva."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Vigilancia de procesos judiciales con Wabog: software de vigilancia judicial",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Un memorial necesita firma digital o presentación personal?",
+          "answer": "No. El artículo 2 de la Ley 2213 de 2022 dice que las actuaciones no requieren firmas manuscritas o digitales, presentaciones personales ni autenticaciones adicionales."
+        },
+        {
+          "question": "¿Hasta qué hora puedo radicar un memorial el último día del término?",
+          "answer": "Hasta antes del cierre del despacho. El artículo 109 del CGP dice que los memoriales, incluidos los mensajes de datos, se entienden presentados oportunamente si se reciben antes del cierre del despacho del día en que vence el término."
+        },
+        {
+          "question": "¿Tengo que enviar copia del memorial a la contraparte?",
+          "answer": "Sí. El artículo 3 de la Ley 2213 de 2022 exige enviar un ejemplar de los memoriales a los demás sujetos procesales, simultáneamente con el envío al despacho. Se exceptúa la petición de medidas cautelares (art. 78, num. 14, del CGP)."
+        },
+        {
+          "question": "¿Puedo radicar un memorial de SAMAI sin tener usuario?",
+          "answer": "Sí. La Ventanilla de Atención Virtual del Consejo de Estado tiene la opción Memoriales y escritos, que pide los datos del autor y los 23 dígitos del radicado. Con usuario autorizado, también puede cargarlo dentro de SAMAI."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr003.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículos 103 (uso de TIC) y 109 (presentación y trámite de memoriales)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr002.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículo 78, numeral 14: envío de memoriales a las demás partes"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2213_2022.html",
+      "title": "Secretaría del Senado – Ley 2213 de 2022, artículos 2 (uso de TIC), 3 (deberes de los sujetos procesales) y 9 (estados y traslados)"
+    },
+    {
+      "type": "embed",
+      "url": "https://ventanillavirtual.consejodeestado.gov.co/",
+      "title": "Consejo de Estado – Ventanilla de Atención Virtual (memoriales y escritos, acceso a expedientes)"
+    },
+    {
+      "type": "embed",
+      "url": "https://ventanillavirtual.consejodeestado.gov.co/Imagenes/manual/guia%20VENTANILLA%20VIRTUAL.pdf",
+      "title": "Consejo de Estado – Guía de la Ventanilla de Atención Virtual (PDF)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.consejodeestado.gov.co/manuales/manualsujetos/wp-content/uploads/2021/04/Manual-de-usuario-SAMAI-Sujetos-Procesales.pdf",
+      "title": "Consejo de Estado – Manual de usuario de SAMAI para sujetos procesales (PDF)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/juzgado-005-administrativo-de-florencia/-/ventanilla-de-atenci%C3%93n-virtual-de-samai",
+      "title": "Rama Judicial – Juzgado 005 Administrativo de Florencia: recepción de memoriales por la Ventanilla de Atención Virtual de SAMAI"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/2339481/155719914/Paso+a+paso+para+radicar+memoriales+y+solicitar+acceso+a+expediente+judicial+en+SIUGJ+como+usuario+externo.pdf/d18032a6-1ac5-5b15-f709-a650365dd6b4?t=1740604708434",
+      "title": "Rama Judicial – Paso a paso para radicar memoriales y solicitar acceso al expediente en SIUGJ (PDF)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/88199212/91397901/P-OAD-08+Procedimiento+de+Recepcion+de+Memoriales.pdf/0780f19b-5f5c-4152-8e8c-dfe40374f226",
+      "title": "Dirección Ejecutiva de Administración Judicial (Bogotá) – Procedimiento de recepción de memoriales P-OAD-08 (PDF)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/consejo-superior-de-la-judicatura/ventanilla-de-servicios/-/asset_publisher/TIpGpe2ENeIh/content/id/194521090",
+      "title": "Consejo Superior de la Judicatura – Recepción de memoriales por correo, Dirección Seccional de Bucaramanga"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/informacion/cuentas-de-correo-para-notificaciones",
+      "title": "Rama Judicial – Directorio de notificaciones judiciales (buzones no habilitados para memoriales)"
+    }
+  ]
+}
