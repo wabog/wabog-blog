@@ -1,0 +1,306 @@
+{
+  "slug": "alegatos-de-conclusion-con-ia",
+  "title": "Alegatos de conclusión con IA: cómo prepararlos",
+  "date": "2026-12-17",
+  "tags": [
+    {
+      "slug": "ia-legal",
+      "name": "IA para abogados"
+    },
+    {
+      "slug": "legaltech",
+      "name": "LegalTech"
+    }
+  ],
+  "excerpt": "Alegatos de conclusión con IA: cuándo se alega en el CGP y el CPACA, cómo ordenar hechos y pruebas con la IA y qué verificar antes de alegar o radicar.",
+  "coverImage": "/covers/alegatos-de-conclusion-con-ia.webp",
+  "readingTime": 8,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "La IA ayuda a preparar los alegatos de conclusión si trabaja sobre el expediente: ordena los hechos, ubica la prueba de cada uno y propone un esquema. La oportunidad la fija la ley: en civil se alega oralmente, hasta 20 minutos, tras las pruebas (art. 373 del CGP); en lo contencioso, en audiencia o por escrito en 10 días (arts. 181 y 182 del CPACA). Verifique cada hecho y cada cita: la firma es suya."
+    },
+    {
+      "type": "paragraph",
+      "text": "Preparar los alegatos de conclusión con IA es uno de los usos más prácticos de la inteligencia artificial para abogados en Colombia: al final del proceso la prueba ya se practicó y el reto es convertir folios y horas de audiencia en un argumento corto y fiel a lo probado. Esta guía explica cuándo se alega según el Código General del Proceso (CGP) y el CPACA, cómo usar la IA y qué verificar."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué son los alegatos de conclusión y cuándo se presentan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los alegatos de conclusión son la última intervención de las partes antes de la sentencia: se le muestra al juez qué quedó probado, qué no y por qué eso conduce a la decisión que usted pide. Su oportunidad depende de la jurisdicción y de la instancia."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "En el proceso civil: orales y hasta 20 minutos"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 373 del CGP regula la audiencia de instrucción y juzgamiento. Según su numeral 4, practicadas las pruebas «se oirán los alegatos de las partes», primero al demandante, luego al demandado y después a las demás partes, hasta por veinte minutos cada uno. El juez puede autorizar más tiempo si una parte lo pide, sin recurso contra esa decisión, y luego dicta sentencia en la misma audiencia o anuncia el sentido del fallo."
+    },
+    {
+      "type": "paragraph",
+      "text": "En el proceso verbal sumario todo ocurre en una sola audiencia: el artículo 392 del CGP ordena practicar allí las actividades de los artículos 372 y 373, en lo pertinente. Por eso el alegato se prepara antes y se ajusta en vivo."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "En la segunda instancia civil: por escrito"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si la sentencia se apeló, el artículo 12 de la Ley 2213 de 2022 dispone, en civil y familia, que el apelante sustente por escrito dentro de los cinco días siguientes a la ejecutoria del auto que admite el recurso, con traslado de cinco días a la contraparte. Solo si se decretan pruebas hay audiencia con alegatos. Y según el artículo 327 del CGP, el apelante debe sujetar su alegación a los argumentos expuestos ante el juez de primera instancia."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Recurso de apelación con IA: cómo redactarlo y qué verificar",
+      "href": "https://blog.wabog.com/recurso-de-apelacion-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "En lo contencioso administrativo: audiencia o escrito"
+    },
+    {
+      "type": "paragraph",
+      "text": "En el CPACA (Ley 1437 de 2011), al terminar la audiencia de pruebas el juez fija la audiencia de alegaciones y juzgamiento, que debe hacerse dentro de los 20 días siguientes; si la considera innecesaria, puede ordenar que los alegatos se presenten por escrito dentro de los diez días siguientes (art. 181). En la audiencia, el artículo 182 da hasta 20 minutos a cada interviniente, en este orden: demandante, terceros de la parte activa, demandado y terceros de la parte pasiva; el juez puede interrogarlos sobre lo que plantearon."
+    },
+    {
+      "type": "paragraph",
+      "text": "En la sentencia anticipada (art. 182A, adicionado por la Ley 2080 de 2021) el traslado para alegar es escrito. En la apelación de sentencias, el artículo 247 solo autoriza alegatos escritos, por diez días, si en segunda instancia se practicaron pruebas; si no, no hay traslado para alegar."
+    },
+    {
+      "type": "image",
+      "src": "/images/alegatos-de-conclusion-con-ia/cuando-se-alega-de-conclusion.webp",
+      "alt": "Cuándo se presentan los alegatos de conclusión: en civil de primera instancia, hasta 20 minutos orales en audiencia (art. 373 CGP); en civil de segunda instancia, sustentación escrita en 5 días (art. 12 Ley 2213); en contencioso de primera instancia, 20 minutos en audiencia o escrito en 10 días (arts. 181 y 182 CPACA); en contencioso de segunda instancia, 10 días solo si se decretaron pruebas (art. 247 CPACA).",
+      "caption": "Oportunidad para alegar de conclusión en civil y en lo contencioso administrativo."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Laboral y penal tienen reglas propias",
+      "text": "Esta guía cubre el CGP y el CPACA. Los procesos laborales y penales tienen sus propios códigos de procedimiento; revise la norma vigente de su jurisdicción antes de aplicar estos tiempos."
+    },
+    {
+      "type": "paragraph",
+      "text": "Los términos en días son hábiles: el artículo 118 del CGP excluye sábados, domingos, festivos y la vacancia judicial, así que un traslado que empiece a mediados de diciembre puede vencer en enero."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Cómo contar términos judiciales según el artículo 118 del CGP",
+      "href": "https://blog.wabog.com/como-contar-terminos-judiciales/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo preparar alegatos de conclusión con IA, paso a paso"
+    },
+    {
+      "type": "paragraph",
+      "text": "La IA sirve aquí porque el trabajo es de síntesis. Un método que deja el control en el abogado:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Defina usted la tesis del caso: qué pide y por qué.",
+        "Reúna lo que el juez fijó: el objeto del litigio, los hechos aceptados y las pruebas decretadas.",
+        "Prepare el material probatorio: documentos con su folio o archivo, y la transcripción de las declaraciones con su minuto de grabación.",
+        "Pida a la IA una matriz de hechos y pruebas: cada hecho relevante, la prueba que lo sostiene, la ubicación exacta y si la contraparte la controvirtió.",
+        "Pídale que señale los hechos sin prueba suficiente, de ambos lados.",
+        "Con la matriz revisada, pida un esquema que siga los problemas jurídicos y quepa en el tiempo disponible.",
+        "Redacte o ajuste usted el texto final, verifique cada cita y ensaye en voz alta si el alegato es oral."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Una instrucción como esta sirve para el paso 4 (pegue debajo el objeto del litigio y las transcripciones o resúmenes de prueba, sin datos personales innecesarios):"
+    },
+    {
+      "type": "code",
+      "lang": "text",
+      "code": "Actúa como abogado litigante en\nColombia. Abajo están el objeto\ndel litigio y las pruebas de un\nproceso. 1) Lista los hechos que\nhay que probar. 2) Para cada uno,\nindica la prueba que lo sostiene\ny dónde está (folio, archivo o\nminuto de la grabación).\n3) Marca los hechos sin prueba.\nUsa solo el material que te doy.\nSi algo no aparece, escribe\n«no consta». No cites normas ni\nsentencias que no te haya dado."
+    },
+    {
+      "type": "paragraph",
+      "text": "La última línea importa: sin ella, el modelo tiende a completar con jurisprudencia de memoria, y ahí nacen las citas inexistentes. Busque los precedentes aparte, en fuentes que pueda abrir."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Transcribir audiencias con IA: del audio al texto verificable",
+      "href": "https://blog.wabog.com/transcribir-audiencias-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Qué partes del alegato puede preparar la IA y cuáles son suyas"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Parte del alegato",
+        "Papel de la IA"
+      ],
+      "rows": [
+        [
+          "Tesis y estrategia",
+          "Ninguno: la define usted"
+        ],
+        [
+          "Oportunidad y término",
+          "Ninguno: usted revisa la audiencia o el auto que corre traslado"
+        ],
+        [
+          "Matriz de hechos y pruebas",
+          "La arma a partir del material que usted le da"
+        ],
+        [
+          "Hechos sin prueba",
+          "Los señala; usted confirma en el expediente"
+        ],
+        [
+          "Esquema y orden de los argumentos",
+          "Lo propone; usted lo ajusta al tiempo disponible"
+        ],
+        [
+          "Normas y jurisprudencia",
+          "Solo como pista: usted abre y lee cada fuente"
+        ],
+        [
+          "Texto final y exposición oral",
+          "Borrador; la versión que se presenta es suya"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué verificar antes de alegar"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Que cada hecho que afirma esté en el expediente y en la ubicación que dice (folio, archivo o minuto).",
+        "Que la declaración citada diga lo que el resumen de la IA atribuye al testigo: escuche el fragmento.",
+        "Que el alegato no traiga hechos ni pruebas nuevas: es una conclusión sobre lo practicado.",
+        "En segunda instancia civil, que su alegación desarrolle los argumentos que expuso ante el juez de primera instancia (art. 327 del CGP).",
+        "Que cada norma y sentencia citada exista, esté vigente y diga lo que usted afirma."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "El riesgo de las citas no es teórico. En el Auto AC739-2026, la Sala de Casación Civil, Agraria y Rural de la Corte Suprema multó con 15 salarios mínimos a un abogado que citó sentencias inexistentes generadas con IA. Y la Corte Constitucional, en la Sentencia T-323 de 2024, dijo que la IA puede apoyar al juez, pero nunca reemplazar su razonamiento; la misma lógica aplica al abogado que firma o expone el alegato."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Búsqueda de jurisprudencia con IA: cómo verificar cada cita",
+      "href": "https://blog.wabog.com/busqueda-de-jurisprudencia-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Los datos del cliente"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un expediente trae nombres, documentos de identidad y, a veces, datos de salud o financieros, que la Ley 1581 de 2012 protege (con especial protección a los sensibles). Antes de pegar pruebas en un chat de IA, anonimice lo innecesario y revise si la herramienta guarda las conversaciones o las usa para entrenar modelos."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Alegatos de conclusión con IA en Wabog"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según su página de IA para abogados (consultada el 17 de diciembre de 2026), Wabog vigila los procesos en la Rama Judicial, Publicaciones Procesales, SAMAI, SIUGJ, TYBA y los casos de la Fiscalía, lee cada auto nuevo y muestra qué decidió el juzgado con el fragmento y la página de donde sale cada dato. Propone el término o la audiencia, que usted confirma, de modo que el auto que corre traslado para alegar queda en su agenda. Busca jurisprudencia con enlaces para verificar cada fuente y genera borradores que usted revisa. Tiene una prueba de 15 días."
+    },
+    {
+      "type": "cta_pill",
+      "label": "IA para abogados: del auto al borrador, con la fuente de cada dato",
+      "href": "https://wabog.com/ia-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Se pueden preparar los alegatos de conclusión con inteligencia artificial?",
+          "answer": "Sí. Ninguna norma lo prohíbe, pero quien alega responde por lo que dice. La IA es útil para ordenar hechos y pruebas y proponer un esquema; usted debe verificar cada hecho en el expediente y cada cita en su fuente."
+        },
+        {
+          "question": "¿Cuánto tiempo hay para alegar de conclusión en un proceso civil?",
+          "answer": "Hasta 20 minutos por parte en la audiencia de instrucción y juzgamiento, según el numeral 4 del artículo 373 del CGP. El juez puede conceder más tiempo si una parte lo pide, y contra esa decisión no procede recurso."
+        },
+        {
+          "question": "¿Los alegatos de conclusión se pueden presentar por escrito?",
+          "answer": "Depende. En civil de primera instancia son orales. En lo contencioso administrativo el juez puede ordenar alegatos escritos dentro de 10 días (art. 181 del CPACA), y la sentencia anticipada se tramita con traslado escrito. En la apelación de sentencias civiles, el apelante sustenta por escrito en 5 días (art. 12 de la Ley 2213 de 2022)."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr013.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículos 372, 373 y 392 (audiencias y verbal sumario)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr011.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículos 327 y 328 (apelación de sentencias)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr004.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículo 118 (cómputo de términos)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2213_2022.html",
+      "title": "Secretaría del Senado – Ley 2213 de 2022, artículo 12 (apelación de sentencias en civil y familia)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1437_2011_pr004.html",
+      "title": "Secretaría del Senado – CPACA, artículos 181, 182 y 182A (pruebas, alegaciones y sentencia anticipada)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1437_2011_pr005.html",
+      "title": "Secretaría del Senado – CPACA, artículo 247 (apelación de sentencias)"
+    },
+    {
+      "type": "embed",
+      "url": "https://cortesuprema.gov.co/sala-civil-agraria-y-rural-sanciona-a-abogado-por-temeridad-procesal-al-citar-textos-legales-y-referencias-jurisprudenciales-apocrifas-generadas-por-la-ia/",
+      "title": "Corte Suprema – Sala Civil sanciona a abogado por citas apócrifas generadas por IA (AC739-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2024/T-323-24.htm",
+      "title": "Corte Constitucional – Sentencia T-323 de 2024 (uso de IA generativa en un proceso de tutela)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html",
+      "title": "Secretaría del Senado – Ley Estatutaria 1581 de 2012 (protección de datos personales)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/ia-para-abogados/",
+      "title": "Wabog – IA para abogados (consultado el 17-dic-2026)"
+    }
+  ]
+}
