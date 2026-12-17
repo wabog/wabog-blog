@@ -2,7 +2,7 @@
   "slug": "vacancia-judicial-2026",
   "title": "Vacancia judicial 2026-2027: cuándo inicia y cuándo vuelven",
   "date": "2026-10-31",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-17",
   "tags": [
     {
       "slug": "vigilancia-judicial",
@@ -20,11 +20,11 @@
   "blocks": [
     {
       "type": "tldr",
-      "text": "Cuándo inicia: la vacancia judicial 2026-2027 empieza el domingo 20 de diciembre de 2026 (último día hábil: viernes 18 de diciembre). Cuándo vuelven: los juzgados regresan el martes 12 de enero de 2027, porque la vacancia termina el domingo 10 y el lunes 11 es el festivo de Reyes. Los días de vacancia no cuentan en los términos de días (CGP, art. 118); los de meses o años que vencen en esas fechas pasan al primer día hábil. Tutelas y habeas corpus se siguen atendiendo."
+      "text": "Cuándo inicia: la vacancia judicial 2026-2027 empieza el domingo 20 de diciembre de 2026 (último día hábil: viernes 18 de diciembre). Cuándo vuelven: los juzgados regresan el martes 12 de enero de 2027, porque la vacancia termina el domingo 10 y el lunes 11 es el festivo de Reyes. Los días de vacancia no cuentan en los términos de días (CGP, art. 118); los de meses o años que vencen en esas fechas pasan al primer día hábil. Los correos institucionales de los juzgados estarán bloqueados del 19 de diciembre de 2026 al 11 de enero de 2027 (Circular PCSJC26-51). Tutelas y habeas corpus se siguen atendiendo."
     },
     {
       "type": "paragraph",
-      "text": "La vacancia judicial 2026-2027 inicia el domingo 20 de diciembre de 2026 y los juzgados vuelven el martes 12 de enero de 2027. Falta un mes y, como cada año, la mayoría de juzgados y tribunales del país quedará cerrada durante tres semanas. Para un despacho de abogados o una casa de cobranza no es un detalle de calendario: cambia cuándo vencen los términos, hasta cuándo conviene radicar demandas y memoriales, y qué pasa con los procesos que quedan a mitad de camino. Este artículo resume las fechas, qué despachos siguen funcionando, cómo se cuentan los términos, qué se sabe de la Semana Santa de 2027 y una lista de tareas para dejar todo en orden antes del 18 de diciembre."
+      "text": "La vacancia judicial 2026-2027 inicia el domingo 20 de diciembre de 2026 y los juzgados vuelven el martes 12 de enero de 2027. Como cada año, la mayoría de juzgados y tribunales del país quedará cerrada durante tres semanas. Para un despacho de abogados o una casa de cobranza no es un detalle de calendario: cambia cuándo vencen los términos, hasta cuándo conviene radicar demandas y memoriales, y qué pasa con los procesos que quedan a mitad de camino. Este artículo resume las fechas, qué despachos siguen funcionando, cómo se cuentan los términos, qué se sabe de la Semana Santa de 2027 y una lista de tareas para dejar todo en orden antes del 18 de diciembre."
     },
     {
       "type": "heading",
@@ -48,8 +48,8 @@
     {
       "type": "callout",
       "tone": "warning",
-      "title": "Confirma con la circular del Consejo Superior",
-      "text": "Al 20 de noviembre de 2026 no encontramos publicada la circular del Consejo Superior de la Judicatura para esta vacancia. Las fechas de este artículo salen de la regla legal (20 de diciembre a 10 de enero) y del calendario de festivos de 2027. Revisa el aviso oficial cuando se publique, porque puede traer excepciones o reglas operativas nuevas, como el bloqueo de correos."
+      "title": "Ya salió la circular sobre los correos",
+      "text": "El 14 de diciembre de 2026 el Consejo Superior de la Judicatura publicó la Circular PCSJC26-51, que bloquea los correos institucionales durante la vacancia (lo explicamos abajo). Las fechas de inicio y regreso de este artículo salen de la regla legal (20 de diciembre a 10 de enero) y del calendario de festivos de 2027; revisa también los avisos de tu despacho o de tu seccional, que pueden traer excepciones."
     },
     {
       "type": "heading",
@@ -67,11 +67,11 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "Correos de los juzgados bloqueados"
+      "text": "Correos de los juzgados bloqueados del 19 de diciembre al 11 de enero"
     },
     {
       "type": "paragraph",
-      "text": "Hay un punto que muchos pasan por alto. En la vacancia anterior, mediante la Circular PCSJC25-40 del 4 de diciembre de 2025, el Consejo Superior de la Judicatura dispuso el bloqueo de la recepción y el envío de mensajes en los correos institucionales desde las 00:00 del 20 de diciembre de 2025 hasta las 23:59 del 10 de enero de 2026, con un mensaje de respuesta automática que cada servidor debía activar. En la práctica, un memorial enviado por correo a un juzgado en vacancia no se recibe. Si la medida se repite este año, todo lo que deba radicarse por correo tiene que salir antes del cierre."
+      "text": "Hay un punto que muchos pasan por alto. Mediante la Circular PCSJC26-51 del 14 de diciembre de 2026, el Consejo Superior de la Judicatura dispuso suspender la recepción y el envío de mensajes por el correo electrónico institucional desde las 00:00 del sábado 19 de diciembre de 2026 hasta las 23:59 del lunes 11 de enero de 2027. Cada servidor judicial debe pedir el bloqueo por autogestión a más tardar el 19 de diciembre a las 17:59, y ese trámite activa un mensaje de respuesta automática. Teams, SharePoint y OneDrive siguen disponibles. Es la misma medida del año pasado: la Circular PCSJC25-40 del 4 de diciembre de 2025 bloqueó los correos del 20 de diciembre de 2025 al 10 de enero de 2026. En la práctica, un memorial enviado por correo a un juzgado en esas fechas no se recibe, así que todo lo que deba radicarse por correo tiene que salir a más tardar el viernes 18 de diciembre."
     },
     {
       "type": "heading",
@@ -155,7 +155,7 @@
       "ordered": true,
       "items": [
         "Haz un corte de términos: identifica todo lo que vence entre el 14 de diciembre y el 22 de enero, y recalcula cada vencimiento con la pausa de la vacancia.",
-        "Radica antes del viernes 18 de diciembre las demandas, memoriales y recursos que no puedan esperar, en especial si hay prescripción o caducidad de por medio.",
+        "Radica antes del viernes 18 de diciembre las demandas, memoriales y recursos que no puedan esperar, en especial si hay prescripción o caducidad de por medio. Si los envías por correo, recuerda que los buzones institucionales se bloquean desde las 00:00 del 19 de diciembre (Circular PCSJC26-51).",
         "Para casas de cobranza: prioriza la presentación de demandas ejecutivas y solicitudes de medidas cautelares de la cartera con riesgo de prescripción, y deja documentados los títulos que se radicarán en enero.",
         "Define quién atiende urgencias: una tutela o un habeas corpus se pueden presentar durante la vacancia ante los despachos que siguen activos.",
         "Programa la revisión de estados y notificaciones del 12 de enero en adelante: al regreso se publican en pocos días las providencias represadas, y los términos empiezan a correr de inmediato."
@@ -268,7 +268,7 @@
         },
         {
           "question": "¿Puedo enviar memoriales por correo durante la vacancia?",
-          "answer": "No es recomendable: en la vacancia anterior los correos institucionales estuvieron bloqueados todo el periodo. Radica antes del 18 de diciembre o espera al regreso."
+          "answer": "No. La Circular PCSJC26-51 del Consejo Superior de la Judicatura suspende la recepción y el envío de correos institucionales desde las 00:00 del 19 de diciembre de 2026 hasta las 23:59 del 11 de enero de 2027. Radica a más tardar el viernes 18 de diciembre o espera al regreso."
         }
       ]
     },
@@ -291,6 +291,11 @@
       "type": "embed",
       "url": "https://caracoltv.brightspotcdn.com/56/c3/de919d6d411e97207aec07117749/circular-pcsjc25-40-emitida-el-pasado-4-de-diciembre-el-consejo-superior-de-la-judicatura.pdf",
       "title": "Consejo Superior de la Judicatura – Circular PCSJC25-40 del 4 de diciembre de 2025 (bloqueo de correos en vacancia)"
+    },
+    {
+      "type": "embed",
+      "url": "https://actosadministrativos.ramajudicial.gov.co/Home/GetFile?nombreArchivo=PCSJC26-51.pdf",
+      "title": "Consejo Superior de la Judicatura – Circular PCSJC26-51 del 14 de diciembre de 2026 (bloqueo de los correos institucionales por la vacancia judicial 2026)"
     },
     {
       "type": "embed",
