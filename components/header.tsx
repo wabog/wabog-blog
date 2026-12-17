@@ -37,13 +37,13 @@ export function Header() {
           <Link href="/" className="navbar-brand" data-analytics="nav_logo">
             <img
               className="brand-logo-light"
-              src="/wabog_name_logo_light.webp"
-              alt="WABOG"
+              src="/wabog-logo.svg"
+              alt="Wabog"
             />
             <img
               className="brand-logo-dark"
-              src="/wabog_name_logo.webp"
-              alt="WABOG"
+              src="/wabog-logo-negativo.svg"
+              alt="Wabog"
             />
           </Link>
 

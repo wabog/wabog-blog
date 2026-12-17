@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Source_Serif_4 } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
@@ -7,15 +7,22 @@ import { Analytics } from "@/components/analytics";
 import { ThemeInit } from "@/components/theme-init";
 import { Attribution } from "@/components/attribution";
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-sans",
+// Identidad 2026: Geist para todo y Newsreader 400 solo en titulares grandes
+// (los mismos archivos autohospedados de wabog.com).
+const geist = localFont({
+  src: [
+    { path: "./fonts/geist-400.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/geist-500.woff2", weight: "500", style: "normal" },
+    { path: "./fonts/geist-600.woff2", weight: "600", style: "normal" },
+    { path: "./fonts/geist-700.woff2", weight: "700", style: "normal" },
+  ],
+  variable: "--font-geist",
   display: "swap",
 });
 
-const sourceSerif = Source_Serif_4({
-  subsets: ["latin"],
-  variable: "--font-serif",
+const newsreader = localFont({
+  src: [{ path: "./fonts/newsreader-400.woff2", weight: "400", style: "normal" }],
+  variable: "--font-newsreader",
   display: "swap",
 });
 
@@ -38,14 +45,17 @@ export const metadata: Metadata = {
     locale: "es_CO",
   },
   icons: {
-    icon: [{ url: "/icon.png", type: "image/png", sizes: "48x48" }],
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon-32.png", type: "image/png", sizes: "32x32" },
+    ],
     apple: [{ url: "/apple-icon.png", type: "image/png", sizes: "180x180" }],
   },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es" className={`${inter.variable} ${sourceSerif.variable}`}>
+    <html lang="es" className={`${geist.variable} ${newsreader.variable}`}>
       <body>
         <ThemeInit />
         <Header />

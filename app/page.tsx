@@ -7,11 +7,12 @@ import { SearchBar } from "@/components/search";
 import { getAllPosts, getAllTags, getCuratedTagOrder, getFeaturedPost } from "@/lib/posts";
 
 const TOPIC_COLORS: Record<string, { bg: string; fg: string }> = {
-  "vigilancia-judicial": { bg: "#003f8f", fg: "#ffffff" },
-  "ia-legal": { bg: "#1454fa", fg: "#ffffff" },
-  legaltech: { bg: "#6e80ff", fg: "#ffffff" },
-  "marketing-legal": { bg: "#71c4ef", fg: "#003f8f" },
-  "panorama-juridico": { bg: "#e5e2ff", fg: "#003f8f" },
+  // Identidad 2026: grafito, azul, lima (con texto grafito), azul-niebla e información.
+  "vigilancia-judicial": { bg: "#171d2b", fg: "#ffffff" },
+  "ia-legal": { bg: "#2864e8", fg: "#ffffff" },
+  legaltech: { bg: "#befc65", fg: "#171d2b" },
+  "marketing-legal": { bg: "#eaf0ff", fg: "#1f52c7" },
+  "panorama-juridico": { bg: "#e6f2f4", fg: "#286b7a" },
 };
 
 function HomeJsonLd() {
@@ -44,7 +45,7 @@ function HomeJsonLd() {
                 url: "https://wabog.com/",
                 logo: {
                   "@type": "ImageObject",
-                  url: "https://blog.wabog.com/waboglogo.webp",
+                  url: "https://blog.wabog.com/wabog-logo.png",
                 },
               },
               inLanguage: "es-CO",

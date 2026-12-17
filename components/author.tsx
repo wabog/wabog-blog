@@ -26,7 +26,7 @@ export function AuthorAvatar({
       aria-hidden="true"
     >
       {isBrandAuthor(name) ? (
-        <img src="/waboglogo.webp" alt="" />
+        <img src="/wabog-simbolo.svg" alt="" />
       ) : (
         authorInitials(name)
       )}
