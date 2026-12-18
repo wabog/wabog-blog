@@ -69,7 +69,7 @@ function ArticleJsonLd({ post }: { post: Post }) {
       publisher: {
         "@type": "Organization",
         name: "Wabog",
-        logo: { "@type": "ImageObject", url: "https://blog.wabog.com/waboglogo.webp" },
+        logo: { "@type": "ImageObject", url: "https://blog.wabog.com/wabog-logo.png" },
       },
       mainEntityOfPage: { "@type": "WebPage", "@id": url },
       inLanguage: "es",

@@ -1,78 +1,84 @@
+/* Identidad visual 2026 (Wabog System Design): azul #2864E8, grafito #171D2B,
+   lima #BEFC65, fondos blanco y nube #F4F6FA. Títulos grandes en Newsreader 400
+   recta; todo lo demás en Geist. Misma línea que wabog.com (wabog-landings). */
 :root {
-  /* Brand */
-  --accent-50: #eef2ff;
-  --accent-100: #dbe4ff;
-  --accent-200: #b8caff;
-  --accent-300: #8ea8ff;
-  --accent-400: #5b7dfa;
-  --accent-500: #1454fa;
-  --accent-600: #0d3fd0;
-  --accent-700: #0b329e;
-  --accent-800: #0a2875;
-  --accent-900: #081f57;
+  /* Marca */
+  --accent-50: #eaf0ff; /* azul-niebla */
+  --accent-100: #d7e3fd;
+  --accent-200: #b4cafa;
+  --accent-300: #86a8f4;
+  --accent-400: #5585ee;
+  --accent-500: #2864e8; /* azul */
+  --accent-600: #1f52c7; /* azul hover */
+  --accent-700: #1a44a3;
+  --accent-800: #16387f;
+  --accent-900: #122c63;
+  --lima: #befc65;
+  --lima-hover: #a9e84d;
+  --grafito: #171d2b;
 
-  /* Light theme */
-  --paper: #faf9f7;
+  /* Tema claro */
+  --paper: #ffffff;
   --surface: #ffffff;
-  --surface-2: #f2f1ee;
-  --ink: #101418;
-  --ink-2: #3c4450;
-  --muted: #5b6472;
-  --faint: #6f7784;
-  --line: #e6e4e0;
-  --line-2: #d8d5cf;
+  --surface-2: #f4f6fa; /* nube */
+  --ink: #171d2b;
+  --ink-2: #414b5c;
+  --muted: #555e6e;
+  --faint: #626868;
+  --line: #dce2eb;
+  --line-2: #c9d2df;
 
-  --success: #16723f;
-  --success-bg: #e7f6ee;
-  --warning: #b45309;
-  --warning-bg: #fdf1e2;
-  --danger: #c62828;
-  --danger-bg: #fdeaea;
+  --success: #15803d;
+  --success-bg: #dcfce7;
+  --warning: #a66a16;
+  --warning-bg: #faf0dc;
+  --danger: #b42318;
+  --danger-bg: #fde9e7;
 
-  --code-bg: #16191d;
-  --code-ink: #e8eaed;
+  --code-bg: #171d2b;
+  --code-ink: #e8ecf3;
 
-  /* Type */
-  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  /* Tipografía */
+  --font-sans: var(--font-geist), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: var(--font-newsreader), Georgia, "Times New Roman", serif;
   --font-mono: ui-monospace, "SF Mono", "Cascadia Code", Menlo, monospace;
 
-  --radius: 14px;
-  --radius-sm: 9px;
+  --radius: 12px;
+  --radius-sm: 8px;
   --content: 46rem;
-  --shadow-1: 0 1px 2px rgba(16, 20, 24, 0.06);
-  --shadow-2: 0 6px 24px rgba(16, 20, 24, 0.08);
+  --shadow-1: 0 1px 2px rgba(23, 29, 43, 0.06);
+  --shadow-2: 0 8px 30px rgba(23, 29, 43, 0.08);
 }
 
 [data-theme="dark"] {
-  --paper: #0e1013;
-  --surface: #16191d;
-  --surface-2: #1d2126;
-  --ink: #f2f3f5;
-  --ink-2: #cdd2d8;
-  --muted: #9aa3af;
-  --faint: #8b939d;
-  --line: #262b31;
-  --line-2: #333a42;
+  --paper: #10141e;
+  --surface: #171d2b;
+  --surface-2: #1e2536;
+  --ink: #f1f4f9;
+  --ink-2: #cfd6e2;
+  --muted: #a3adbe;
+  --faint: #929baa;
+  --line: #273047;
+  --line-2: #34405a;
 
-  --accent-50: #0d1b3a;
-  --accent-100: #12244f;
-  --accent-400: #6b8dff;
-  --accent-500: #4d7cff;
-  --accent-600: #6b8dff;
+  --accent-50: #18234a;
+  --accent-100: #1d2c5e;
+  --accent-400: #7fa2f2;
+  --accent-500: #6f96f0;
+  --accent-600: #8eaef4;
 
-  --success: #3ecf7c;
+  --success: #4ade80;
   --success-bg: #0f2b1d;
   --warning: #f0b062;
   --warning-bg: #2e2114;
-  --danger: #ef7a7a;
+  --danger: #f28b82;
   --danger-bg: #2c1517;
 
-  --code-bg: #1a1e23;
-  --code-ink: #e8eaed;
+  --code-bg: #0b0f17;
+  --code-ink: #e8ecf3;
 
   --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4);
-  --shadow-2: 0 6px 24px rgba(0, 0, 0, 0.5);
+  --shadow-2: 0 8px 30px rgba(0, 0, 0, 0.45);
 }
 
 * {
@@ -146,7 +152,7 @@ a {
 
 /* ---------- Top banner (ventas) ---------- */
 .top-banner {
-  background: #f5f4f1;
+  background: var(--surface-2);
   padding: 9px 0;
 }
 
@@ -161,7 +167,7 @@ a {
   font-family: var(--font-sans);
   font-size: 15px;
   font-weight: 600;
-  color: #1d1c1c;
+  color: var(--ink);
 }
 
 .top-banner-link {
@@ -209,7 +215,7 @@ a {
 }
 
 .navbar-brand img {
-  height: 52px;
+  height: 22px; /* logotipo horizontal 2026 (900 x 109) */
   width: auto;
 }
 
@@ -283,13 +289,13 @@ a {
 .btn-accent {
   background: var(--accent-500);
   color: #fff;
-  box-shadow: 0 6px 20px rgba(20, 84, 250, 0.45);
+  box-shadow: 0 6px 20px rgba(40, 100, 232, 0.28);
 }
 
 .btn-accent:hover {
   background: var(--accent-600);
   transform: translateY(-2px);
-  box-shadow: 0 10px 28px rgba(20, 84, 250, 0.5);
+  box-shadow: 0 10px 28px rgba(40, 100, 232, 0.36);
 }
 
 .btn-ghost {
@@ -339,12 +345,7 @@ a {
 .home-hero {
   padding: 4.5rem 0 3.5rem;
   border-bottom: 1px solid var(--line);
-  background: radial-gradient(
-      1100px 480px at 85% -10%,
-      color-mix(in srgb, var(--accent-500) 14%, transparent),
-      transparent 70%
-    ),
-    var(--paper);
+  background: var(--surface-2);
 }
 
 .hero-center {
@@ -371,14 +372,14 @@ a {
   margin-top: 1.1rem;
   font-family: var(--font-serif);
   font-size: clamp(2.1rem, 4.5vw, 3.15rem);
-  font-weight: 700;
+  font-weight: 400;
   line-height: 1.12;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.01em;
   max-width: 42rem;
 }
 
 .home-title em {
-  font-style: italic;
+  font-style: normal;
   color: var(--accent-500);
 }
 
@@ -697,7 +698,7 @@ a {
 .featured-card-title {
   font-family: var(--font-serif);
   font-size: clamp(1.45rem, 2.6vw, 2rem);
-  font-weight: 700;
+  font-weight: 400;
   line-height: 1.22;
   letter-spacing: -0.015em;
   color: var(--ink);
@@ -750,7 +751,7 @@ a {
 .section-title {
   font-family: var(--font-serif);
   font-size: 1.6rem;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: -0.015em;
 }
 
@@ -804,7 +805,7 @@ a {
 }
 
 .post-card-title {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 1.18rem;
   font-weight: 700;
   line-height: 1.3;
@@ -853,9 +854,9 @@ a {
   display: flex;
   align-items: flex-end;
   padding: 1.35rem;
-  background: linear-gradient(135deg, var(--accent-500), var(--accent-800));
+  background: var(--grafito);
   color: #fff;
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 1.05rem;
   font-weight: 700;
   letter-spacing: -0.01em;
@@ -867,8 +868,11 @@ a {
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(80% 60% at 85% 10%, rgba(255, 255, 255, 0.28), transparent 60%),
-    radial-gradient(60% 50% at 10% 90%, rgba(255, 255, 255, 0.12), transparent 60%);
+  inset: auto auto 1.4rem 1.6rem;
+  width: 2.4rem;
+  height: 0.4rem;
+  border-radius: 999px;
+  background: var(--lima); /* barra lima del manual, sobre grafito */
 }
 
 .cover-gradient > span {
@@ -878,11 +882,7 @@ a {
 /* ---------- Prose (artículo) ---------- */
 .article-hero {
   padding: 3rem 0 1rem;
-  background: radial-gradient(
-    900px 420px at 85% -10%,
-    color-mix(in srgb, var(--accent-500) 9%, transparent),
-    transparent 70%
-  );
+  background: var(--surface-2);
 }
 
 .breadcrumb {
@@ -918,7 +918,7 @@ a {
 .article-title {
   font-family: var(--font-serif);
   font-size: clamp(2rem, 4.5vw, 2.9rem);
-  font-weight: 700;
+  font-weight: 400;
   line-height: 1.15;
   letter-spacing: -0.022em;
 }
@@ -978,7 +978,7 @@ a {
   align-items: center;
   justify-content: center;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--accent-400), var(--accent-700));
+  background: var(--accent-500);
   color: #fff;
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -1125,9 +1125,9 @@ a {
 }
 
 .article-prose {
-  font-family: var(--font-serif);
-  font-size: 1.1rem;
-  line-height: 1.78;
+  font-family: var(--font-sans);
+  font-size: 1.0625rem; /* Geist es más ancha que la serif anterior */
+  line-height: 1.72;
   color: var(--ink);
 }
 
@@ -1137,14 +1137,14 @@ a {
 
 .article-prose p,
 .article-prose li {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
 }
 
 .article-prose h2,
 .article-prose h3,
 .article-prose h4 {
   font-family: var(--font-serif);
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: -0.015em;
   line-height: 1.25;
 }
@@ -1160,6 +1160,8 @@ a {
 }
 
 .article-prose h4 {
+  font-family: var(--font-sans);
+  font-weight: 600;
   font-size: 1.12rem;
   margin-top: 2rem;
 }
@@ -1191,7 +1193,6 @@ a {
   padding: 1.2rem 1.4rem;
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
   font-size: 1.12rem;
-  font-style: italic;
   color: var(--ink-2);
 }
 
@@ -1238,7 +1239,9 @@ a {
 }
 
 .tldr p {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.65;
 }
 
 .callout {
@@ -1260,7 +1263,7 @@ a {
 }
 
 .callout p {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 1rem;
   line-height: 1.6;
 }
@@ -1500,7 +1503,7 @@ a {
   background: var(--surface);
   border: 0;
   cursor: pointer;
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 1.02rem;
   font-weight: 700;
   color: var(--ink);
@@ -1525,7 +1528,7 @@ a {
 .faq-answer {
   padding: 0 1.2rem 1.1rem;
   color: var(--ink-2);
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 1rem;
   line-height: 1.7;
 }
@@ -1579,17 +1582,18 @@ a {
 .article-end-cta {
   margin: 4rem 0 5rem;
   border-radius: 24px;
-  background: linear-gradient(135deg, var(--accent-500), var(--accent-700));
+  background: radial-gradient(60% 80% at 20% 0%, rgba(255, 255, 255, 0.14) 0%, transparent 70%),
+    radial-gradient(60% 80% at 90% 100%, #1f52c7 0%, transparent 70%), #2864e8;
   color: #fff;
   padding: 2rem 3rem;
   text-align: center;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  box-shadow: none;
 }
 
 .article-end-cta h3 {
   font-family: var(--font-serif);
   font-size: clamp(1.4rem, 2.5vw, 1.8rem);
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: -0.015em;
 }
 
@@ -1609,8 +1613,8 @@ a {
 }
 
 .article-end-cta .cta-pill {
-  background: #fff;
-  color: var(--accent-700);
+  background: var(--lima);
+  color: var(--grafito);
   margin-top: 1.25rem;
   padding: 0.8rem 2rem;
   font-size: 1rem;
@@ -1623,8 +1627,8 @@ a {
 }
 
 .closing-card {
-  background: linear-gradient(135deg, var(--accent-500), var(--accent-800));
-  border-radius: calc(var(--radius) * 1.6);
+  background: #2864e8; /* azul de marca también en tema oscuro */
+  border-radius: 32px;
   color: #fff;
   padding: 3.5rem 2rem;
   text-align: center;
@@ -1636,8 +1640,8 @@ a {
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(70% 90% at 85% 0%, rgba(255, 255, 255, 0.22), transparent 55%),
-    radial-gradient(60% 70% at 8% 100%, rgba(255, 255, 255, 0.1), transparent 55%);
+  background: radial-gradient(60% 80% at 20% 0%, rgba(255, 255, 255, 0.14) 0%, transparent 70%),
+    radial-gradient(60% 80% at 90% 100%, #1f52c7 0%, transparent 70%);
 }
 
 .closing-card h3,
@@ -1650,13 +1654,13 @@ a {
 .closing-card h3 {
   font-family: var(--font-serif);
   font-size: clamp(1.7rem, 3.5vw, 2.3rem);
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-weight: 400;
+  letter-spacing: -0.01em;
 }
 
 .closing-card p {
   margin: 0.9rem auto 0;
-  color: rgba(255, 255, 255, 0.85);
+  color: #eaf0ff;
   max-width: 32rem;
   font-size: 1rem;
 }
@@ -1671,12 +1675,12 @@ a {
 }
 
 .closing-card .cta-pill {
-  background: #fff;
-  color: var(--accent-700);
+  background: var(--lima);
+  color: var(--grafito);
 }
 
 .closing-card .cta-pill:hover {
-  background: var(--accent-50);
+  background: var(--lima-hover);
   transform: none;
 }
 
@@ -1696,8 +1700,8 @@ a {
 }
 
 .article-end-cta .cta-pill:hover {
-  background: #fff;
-  color: var(--accent-700);
+  background: var(--lima-hover);
+  color: var(--grafito);
   transform: translateY(-2px);
 }
 
@@ -1709,8 +1713,8 @@ a {
 .tag-title {
   font-family: var(--font-serif);
   font-size: clamp(1.8rem, 4vw, 2.4rem);
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-weight: 400;
+  letter-spacing: -0.01em;
 }
 
 .tag-sub {
@@ -1758,7 +1762,7 @@ a {
 .notfound-code {
   font-family: var(--font-serif);
   font-size: 5rem;
-  font-weight: 700;
+  font-weight: 400;
   color: var(--accent-500);
   line-height: 1;
 }
@@ -1783,7 +1787,7 @@ a {
 /* ---------- Footer ---------- */
 .site-footer {
   border-top: none;
-  background: #f5f4f1;
+  background: var(--surface-2);
   padding: 60px 0;
 }
 
@@ -1803,7 +1807,7 @@ a {
 }
 
 .footer-brand img {
-  height: 61px;
+  height: 28px;
   width: auto;
 }
 
@@ -1907,7 +1911,7 @@ a {
   }
 
   .navbar-brand img {
-    height: 34px;
+    height: 19px;
   }
 
   .footer-grid {
@@ -2140,10 +2144,10 @@ a {
 
 [data-theme="dark"] .article-prose .cta-pill,
 [data-theme="dark"] .btn-accent {
-  background: #2f62f5;
+  background: #2864e8;
 }
 
 [data-theme="dark"] .article-prose .cta-pill:hover,
 [data-theme="dark"] .btn-accent:hover {
-  background: #1f4fe0;
+  background: #1f52c7;
 }

@@ -19,3 +19,13 @@ usa las compilaciones reales y Auth/DB locales, sin tráfico a destinos externos
 Desplegar primero la app compatible (PR #309). No requiere dependencias ni
 credenciales nuevas. Hosting existente en Cloudflare Pages; recepción de alerta
 real de IT no verificada. No fusionar/publicar sin autorización explícita.
+
+## Diseño
+
+El blog sigue la identidad visual 2026 de Wabog, igual que wabog.com (fuente:
+`wabog-landings/docs/design-system.md` y el "Wabog System Design"): azul `#2864E8`,
+grafito `#171D2B`, lima `#BEFC65` solo como acento (de fondo con texto grafito,
+nunca texto lima sobre blanco), fondos blanco y nube `#F4F6FA`. Títulos grandes
+(h1/h2) en Newsreader 400 recta, sin cursiva; todo lo demás en Geist. Las fuentes
+están autohospedadas en `app/fonts/` y los tokens en `app/globals.css`. Logos:
+`public/wabog-logo.svg` (claro) y `public/wabog-logo-negativo.svg` (oscuro).
