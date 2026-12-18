@@ -1,0 +1,275 @@
+{
+  "slug": "dependiente-judicial",
+  "title": "Dependiente judicial: funciones, autorización y vigilancia",
+  "date": "2026-12-18",
+  "tags": [
+    {
+      "slug": "vigilancia-judicial",
+      "name": "Vigilancia judicial"
+    },
+    {
+      "slug": "panorama-juridico",
+      "name": "Panorama jurídico"
+    }
+  ],
+  "excerpt": "Dependiente judicial en Colombia: qué funciones cumple, quién puede ser (Decreto 196 de 1971), cómo se autoriza (art. 123 CGP) y qué se puede automatizar.",
+  "coverImage": "/covers/dependiente-judicial.webp",
+  "readingTime": 8,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "Un dependiente judicial es la persona que un abogado autoriza para ir a los despachos y revisar sus procesos. Según el artículo 123 del Código General del Proceso, basta una autorización general y por escrito del apoderado, sin auto que la reconozca, y solo sirve para los procesos de ese abogado. El Decreto 196 de 1971 agrega que solo el dependiente que es estudiante de derecho, con certificado de su universidad, puede examinar el expediente; el que no lo es solo recibe información. El abogado responde por el trabajo de su dependiente (Ley 1123, art. 28). La revisión diaria de portales y estados se puede automatizar con un software de vigilancia; las diligencias presenciales, no."
+    },
+    {
+      "type": "paragraph",
+      "text": "El dependiente judicial sigue siendo una figura común en los despachos de abogados de Colombia: es quien pasa por la secretaría del juzgado, revisa el expediente, pide copias y avisa al abogado cuando hay algo nuevo. Con el expediente digital y los portales de consulta, parte de ese trabajo cambió de forma. Esta guía explica qué hace un dependiente judicial, quién puede serlo, cómo se autoriza ante el despacho según las normas vigentes y qué parte de la vigilancia de procesos ya no necesita a una persona revisando portales uno por uno."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué es un dependiente judicial"
+    },
+    {
+      "type": "paragraph",
+      "text": "El dependiente judicial es un colaborador del abogado, no un apoderado. No representa a la parte, no firma memoriales en su nombre ni actúa en audiencias: su papel es apoyar al apoderado en el seguimiento de los procesos que este lleva. Por eso su acceso a la información del proceso depende siempre de la autorización del abogado y se limita a los asuntos en los que ese abogado interviene."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dos normas regulan la figura. El Decreto 196 de 1971, Estatuto del Ejercicio de la Abogacía, en sus artículos 26 y 27, según el texto que publica la compilación normativa de la Procuraduría. Y el artículo 123 del Código General del Proceso (CGP), que dice quién puede examinar los expedientes, según el texto de la Secretaría del Senado."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Funciones del dependiente judicial"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ninguna norma trae una lista cerrada de funciones. En la práctica de los despachos, el dependiente judicial suele encargarse de:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Revisar el estado de los procesos: consultar las actuaciones en los portales de la Rama Judicial y los estados electrónicos, y avisar al abogado de cada novedad.",
+        "Examinar el expediente en la secretaría del juzgado, cuando la ley se lo permite (ver la sección siguiente).",
+        "Pedir copias. El artículo 114 del CGP permite pedirlas, salvo reserva, y a petición verbal el secretario las expide sin necesidad de auto.",
+        "Llevar y recibir documentos: entregar en ventanilla memoriales firmados por el apoderado, retirar oficios o despachos y llevarlos a la entidad que corresponda.",
+        "Llevar la agenda del despacho: anotar audiencias, fechas de traslados y vencimientos para que el abogado los revise."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "De esas tareas, solo la primera se puede hacer completa desde un computador. Las demás siguen exigiendo a alguien en la sede judicial cuando el despacho trabaja con expediente físico o atiende en ventanilla."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Estados electrónicos de la Rama Judicial: cómo consultarlos",
+      "href": "https://blog.wabog.com/estados-electronicos-rama-judicial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Quién puede ser dependiente judicial"
+    },
+    {
+      "type": "paragraph",
+      "text": "Aquí está el punto que más dudas genera. El literal f) del artículo 26 del Decreto 196 de 1971 permite examinar expedientes a los dependientes de abogados inscritos «debidamente acreditados, siempre que sean estudiantes de derecho». El artículo 27 lo desarrolla:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "El dependiente que estudia derecho en una universidad oficialmente reconocida puede examinar los expedientes en los que su abogado es apoderado, si está acreditado por escrito y bajo la responsabilidad del abogado, quien debe acompañar la certificación de la universidad.",
+        "El dependiente que no es estudiante de derecho solo puede recibir información en los despachos judiciales o administrativos sobre los asuntos del abogado del que depende. No tiene acceso a los expedientes."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "La Corte Constitucional declaró exequibles la expresión «siempre que sean estudiantes de derecho» y el artículo 27 en la sentencia C-619 de 1996. En esa decisión explicó que la exigencia de ser estudiante aplica a los expedientes judiciales, mientras que en las actuaciones administrativas que no tienen reserva cualquier persona puede consultar el expediente, así que allí el dependiente no necesita ser estudiante."
+    },
+    {
+      "type": "image",
+      "src": "/images/dependiente-judicial/quien-puede-ser-dependiente.webp",
+      "alt": "Esquema de quién puede ser dependiente judicial: el estudiante de derecho examina los expedientes de su abogado con autorización escrita y certificado de la universidad; el dependiente no estudiante solo recibe información en el despacho; en ambos casos solo en los procesos del abogado, que responde por su trabajo",
+      "caption": "Quién puede ser dependiente judicial según el Decreto 196 de 1971 y el CGP."
+    },
+    {
+      "type": "paragraph",
+      "text": "El CGP, posterior a esa sentencia, no repite la exigencia de ser estudiante: su artículo 123 habla de «los dependientes autorizados por estos [las partes y sus apoderados] de manera general y por escrito». Como la compilación de la Procuraduría no registra derogatoria de esos artículos del Decreto 196, lo prudente es acreditar como dependientes con acceso al expediente a estudiantes de derecho y llevar su certificado, y confirmar con la secretaría del despacho qué documentos pide."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Tipo de dependiente",
+        "Examina el expediente",
+        "Qué debe llevar"
+      ],
+      "rows": [
+        [
+          "Estudiante de derecho",
+          "Sí, solo en los procesos de su abogado",
+          "Autorización escrita del abogado y certificado de la universidad"
+        ],
+        [
+          "No estudiante de derecho",
+          "No; solo recibe información en el despacho",
+          "Autorización escrita del abogado"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo se autoriza un dependiente judicial ante el despacho"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 123 del CGP simplificó el trámite: la autorización es general, por escrito y no requiere auto que la reconozca. Es decir, el abogado no tiene que pedir al juez que lo acepte en cada proceso; basta con el escrito. Una autorización suele incluir:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Nombre, cédula y tarjeta profesional del abogado que autoriza.",
+        "Nombre y cédula del dependiente y, si es estudiante, la universidad y el certificado de estudios vigente (artículo 27 del Decreto 196).",
+        "El alcance: examinar los expedientes de los procesos en los que el abogado es apoderado, pedir copias y recibir información.",
+        "La firma del abogado y la fecha."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Algunos despachos llevan un registro de dependientes y piden presentar la autorización en la secretaría. Como el CGP no fija un formato, conviene preguntar en cada sede cómo la reciben y guardar una copia con la constancia de entrega."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "La responsabilidad sigue siendo del abogado",
+      "text": "El numeral 10 del artículo 28 de la Ley 1123 de 2007 (Código Disciplinario del Abogado) incluye entre los deberes del abogado atender con celosa diligencia sus encargos, lo cual se extiende al control de sus dependientes. Si el dependiente no avisa de un auto y se vence un término, el problema disciplinario y con el cliente es del abogado."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "El dependiente judicial y el expediente digital"
+    },
+    {
+      "type": "paragraph",
+      "text": "Con la Ley 2213 de 2022, buena parte de la actividad judicial pasó a medios digitales: los memoriales se envían por canal digital y muchos despachos trabajan con expediente electrónico. El artículo 4 de esa ley prevé que, cuando no se tenga acceso al expediente físico, el despacho y los sujetos procesales colaboren aportando por cualquier medio las piezas que tengan."
+    },
+    {
+      "type": "paragraph",
+      "text": "En la práctica, eso desplazó parte del trabajo del dependiente desde la ventanilla hacia los portales: la Consulta de Procesos Nacional Unificada, SAMAI, SIUGJ, TYBA y los estados electrónicos. Para radicar escritos, cada sistema tiene su propio canal, que explicamos aquí:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Cómo radicar un memorial: SAMAI, SIUGJ y correo",
+      "href": "https://blog.wabog.com/como-radicar-un-memorial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Vigilancia de procesos judiciales: qué parte se puede automatizar"
+    },
+    {
+      "type": "paragraph",
+      "text": "La tarea que más tiempo se lleva es la revisión diaria: entrar a cada portal, buscar cada radicado y comparar con lo que había el día anterior. Con pocos procesos es manejable; con decenas repartidos entre la Rama Judicial, SAMAI, SIUGJ y TYBA, es la parte del trabajo más propensa a olvidos. Esa revisión es la que puede hacer un software de vigilancia judicial: consulta las fuentes oficiales todos los días y avisa solo cuando hay una actuación nueva."
+    },
+    {
+      "type": "image",
+      "src": "/images/dependiente-judicial/dependiente-vs-software.webp",
+      "alt": "Comparativa: el software revisa portales cada día, detecta actuaciones nuevas, avisa al abogado y guarda el historial; el dependiente va a la secretaría, revisa el expediente físico, pide copias y oficios y entrega documentos; el abogado sigue a cargo de leer el auto y contar el término",
+      "caption": "Qué se puede automatizar en la vigilancia de procesos y qué sigue siendo presencial."
+    },
+    {
+      "type": "paragraph",
+      "text": "Lo que no se automatiza: ir a la secretaría, revisar un expediente que solo está en papel, retirar oficios o asistir a una diligencia. Tampoco la parte jurídica: leer el auto, decidir qué hacer y contar el término sigue siendo trabajo del abogado. Por eso muchas oficinas combinan las dos cosas: el software se encarga de la revisión diaria de portales y el dependiente, de las diligencias presenciales."
+    },
+    {
+      "type": "paragraph",
+      "text": "Wabog, por ejemplo, según su página de producto, revisa a diario la Consulta de Procesos Nacional Unificada, Publicaciones Procesales, SAMAI, SIUGJ, TYBA y los casos de la Fiscalía, incluidos fines de semana y la vacancia judicial, y avisa por WhatsApp o por correo con un resumen del auto hecho con IA. Ofrece 15 días de prueba gratis."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Software de vigilancia judicial para abogados y firmas: vigilancia de procesos judiciales",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si quiere hacer la revisión a mano, portal por portal, en esta guía está el paso a paso:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Seguimiento de procesos judiciales: guía de consulta",
+      "href": "https://blog.wabog.com/seguimiento-de-procesos-judiciales/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Qué es un dependiente judicial?",
+          "answer": "Es la persona que un abogado autoriza para hacer seguimiento a sus procesos en los despachos: revisar actuaciones, recibir información, pedir copias y llevar documentos. No es apoderado y solo puede actuar en los procesos de ese abogado."
+        },
+        {
+          "question": "¿El dependiente judicial tiene que ser estudiante de derecho?",
+          "answer": "Para examinar expedientes judiciales, el Decreto 196 de 1971 (arts. 26 y 27) exige que sea estudiante de derecho, con certificado de la universidad; la Corte Constitucional declaró exequible esa exigencia en la sentencia C-619 de 1996. El dependiente que no es estudiante solo puede recibir información en el despacho."
+        },
+        {
+          "question": "¿Hace falta un auto del juez para reconocer al dependiente?",
+          "answer": "No. El artículo 123 del CGP dice que basta la autorización del apoderado de manera general y por escrito, sin que sea necesario auto que la reconozca, y solo para los asuntos en que el apoderado interviene."
+        },
+        {
+          "question": "¿El abogado responde por los errores de su dependiente?",
+          "answer": "Sí. El artículo 28, numeral 10, de la Ley 1123 de 2007 extiende el deber de diligencia del abogado al control de sus dependientes."
+        },
+        {
+          "question": "¿Cuánto cobra un dependiente judicial?",
+          "answer": "Ni el Decreto 196 de 1971 ni el CGP fijan una tarifa; se acuerda entre el abogado o la firma y el dependiente."
+        },
+        {
+          "question": "¿Un software de vigilancia reemplaza al dependiente judicial?",
+          "answer": "Reemplaza la revisión diaria de portales y estados, pero no las diligencias presenciales (ir a la secretaría, revisar expedientes en papel, retirar oficios) ni el análisis jurídico del abogado."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "https://apps.procuraduria.gov.co/Normograma/compilacion/docs/decreto_0196_1971.htm",
+      "title": "Procuraduría General de la Nación – Decreto 196 de 1971, Estatuto del Ejercicio de la Abogacía, artículos 26 y 27"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/1996/C-619-96.htm",
+      "title": "Corte Constitucional – Sentencia C-619 de 1996 (exequibilidad de los artículos 26, literal f, y 27 del Decreto 196 de 1971)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr004.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículos 114 (copias) y 123 (examen de los expedientes)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1123_2007.html",
+      "title": "Secretaría del Senado – Ley 1123 de 2007, Código Disciplinario del Abogado, artículo 28"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2213_2022.html",
+      "title": "Secretaría del Senado – Ley 2213 de 2022, artículo 4 (expedientes)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/vigilancia-judicial/",
+      "title": "Wabog – Software de vigilancia judicial: fuentes que revisa, frecuencia y canales de aviso"
+    }
+  ]
+}
