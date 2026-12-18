@@ -1,8 +1,8 @@
 {
   "slug": "guia-software-vigilancia-judicial-colombia",
-  "title": "Software de vigilancia judicial en Colombia: guía 2026",
+  "title": "Mejores software de vigilancia judicial en Colombia",
   "date": "2026-02-21",
-  "updatedAt": "2026-11-19",
+  "updatedAt": "2026-12-18",
   "tags": [
     {
       "slug": "vigilancia-judicial",
@@ -13,7 +13,7 @@
       "name": "LegalTech"
     }
   ],
-  "excerpt": "Guía de software de vigilancia judicial en Colombia: qué portales debe revisar, cómo avisa, cuánto cuesta y 8 preguntas antes de elegir una herramienta.",
+  "excerpt": "Mejores software de vigilancia judicial en Colombia: 22 herramientas comparadas por fuentes, avisos y precio por proceso, con datos verificados.",
   "coverImage": "/covers/guia-software-vigilancia-judicial-colombia.webp",
   "readingTime": 8,
   "author": "Wabog",
@@ -21,6 +21,12 @@
     {
       "type": "tldr",
       "text": "Un software de vigilancia judicial consulta por ti los portales públicos de la Rama Judicial y el Consejo de Estado y te avisa cuando un proceso tiene una actuación, un estado o un traslado nuevo. Para elegir uno, revisa qué fuentes cubre, cada cuánto revisa, por dónde avisa, qué no puede ver y cuánto cuesta por proceso. No reemplaza la notificación ni tu criterio: te ayuda a no enterarte tarde."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Datos verificados el 18 de diciembre de 2026",
+      "text": "Wabog publica esta comparativa y es una de las herramientas comparadas. Las herramientas van en orden alfabético y no declaramos ganador: cada dato sale del sitio de su proveedor y tiene su fuente al final."
     },
     {
       "type": "paragraph",
@@ -95,6 +101,333 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Cómo comparamos"
+    },
+    {
+      "type": "paragraph",
+      "text": "Revisamos el sitio oficial de cada herramienta que aparece en las comparativas públicas de software de vigilancia judicial en Colombia y anotamos solo lo que cada proveedor publica sobre sí mismo. Si un dato no aparece, la tabla dice «No lo publica»; no estimamos nada. Los criterios:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Fuentes que dice revisar: Consulta de Procesos Nacional Unificada (CPNU), SAMAI, TYBA, SIUGJ, Publicaciones Procesales (estados) y Fiscalía.",
+        "Frecuencia de revisión publicada.",
+        "Canal de aviso: correo, app, WhatsApp u otros.",
+        "Precio publicado y precio por proceso al mes, calculado como precio del plan dividido entre los procesos que incluye (al tope del plan). Si el proveedor no dice cuántos procesos incluye, no se calcula.",
+        "Prueba gratis y funciones de IA publicadas."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Datos que no coinciden",
+      "text": "Algunos proveedores publican cifras distintas en páginas distintas (por ejemplo, Legal Procesos, Monolegal y JustiBot). En esos casos mostramos los dos valores. Los precios cambian: confírmelos en el sitio de cada proveedor antes de contratar. Si usted es proveedor y algún dato está desactualizado, escríbanos y lo corregimos."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Comparativa de software de vigilancia judicial en Colombia"
+    },
+    {
+      "type": "paragraph",
+      "text": "Orden alfabético. Datos verificados el 18 de diciembre de 2026 en el sitio de cada herramienta; el número entre corchetes remite a la fuente en la sección «Fuentes». Precios en pesos colombianos por proceso al mes."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Herramienta",
+        "Fuentes que dice revisar",
+        "Frecuencia",
+        "Aviso",
+        "Precio por proceso/mes",
+        "Prueba gratis",
+        "IA"
+      ],
+      "rows": [
+        [
+          "ActuarIA [1]",
+          "Rama Judicial (incluye estados) y SPOA de la Fiscalía",
+          "Diaria",
+          "Correo",
+          "No lo publica (tiene sección de planes sin montos visibles)",
+          "No lo publica",
+          "Asistente que responde sobre el expediente y cita el documento"
+        ],
+        [
+          "Alerta Judicial [2]",
+          "Rama Judicial",
+          "No publica la frecuencia",
+          "Notificación en la app y correo",
+          "No lo publica",
+          "No lo publica",
+          "Conexión con asistentes de IA, según su política de privacidad"
+        ],
+        [
+          "AltaCore Jurídico [3]",
+          "Rama Judicial, SIUGJ, SAMAI, SPOA y Supersociedades",
+          "Diaria",
+          "Correo; WhatsApp en el plan «con auto»",
+          "$2.375 (plan desde $47.500 por 1 a 20 procesos)",
+          "No: primer mes con 50 % de descuento",
+          "Resumen de cada actuación (plan «con auto»)"
+        ],
+        [
+          "AppBogado [4]",
+          "Rama Judicial y Fiscalía",
+          "No publica la frecuencia",
+          "Alertas en app Android y web",
+          "No lo publica",
+          "15 días",
+          "Herramienta de IA jurídica (sin detalle)"
+        ],
+        [
+          "Estradox [5]",
+          "CPNU, SAMAI, Publicaciones Procesales, TYBA, SIUGJ y altas cortes",
+          "No publica la frecuencia",
+          "Correo y alerta en el celular",
+          "$622 (mensual $24.900 por 40 procesos); $499 por proceso adicional",
+          "Primer mes gratis",
+          "No lo publica"
+        ],
+        [
+          "Icarus [6]",
+          "Rama Judicial y estados electrónicos",
+          "Diaria; avisos a las 7:00 a. m.",
+          "Correo o celular",
+          "$3.300 hasta 100 procesos; $2.400 desde 1.000 (+ IVA)",
+          "Cuenta de prueba (sin días publicados)",
+          "Clasificación de novedades y lectura de providencias (OCR)"
+        ],
+        [
+          "IUS Tech [7]",
+          "CPNU, Justicia XXI, TYBA, SAMAI, SIUGJ y superintendencias; estados en el plan Avanzada",
+          "Diaria, antes de las 8:00 a. m.",
+          "Correo",
+          "1.000 a 4.000 por proceso según plan (la página no indica la moneda)",
+          "Prueba gratis (sin días publicados)",
+          "No lo publica"
+        ],
+        [
+          "JuridAI [8]",
+          "Rama Judicial",
+          "Diaria",
+          "Correo",
+          "$799 + IVA (Plus: $79.900 por 100 procesos)",
+          "Plan Lite gratis hasta 10 procesos",
+          "Análisis de jurisprudencia con IA, por créditos"
+        ],
+        [
+          "JustiBot [9]",
+          "Rama Judicial, SAMAI, SIUGJ y superintendencias (según plan)",
+          "De 1 vez al día a cada hora, según plan",
+          "Correo; push y webhooks en planes altos",
+          "No calculable (desde $19.900; no publica cuántos procesos incluye cada plan)",
+          "Un mes gratis (otras páginas dicen 90 días)",
+          "No lo publica"
+        ],
+        [
+          "kiito [10]",
+          "CPNU, Publicaciones Procesales, Fiscalía, SIC y Superfinanciera",
+          "Diaria",
+          "No lo publica con claridad para vigilancia",
+          "$1.500 (1 a 25 procesos) a $800 (más de 1.000)",
+          "30 días",
+          "Agente de IA para cobranza (WhatsApp, SMS, llamadas)"
+        ],
+        [
+          "Legal Procesos [11]",
+          "CPNU, Publicaciones Procesales, SAMAI, SIUGJ y TYBA",
+          "«Durante toda la jornada»",
+          "Correo, WhatsApp y app",
+          "Publica $1.500 en su inicio y $1.000 en otras páginas",
+          "30 días en el inicio (15 en otras páginas)",
+          "Resumen de actuaciones con IA"
+        ],
+        [
+          "Litigando [12]",
+          "Consulta de procesos de la Rama Judicial",
+          "Diaria",
+          "Correo y app web; WhatsApp y correo certificados aparte",
+          "$1.100 (Lumy Esencial: $55.000 por 50 procesos); $600 (Élite: $300.000 por 500)",
+          "No lo publica",
+          "Buscador de jurisprudencia (en Lumy)"
+        ],
+        [
+          "Litigiovirtual [13]",
+          "Rama Judicial y estados electrónicos",
+          "No publica la frecuencia",
+          "App, correo y chat de equipo",
+          "No calculable (desde $93.250 al mes, sin número de procesos)",
+          "20 días",
+          "No lo publica"
+        ],
+        [
+          "Monitor Judicial [14]",
+          "Solo CPNU",
+          "Una vez al día (madrugada), con reintentos",
+          "Correo y reportes en hoja de cálculo",
+          "No lo publica",
+          "30 días, hasta 30 procesos (por invitación)",
+          "No lo publica"
+        ],
+        [
+          "Monolegal [15]",
+          "CPNU, Publicaciones Procesales, Siglo XXI, TYBA y SAMAI",
+          "Diaria; reporte antes de las 8:00 a. m.",
+          "Correo, app y web",
+          "Publica $1.404 (precios) y $1.335 (centro de ayuda) con consulta diaria",
+          "15 días (términos de uso)",
+          "Detecta cambios de instancia con IA"
+        ],
+        [
+          "NeoJurídico [16]",
+          "CPNU, SAMAI, estados, Fiscalía y JEP",
+          "7 veces al día, todos los días",
+          "Correo, WhatsApp y push",
+          "De $3.300 (3 procesos) a $600 (500 procesos)",
+          "Plan gratis permanente de 3 procesos",
+          "Informe NeoAI por proceso"
+        ],
+        [
+          "Pleglex [17]",
+          "CPNU y Publicaciones Procesales",
+          "Diaria",
+          "Correo",
+          "$1.000 (servicio de vigilancia)",
+          "Prueba gratis (sin días publicados)",
+          "Preguntas a la IA sobre cada proceso (fuera del plan de vigilancia)"
+        ],
+        [
+          "RuleX [18]",
+          "Rama Judicial; además SECOP y RUES",
+          "Cada noche, resumen en la mañana",
+          "Correo",
+          "$1.000 (Pro: $40.000 por 40 procesos)",
+          "7 días",
+          "Asistente legal, análisis de documentos, transcripción"
+        ],
+        [
+          "Sentinel Procesal [19]",
+          "Juzgados, tribunales, altas cortes y superintendencias (no detalla portales)",
+          "Diaria",
+          "Envío en tiempo real (canal no publicado)",
+          "No lo publica (solo cotización)",
+          "No lo publica",
+          "Automatización (RPA) y asistentes virtuales"
+        ],
+        [
+          "TemisApp [20]",
+          "Rama Judicial",
+          "No publica la frecuencia",
+          "Alertas (canal no publicado)",
+          "No lo publica",
+          "No lo publica",
+          "Resúmenes, borradores y calendario de plazos"
+        ],
+        [
+          "Vigilancia Judicial (vigilanciajudicial.com) [21]",
+          "Estados electrónicos y consulta nacional de la Rama",
+          "Diaria",
+          "Correo con providencias adjuntas",
+          "$6.000 a $5.700 (planes profesionales); $1.300 a $1.100 (dependiente virtual)",
+          "No lo publica",
+          "No lo publica"
+        ],
+        [
+          "Wabog [22]",
+          "CPNU, Publicaciones Procesales, SAMAI, SIUGJ, TYBA y Fiscalía",
+          "Todos los días, incluidos fines de semana y vacancia; PRO 1 consulta diaria a la Rama, TEAM 2",
+          "WhatsApp, correo o ambos",
+          "$1.100 (PRO: $55.000 por 50; TEAM: $110.000 por 100); $880 en pago anual",
+          "15 días",
+          "Resumen del auto con IA, propuesta de términos, borradores"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "También aparece en una lista pública una herramienta llamada OIKEUS, pero no encontramos su sitio oficial, así que no la incluimos."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fichas: para quién sirve cada herramienta"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un resumen de una línea por herramienta, con lo que la distingue según su propio sitio:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "ActuarIA: Abogados con procesos penales (SPOA). Fuentes: Rama Judicial (incluye estados) y SPOA de la Fiscalía.",
+        "Alerta Judicial: Abogados y áreas jurídicas; su sitio en inglés se presenta como prueba de concepto. Fuentes: Rama Judicial.",
+        "AltaCore Jurídico: Bufetes que quieren además expediente, CRM y facturación. Fuentes: Rama Judicial, SIUGJ, SAMAI, SPOA y Supersociedades.",
+        "AppBogado: Abogados que quieren gestión de clientes y cartera. Fuentes: Rama Judicial y Fiscalía.",
+        "Estradox: Abogados independientes con pocos procesos. Fuentes: CPNU, SAMAI, Publicaciones Procesales, TYBA, SIUGJ y altas cortes.",
+        "Icarus: Empresas que quieren saber de demandas nuevas en su contra. Fuentes: Rama Judicial y estados electrónicos.",
+        "IUS Tech: Abogados y empresas que trabajan con reportes por correo. Fuentes: CPNU, Justicia XXI, TYBA, SAMAI, SIUGJ y superintendencias; estados en el plan Avanzada.",
+        "JuridAI: Abogados que combinan vigilancia y herramientas de IA. Fuentes: Rama Judicial.",
+        "JustiBot: Abogados y empresas que quieren integrar avisos por webhook. Fuentes: Rama Judicial, SAMAI, SIUGJ y superintendencias (según plan).",
+        "kiito: Casas de cobranza que también vigilan procesos. Fuentes: CPNU, Publicaciones Procesales, Fiscalía, SIC y Superfinanciera.",
+        "Legal Procesos: Abogados que pagan por proceso. Fuentes: CPNU, Publicaciones Procesales, SAMAI, SIUGJ y TYBA.",
+        "Litigando: Firmas y empresas de cobranza. Fuentes: Consulta de procesos de la Rama Judicial.",
+        "Litigiovirtual: Litigantes que siguen estados desde el celular. Fuentes: Rama Judicial y estados electrónicos.",
+        "Monitor Judicial: Firmas de abogados. Fuentes: Solo CPNU.",
+        "Monolegal: Litigantes y firmas con muchos procesos. Fuentes: CPNU, Publicaciones Procesales, Siglo XXI, TYBA y SAMAI.",
+        "NeoJurídico: Desde ciudadanos hasta firmas medianas. Fuentes: CPNU, SAMAI, estados, Fiscalía y JEP.",
+        "Pleglex: Firmas que quieren gestión con portal de clientes. Fuentes: CPNU y Publicaciones Procesales.",
+        "RuleX: Abogados que buscan sobre todo un asistente de IA. Fuentes: Rama Judicial; además SECOP y RUES.",
+        "Sentinel Procesal: Departamentos jurídicos corporativos. Fuentes: Juzgados, tribunales, altas cortes y superintendencias (no detalla portales).",
+        "TemisApp: Abogados independientes y firmas pequeñas. Fuentes: Rama Judicial.",
+        "Vigilancia Judicial (vigilanciajudicial.com): Oficinas que quieren equipo humano y copia de providencias. Fuentes: Estados electrónicos y consulta nacional de la Rama.",
+        "Wabog: Litigantes, firmas y casas de cobranza. Fuentes: CPNU, Publicaciones Procesales, SAMAI, SIUGJ, TYBA y Fiscalía."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Alternativas a Monolegal"
+    },
+    {
+      "type": "paragraph",
+      "text": "Monolegal es una de las herramientas más conocidas: cobra por proceso (publica $1.404 en su página de precios y $1.335 en su centro de ayuda, con consulta diaria) y envía el reporte antes de las 8:00 a. m. Si busca alternativas a Monolegal, estas son las diferencias que se pueden comprobar en los sitios de cada proveedor:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Aviso por WhatsApp: Legal Procesos, NeoJurídico, Wabog y AltaCore (en su plan «con auto») lo publican. En el sitio de Monolegal no encontramos aviso por WhatsApp.",
+        "Precio por proceso más bajo al tope del plan: Estradox ($622), NeoJurídico (desde $600 en su plan de 500 procesos), Litigando ($600 en Élite) y JuridAI ($799 + IVA).",
+        "Más fuentes: Estradox, IUS Tech, Wabog y AltaCore publican SIUGJ además de la CPNU y SAMAI; Wabog, NeoJurídico, AltaCore, kiito y ActuarIA incluyen la Fiscalía.",
+        "Plan gratis permanente: NeoJurídico (3 procesos) y JuridAI (hasta 10 procesos)."
+      ]
+    },
+    {
+      "type": "cta_pill",
+      "label": "Software de vigilancia judicial con avisos por WhatsApp: ver Wabog",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo elegir según tu caso"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Litigante independiente con pocos procesos: mire el precio del plan más pequeño, no solo el precio por proceso, y si hay plan gratis o prueba. Confirme que revisa el sistema donde están sus procesos (SAMAI si litiga en lo contencioso, SIUGJ si sus despachos ya migraron).",
+        "Firma con varios abogados: busque usuarios por equipo, frecuencia de revisión y un historial por proceso que todos vean.",
+        "Casa de cobranza o área de cartera: importa el volumen (precio a 500 o 1.000 procesos), la carga masiva de radicados y que vigile los estados donde salen los mandamientos de pago y las medidas.",
+        "Procesos penales: verifique que revise la Fiscalía (SPOA); no todas lo hacen."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Software, consulta manual o dependiente judicial"
     },
     {
@@ -135,6 +468,11 @@
       "text": "En la práctica, muchos despachos combinan las dos últimas: el software hace la revisión diaria y la persona se encarga de lo que exige ir al despacho o revisar el expediente completo."
     },
     {
+      "type": "cta_pill",
+      "label": "Dependiente judicial: funciones, autorización y vigilancia",
+      "href": "https://blog.wabog.com/dependiente-judicial/"
+    },
+    {
       "type": "heading",
       "level": 2,
       "text": "Cuánto cuesta un software de vigilancia judicial"
@@ -147,7 +485,7 @@
       "type": "callout",
       "tone": "info",
       "title": "Transparencia",
-      "text": "Esta guía la escribe el equipo de Wabog. Como referencia, estos son nuestros precios publicados en wabog.com y en el centro de ayuda a noviembre de 2026; los de otros proveedores debes consultarlos en sus propios sitios."
+      "text": "Esta guía la escribe el equipo de Wabog. Como referencia, estos son nuestros precios publicados en wabog.com y en el centro de ayuda al 18 de diciembre de 2026; los de los demás proveedores están en la tabla comparativa de arriba, cada uno con su fuente."
     },
     {
       "type": "table",
@@ -176,7 +514,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Según su centro de ayuda, Wabog revisa los procesos dos veces al día, todos los días, avisa por WhatsApp o correo, incluye estados, traslados, fijaciones y edictos de Publicaciones Procesales, no tiene cláusula de permanencia y ofrece 15 días de prueba gratis."
+      "text": "Según wabog.com, Wabog revisa los procesos todos los días, incluidos fines de semana y la vacancia (el plan PRO incluye una consulta diaria a la Rama y el TEAM, dos), avisa por WhatsApp o correo, incluye estados, traslados, fijaciones y edictos de Publicaciones Procesales, no tiene cláusula de permanencia y ofrece 15 días de prueba gratis."
     },
     {
       "type": "heading",
@@ -245,6 +583,22 @@
       "type": "faq",
       "items": [
         {
+          "question": "¿Cuál es la mejor plataforma de vigilancia judicial en Colombia?",
+          "answer": "Depende de dónde están sus procesos y de cuántos tiene. Compare qué fuentes revisa cada una (CPNU, SAMAI, SIUGJ, TYBA, estados, Fiscalía), la frecuencia, el canal de aviso y el precio por proceso. La tabla de esta guía reúne esos datos para 22 herramientas, en orden alfabético y sin ganador."
+        },
+        {
+          "question": "¿Cuánto cuesta vigilar un proceso judicial?",
+          "answer": "Según los precios publicados al 18 de diciembre de 2026, al tope de cada plan va de unos $500–$600 a más de $3.000 por proceso al mes; muchos están entre $800 y $1.500. Algunos proveedores tienen planes gratis de pocos procesos."
+        },
+        {
+          "question": "¿Qué portales debe revisar un software de vigilancia judicial?",
+          "answer": "Como mínimo la Consulta de Procesos Nacional Unificada y los estados de Publicaciones Procesales; además SAMAI si litiga en lo contencioso administrativo, SIUGJ para los despachos que ya migraron, TYBA donde se use Justicia XXI Web y la Fiscalía para lo penal."
+        },
+        {
+          "question": "¿Qué alternativas hay a Monolegal?",
+          "answer": "Entre las que publican sus datos: Estradox, NeoJurídico, Legal Procesos, kiito, JuridAI, Litigando, Wabog y otras de la tabla. Se diferencian en el aviso por WhatsApp, las fuentes que revisan y el precio por proceso."
+        },
+        {
           "question": "¿El software de vigilancia judicial reemplaza la notificación?",
           "answer": "No. La notificación por estado sigue las reglas del artículo 295 del CGP y del artículo 9 de la Ley 2213 de 2022. El software te avisa de lo que ya se publicó para que no te enteres tarde."
         },
@@ -270,6 +624,116 @@
       "type": "heading",
       "level": 2,
       "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "https://actuaria.app/blog/consultar-proceso-spoa-fiscalia",
+      "title": "[1] ActuarIA – blog: consulta de procesos SPOA (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://alertajudicial.com/en",
+      "title": "[2] Alerta Judicial – sitio oficial (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.altacore.co/juridico",
+      "title": "[3] AltaCore Jurídico – vigilancia y planes (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://appbogado.app/blog/mejor-software-para-abogados-colombia",
+      "title": "[4] AppBogado – blog oficial (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://estradox.com/",
+      "title": "[5] Estradox – sitio oficial y precios (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.icarus.com.co/tarifas.xhtml",
+      "title": "[6] Icarus – tarifas (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.iustech.co/vigilancia-judicial/",
+      "title": "[7] IUS Tech – vigilancia judicial (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.juridai.co/pricing",
+      "title": "[8] JuridAI – planes (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.justibot.com.co/",
+      "title": "[9] JustiBot – sitio oficial (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://kiito.co/",
+      "title": "[10] kiito – sitio oficial (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://legalprocesos.com/",
+      "title": "[11] Legal Procesos – sitio oficial (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://info.litigando.com/litivigilancia",
+      "title": "[12] Litigando – vigilancia judicial (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://litigiovirtual.com/",
+      "title": "[13] Litigiovirtual – sitio oficial (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://monitorjudicial.com.co/",
+      "title": "[14] Monitor Judicial – sitio oficial (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://helpcenter.monolegal.co/Facturacion/",
+      "title": "[15] Monolegal – centro de ayuda, facturación (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://neojuridico.com/",
+      "title": "[16] NeoJurídico – sitio oficial y planes (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://pleglex.com/servicios/vigilancia-judicial-en-colombia/",
+      "title": "[17] Pleglex – vigilancia judicial (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://rulex.org/",
+      "title": "[18] RuleX – sitio oficial (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.sentinelprocesal.com/precio/",
+      "title": "[19] Sentinel Procesal – precio (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.temisapp.co/seguimiento-procesos-judiciales",
+      "title": "[20] TemisApp – seguimiento de procesos (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://vigilanciajudicial.com/dependiente-virtual/",
+      "title": "[21] Vigilancia Judicial – dependiente virtual y planes (consultado el 18 de diciembre de 2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/",
+      "title": "[22] Wabog – planes y precios (consultado el 18 de diciembre de 2026)"
     },
     {
       "type": "embed",
