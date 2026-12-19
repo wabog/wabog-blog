@@ -1,0 +1,357 @@
+{
+  "slug": "demanda-ejecutiva-con-ia",
+  "title": "Demanda ejecutiva con IA: cómo redactarla paso a paso",
+  "date": "2026-12-19",
+  "tags": [
+    {
+      "slug": "ia-legal",
+      "name": "IA para abogados"
+    },
+    {
+      "slug": "legaltech",
+      "name": "LegalTech"
+    }
+  ],
+  "excerpt": "Demanda ejecutiva con IA: cómo redactarla desde el pagaré, la letra o la factura, liquidar intereses, cumplir la Ley 2213 y qué verificar antes de radicar.",
+  "coverImage": "/covers/demanda-ejecutiva-con-ia.webp",
+  "readingTime": 9,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "La IA ayuda a redactar una demanda ejecutiva si trabaja sobre el título y no de memoria: extrae partes, valor y vencimiento del pagaré, la letra o la factura, y arma hechos y pretensiones con los requisitos del artículo 82 del CGP. Lo que no puede delegar: confirmar que el título presta mérito ejecutivo (art. 422), liquidar los intereses con la tasa que certifica la Superintendencia Financiera, cumplir la Ley 2213 (canal digital y envío al demandado) y pedir las medidas cautelares a tiempo (art. 599)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Redactar una demanda ejecutiva con IA rinde mucho en casas de cobranza y carteras: la estructura se repite, los datos salen del título valor y el riesgo está en los detalles. Esta guía explica cómo redactar una demanda ejecutiva desde el pagaré, la letra de cambio o la factura con un asistente de inteligencia artificial, qué exige la ley y qué debe verificar usted antes de radicar."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Antes de abrir la IA: el título y el juez"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según el artículo 422 del Código General del Proceso (CGP), se pueden demandar ejecutivamente las obligaciones expresas, claras y exigibles que consten en documentos que provengan del deudor y constituyan plena prueba contra él."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Requisitos del pagaré, la letra y la factura"
+    },
+    {
+      "type": "paragraph",
+      "text": "Todo título valor necesita la mención del derecho que incorpora y la firma de quien lo crea (art. 621 del Código de Comercio). Cada uno agrega lo suyo:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Título",
+        "Requisitos propios",
+        "Norma"
+      ],
+      "rows": [
+        [
+          "Pagaré",
+          "Promesa incondicional de pagar una suma de dinero, nombre del beneficiario, a la orden o al portador y forma de vencimiento",
+          "Art. 709 C. Co."
+        ],
+        [
+          "Letra de cambio",
+          "Orden incondicional de pagar una suma de dinero, nombre del girado, forma de vencimiento y a la orden o al portador",
+          "Art. 671 C. Co."
+        ],
+        [
+          "Factura",
+          "Fecha de vencimiento, fecha de recibo con nombre o firma de quien la recibe y constancia del estado de pago, además del art. 617 del Estatuto Tributario",
+          "Arts. 772 a 774 C. Co."
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "En la factura importa también la aceptación: el artículo 773 la da por irrevocablemente aceptada si el comprador no reclama dentro de los tres días hábiles siguientes a su recepción. Y el artículo 774 es tajante: la factura que no cumpla todos sus requisitos no tiene carácter de título valor, aunque el negocio siga siendo válido."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Requisitos formales del título ejecutivo: qué cambió con la STC18586-2026",
+      "href": "https://blog.wabog.com/requisitos-formales-titulo-ejecutivo/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Juez competente y cuantía"
+    },
+    {
+      "type": "paragraph",
+      "text": "La cuantía se fija por el valor de todas las pretensiones al presentar la demanda, sin contar los intereses que se causen después (art. 26 del CGP). Es mínima hasta 40 salarios mínimos, menor entre 40 y 150, y mayor por encima de 150 (art. 25). En territorio, es competente el juez del domicilio del demandado y, en los procesos con títulos ejecutivos, también el del lugar de cumplimiento de cualquiera de las obligaciones (art. 28, numerales 1 y 3)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo redactar una demanda ejecutiva con IA, paso a paso"
+    },
+    {
+      "type": "paragraph",
+      "text": "La IA extrae y redacta; el abogado decide:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Revise usted el título (requisitos, firma, vencimiento, prescripción) y decida si hay demanda.",
+        "Pida a la IA una ficha del título: acreedor, deudor, valor, fechas, intereses pactados y cláusula aceleratoria.",
+        "Compare la ficha con el original, dato por dato.",
+        "Pida el borrador con la estructura del artículo 82 del CGP: juez, partes con su identificación, pretensiones, hechos numerados, pruebas, fundamentos de derecho, cuantía y direcciones física y electrónica para notificaciones.",
+        "Liquide usted capital e intereses antes de pasarlos a las pretensiones.",
+        "Prepare los anexos, la solicitud de medidas cautelares y el envío que exige la Ley 2213."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/images/demanda-ejecutiva-con-ia/ia-y-abogado-pasos.webp",
+      "alt": "Demanda ejecutiva con IA, quién hace qué: 1. revisar el título (lo decide el abogado); 2. extraer partes, valor, vencimiento e intereses (IA); 3. borrador con hechos y pretensiones según el art. 82 del CGP (IA); 4. liquidar intereses con la tasa certificada y verificar (abogado).",
+      "caption": "La IA extrae y redacta; la decisión sobre el título y la liquidación es del abogado."
+    },
+    {
+      "type": "paragraph",
+      "text": "Una instrucción como esta sirve para el paso 4 (pegue debajo la ficha ya verificada, no el expediente completo del cliente):"
+    },
+    {
+      "type": "code",
+      "lang": "text",
+      "code": "Actúa como abogado de cobro\nen Colombia. Con la ficha de\nabajo, redacta una demanda\nejecutiva con la estructura\ndel artículo 82 del CGP.\nUsa solo los datos de la ficha.\nNo cites sentencias.\nSi falta un dato, escribe\n[FALTA: dato] y sigue.\nAl final, lista los datos que\ndebo verificar en el título."
+    },
+    {
+      "type": "paragraph",
+      "text": "Las dos reglas del final evitan que el modelo invente una cédula o una fecha para completar el formato, o que agregue jurisprudencia de memoria."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Pretensiones e intereses: donde más se equivoca la IA"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 424 del CGP permite pedir el capital y los intereses desde que se hicieron exigibles hasta que se pague, y aclara que si la tasa es variable no hace falta indicar su porcentaje. Si el título tiene cláusula aceleratoria, el artículo 431 exige precisar en la demanda desde qué fecha se usa."
+    },
+    {
+      "type": "paragraph",
+      "text": "Si no se pactó el interés de mora, el artículo 884 del Código de Comercio lo fija en una y media veces el interés bancario corriente, y quien cobre por encima de ese límite pierde todos los intereses. El bancario corriente lo certifica la Superintendencia Financiera para cada periodo, así que la tasa cambia mes a mes. Un asistente de IA no conoce la tasa vigente: use la certificación oficial y una hoja de cálculo que usted controle."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "No deje que la IA liquide de memoria",
+      "text": "Con plantillas, un error en las pretensiones se repite en toda la cartera. Revise capital, fechas de corte, tasa certificada de cada mes y el límite del artículo 884."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Anexos, envío y medidas cautelares"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Lo que exige la Ley 2213 de 2022"
+    },
+    {
+      "type": "paragraph",
+      "text": "La demanda se presenta como mensaje de datos, con sus anexos, y debe indicar el canal digital donde se notificará a las partes, so pena de inadmisión (art. 6 de la Ley 2213). No necesita firma digital: basta que quien la suscribe se identifique con su nombre y documento (parágrafo 2 del art. 82 del CGP). Los anexos son los del artículo 84: poder, prueba de existencia y representación cuando aplique y los documentos que se hacen valer, empezando por el título."
+    },
+    {
+      "type": "paragraph",
+      "text": "El mismo artículo 6 obliga a enviar copia de la demanda y sus anexos al demandado al presentarla, salvo cuando se piden medidas cautelares previas o se desconoce dónde recibirá notificaciones. En el cobro, esa excepción es la regla: si va a embargar, no avise antes al deudor. Para notificar por correo, el artículo 8 exige afirmar bajo juramento que la dirección es la que usa el deudor, explicar cómo la obtuvo y aportar las evidencias."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Ley 2213 de 2022: requisitos de la demanda digital",
+      "href": "https://blog.wabog.com/ley-2213-requisitos-demanda/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Embargo y secuestro desde la demanda"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según el artículo 599 del CGP, el ejecutante puede pedir el embargo y secuestro de bienes del ejecutado desde la presentación de la demanda. Por regla general, el valor de los bienes embargados no puede exceder el doble del crédito, sus intereses y las costas. La IA redacta la solicitud; los bienes y la estrategia de embargo son suyos."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué verificar antes de radicar"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Que el título cumpla los requisitos del artículo 621 y los propios del pagaré, la letra o la factura.",
+        "Que nombres, identificaciones, valores y fechas del borrador coincidan con el título, uno por uno.",
+        "Que la liquidación use la tasa certificada por la Superintendencia Financiera para cada mes y respete el límite del artículo 884.",
+        "Que el juez sea competente por cuantía y territorio.",
+        "Que la demanda indique los canales digitales (art. 6 de la Ley 2213) y que haya acreditado el envío al demandado, salvo medidas cautelares previas.",
+        "Que no haya ninguna cita de jurisprudencia sin abrir en la relatoría oficial."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "El último punto no es teórico. En el Auto AC739-2026, la Sala de Casación Civil, Agraria y Rural de la Corte Suprema multó con 15 salarios mínimos a un abogado que citó sentencias inexistentes generadas con IA."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Cobro jurídico con IA: qué automatizar en una cartera",
+      "href": "https://blog.wabog.com/cobro-juridico-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Después de radicar: el mandamiento de pago"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si la demanda trae un documento que presta mérito ejecutivo, el juez libra mandamiento de pago (art. 430 del CGP) y, en obligaciones de dinero, ordena pagar en cinco días con los intereses (art. 431). Desde la notificación, el deudor tiene tres días para la reposición, único camino para discutir los requisitos formales del título (arts. 318 y 430), y diez días para proponer excepciones de mérito (art. 442)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Del lado del acreedor, el plazo clave es otro: la demanda interrumpe la prescripción solo si el mandamiento se notifica al deudor dentro del año siguiente a la notificación al demandante (art. 94). Si se pasa, la interrupción cuenta desde la notificación tardía."
+    },
+    {
+      "type": "image",
+      "src": "/images/demanda-ejecutiva-con-ia/terminos-mandamiento-de-pago.webp",
+      "alt": "Plazos después del mandamiento de pago según el CGP: 3 días para la reposición del deudor (arts. 318 y 430), 5 días para pagar (art. 431), 10 días para excepciones de mérito (art. 442) y 1 año para notificar al deudor y así interrumpir la prescripción (art. 94).",
+      "caption": "Los términos son hábiles: no corren en fines de semana, festivos ni vacancia judicial."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Prescripción del pagaré: cómo interrumpirla a tiempo",
+      "href": "https://blog.wabog.com/prescripcion-del-pagare/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "La demanda ejecutiva con IA en Wabog"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según su página de IA para abogados (consultada el 19 de diciembre de 2026), Wabog vigila los procesos en la Rama Judicial, Publicaciones Procesales, SAMAI, SIUGJ, TYBA y los casos de la Fiscalía, lee cada auto nuevo, como el mandamiento de pago, y muestra qué decidió el juzgado con el fragmento y la página de cada dato. Propone el término, usted lo confirma y queda en su agenda. El aviso llega por WhatsApp o correo."
+    },
+    {
+      "type": "cta_pill",
+      "label": "IA para abogados: del mandamiento de pago al término en tu agenda",
+      "href": "https://wabog.com/ia-para-abogados/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si le toca responder una demanda, el método es parecido:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Contestación de demanda con IA: método y verificación",
+      "href": "https://blog.wabog.com/contestar-demanda-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Se puede redactar una demanda ejecutiva con inteligencia artificial?",
+          "answer": "Sí. Ninguna norma lo prohíbe, pero el abogado responde por lo que radica. La IA sirve para extraer los datos del título y redactar el borrador; usted verifica el título, la liquidación y cada dato antes de presentarla."
+        },
+        {
+          "question": "¿Qué interés de mora se puede cobrar en un pagaré?",
+          "answer": "El pactado, sin superar los límites legales. Si no se pactó, el artículo 884 del Código de Comercio lo fija en una y media veces el interés bancario corriente que certifica la Superintendencia Financiera. Cobrar por encima del límite hace perder los intereses."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículos 25, 26 y 28 (cuantía y competencia territorial)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr002.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículos 82 y 84 (requisitos y anexos de la demanda)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr003.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículo 94 (interrupción de la prescripción)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr011.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículo 318 (recurso de reposición)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr014.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículos 422 y 424 (título ejecutivo y ejecución por sumas de dinero)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr015.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículos 430, 431 y 442 (mandamiento ejecutivo, pago y excepciones)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr020.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículo 599 (embargo y secuestro)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2213_2022.html",
+      "title": "Secretaría del Senado – Ley 2213 de 2022, artículos 6 y 8 (demanda y notificaciones personales)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_comercio_pr019.html",
+      "title": "Secretaría del Senado – Código de Comercio, artículo 621 (requisitos de los títulos valores)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_comercio_pr020.html",
+      "title": "Secretaría del Senado – Código de Comercio, artículo 671 (letra de cambio)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_comercio_pr021.html",
+      "title": "Secretaría del Senado – Código de Comercio, artículo 709 (pagaré)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_comercio_pr023.html",
+      "title": "Secretaría del Senado – Código de Comercio, artículos 772 a 774 (factura)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_comercio_pr027.html",
+      "title": "Secretaría del Senado – Código de Comercio, artículo 884 (límite de intereses)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.superfinanciera.gov.co/publicaciones/10115999/superfinanciera-certifica-el-interes-bancario-corriente/",
+      "title": "Superintendencia Financiera – Certificación del interés bancario corriente"
+    },
+    {
+      "type": "embed",
+      "url": "https://cortesuprema.gov.co/sala-civil-agraria-y-rural-sanciona-a-abogado-por-temeridad-procesal-al-citar-textos-legales-y-referencias-jurisprudenciales-apocrifas-generadas-por-la-ia/",
+      "title": "Corte Suprema – Sala Civil sanciona a abogado por citas apócrifas generadas por IA (AC739-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/ia-para-abogados/",
+      "title": "Wabog – IA para abogados (consultado el 19-dic-2026)"
+    }
+  ]
+}
