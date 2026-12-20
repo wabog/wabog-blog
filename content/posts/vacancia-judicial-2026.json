@@ -2,7 +2,7 @@
   "slug": "vacancia-judicial-2026",
   "title": "Vacancia judicial 2026-2027: cuándo inicia y cuándo vuelven",
   "date": "2026-10-31",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-20",
   "tags": [
     {
       "slug": "vigilancia-judicial",
@@ -245,6 +245,19 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "¿Es constitucional la vacancia judicial? La sentencia C-300 de 2026"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sí. En la sentencia C-300 de 2026, del 14 de septiembre, la Sala de Conjueces de la Corte Constitucional declaró la exequibilidad condicionada del artículo 1 (parcial) de la Ley 31 de 1971 y del artículo 2 (parcial) del Decreto 546 de 1971, las normas que fijan la vacancia del 20 de diciembre al 10 de enero. La Corte concluyó que suspender los términos procesales en ese periodo es una medida razonable que no vulnera el acceso a la administración de justicia, porque no paraliza los asuntos que requieren atención inmediata."
+    },
+    {
+      "type": "paragraph",
+      "text": "El condicionamiento tiene un alcance preciso: la vacancia no suspende el control automático de constitucionalidad que hace la Corte sobre los decretos legislativos expedidos en estados de excepción, porque es una función que la Corte ejerce de oficio y no un proceso a instancia de parte. Para los procesos ordinarios, nada cambia: los términos de días se siguen pausando durante la vacancia."
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Preguntas frecuentes"
     },
     {
@@ -269,6 +282,10 @@
         {
           "question": "¿Puedo enviar memoriales por correo durante la vacancia?",
           "answer": "No. La Circular PCSJC26-51 del Consejo Superior de la Judicatura suspende la recepción y el envío de correos institucionales desde las 00:00 del 19 de diciembre de 2026 hasta las 23:59 del 11 de enero de 2027. Radica a más tardar el viernes 18 de diciembre o espera al regreso."
+        },
+        {
+          "question": "¿La Corte Constitucional declaró constitucional la vacancia judicial?",
+          "answer": "Sí. En la sentencia C-300 de 2026 la declaró exequible de forma condicionada: la suspensión de términos entre el 20 de diciembre y el 10 de enero es razonable, pero no suspende el control automático de los decretos legislativos de los estados de excepción."
         }
       ]
     },
@@ -326,6 +343,11 @@
       "type": "embed",
       "url": "https://www.asuntoslegales.com.co/actualidad/estas-son-las-fechas-de-vacancia-por-semana-santa-2026-segun-anuncio-la-rama-judicial-4358791",
       "title": "Asuntos Legales – Fechas de la vacancia por Semana Santa 2026 según la Rama Judicial"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2026/C-300-26.htm",
+      "title": "Corte Constitucional – Sentencia C-300 de 2026 (exequibilidad condicionada de la vacancia judicial)"
     }
   ]
 }
