@@ -1,0 +1,341 @@
+{
+  "slug": "revisar-contratos-con-ia",
+  "title": "Revisar contratos con IA: cláusulas clave y cómo verificar",
+  "date": "2026-12-21",
+  "tags": [
+    {
+      "slug": "ia-legal",
+      "name": "IA para abogados"
+    },
+    {
+      "slug": "legaltech",
+      "name": "LegalTech"
+    }
+  ],
+  "excerpt": "Revisar contratos con IA: qué cláusulas mirar primero, un prompt de revisión y cómo verificar cada hallazgo en el Código Civil y el de Comercio.",
+  "coverImage": "/covers/revisar-contratos-con-ia.webp",
+  "readingTime": 8,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "Revisar contratos con IA ahorra la primera lectura: el modelo arma una ficha de cláusulas y marca lo que falta o lo que es riesgoso. Pero cada hallazgo se coteja con la norma antes de dar un concepto: la cláusula penal tiene topes distintos en el Código Civil (art. 1601) y en el de Comercio (art. 867), la terminación por incumplimiento sale de los arts. 1546 C.C. y 870 C. Co., y el arbitraje de la Ley 1563 de 2012. Antes de subir el documento, quite los datos que no hacen falta: el secreto profesional (Ley 1123, art. 28) y la Ley 1581 siguen aplicando."
+    },
+    {
+      "type": "paragraph",
+      "text": "Revisar contratos con IA ya es parte del día a día de muchos abogados de empresa y de firmas pequeñas: un modelo de lenguaje lee veinte páginas en segundos y devuelve una lista ordenada de cláusulas. La pregunta útil no es si sirve, sino para qué parte del trabajo. Esta guía explica cómo revisar contratos con inteligencia artificial en Colombia, qué cláusulas mirar primero y cómo verificar contra el Código Civil y el Código de Comercio lo que el modelo le diga."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué hace bien la IA al revisar contratos y qué no"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un asistente de IA es bueno para tareas de lectura: resumir obligaciones de cada parte, extraer plazos y cifras, comparar dos versiones del mismo contrato y detectar cláusulas que faltan frente a una lista que usted le da. También redacta bien una contrapropuesta cuando ya sabe qué quiere cambiar."
+    },
+    {
+      "type": "paragraph",
+      "text": "Donde falla es en el derecho aplicable. Puede mezclar reglas de otros países, citar artículos que no dicen lo que afirma o inventar jurisprudencia. Por eso la regla de esta guía es simple: la IA señala, el abogado verifica en la fuente y decide."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Antes de subir el contrato: secreto profesional y datos personales"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 28 de la Ley 1123 de 2007 (Código Disciplinario del Abogado) incluye entre los deberes del abogado guardar el secreto profesional, incluso después de terminar la prestación de sus servicios. Pegar un contrato completo de un cliente en una herramienta que no conoce no es un trámite neutro."
+    },
+    {
+      "type": "paragraph",
+      "text": "Si el contrato trae datos personales, aplica además la Ley 1581 de 2012. Su artículo 4 incluye los principios de seguridad (medidas técnicas, humanas y administrativas para evitar el acceso no autorizado) y de confidencialidad (reserva de la información, aun después de terminar la relación). Y su artículo 26 prohíbe, salvo excepciones, transferir datos personales a países que no ofrezcan un nivel adecuado de protección, algo que conviene revisar cuando la herramienta procesa la información fuera de Colombia."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Regla práctica",
+      "text": "Para revisar cláusulas casi nunca se necesitan nombres, cédulas ni direcciones. Reemplácelos por «Parte A», «Parte B» y «[valor]» antes de pegar el texto, y use herramientas que le permitan desactivar el uso de sus datos para entrenamiento."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Datos personales e inteligencia artificial: qué cambia para firmas",
+      "href": "https://blog.wabog.com/datos-personales-inteligencia-artificial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo revisar contratos con IA, paso a paso"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Anonimice el documento: quite nombres, identificaciones y datos sensibles que no influyan en el análisis.",
+        "Diga el contexto: tipo de contrato, si es civil o mercantil, a qué parte representa usted y qué le preocupa al cliente.",
+        "Pida una ficha de cláusulas, no un concepto: qué dice cada cláusula, con el número de cláusula de donde sale.",
+        "Pida que marque lo que falta y lo que es ambiguo, sin opinar todavía sobre su validez.",
+        "Coteje cada hallazgo con la norma (abajo están las principales) y decida usted qué se negocia."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/images/revisar-contratos-con-ia/pasos-revision-contrato-ia.webp",
+      "alt": "Revisar un contrato con IA, quién hace qué: 1. anonimizar, lo hace el abogado; 2. ficha de cláusulas (objeto, precio, plazo, pena, terminación, arbitraje), la hace la IA; 3. cotejar cada hallazgo con el Código Civil o el de Comercio, el abogado; 4. concepto o contrapropuesta, el abogado firma y responde.",
+      "caption": "La IA arma la ficha; el cotejo con la norma y la decisión son del abogado."
+    },
+    {
+      "type": "paragraph",
+      "text": "Esta instrucción sirve para el paso 3 (pegue debajo el contrato ya anonimizado):"
+    },
+    {
+      "type": "code",
+      "lang": "text",
+      "code": "Actúa como abogado en Colombia.\nRevisa el contrato de abajo.\nRepresento a: [Parte A].\nPara cada cláusula, indica:\nnúmero, qué obliga a cada parte\ny qué riesgo ves para mi cliente.\nCita solo el texto del contrato.\nNo cites leyes ni sentencias.\nSi algo no está, escribe\n[NO PACTADO] y sigue.\nAl final, lista lo ambiguo."
+    },
+    {
+      "type": "paragraph",
+      "text": "Las dos prohibiciones del medio no son un capricho: obligan al modelo a trabajar sobre el documento y dejan la parte normativa para su verificación."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Las cláusulas que debe revisar primero"
+    },
+    {
+      "type": "paragraph",
+      "text": "No todas las cláusulas pesan igual. Estas son las que más discusiones generan y la norma contra la que conviene cotejar lo que diga la IA:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Cláusula",
+        "Qué pedirle a la IA",
+        "Contra qué norma verificar"
+      ],
+      "rows": [
+        [
+          "Objeto y obligaciones",
+          "Lista de obligaciones de cada parte, con plazos",
+          "Arts. 1602 y 1603 C.C.; art. 871 C. Co."
+        ],
+        [
+          "Precio, plazo y mora",
+          "Fechas de pago, intereses y desde cuándo hay mora",
+          "Art. 1608 C.C."
+        ],
+        [
+          "Cláusula penal",
+          "Monto de la pena y si se suma a los perjuicios",
+          "Arts. 1592, 1594, 1600 y 1601 C.C.; art. 867 C. Co."
+        ],
+        [
+          "Terminación e incumplimiento",
+          "Causales, preaviso y efectos",
+          "Arts. 1546 y 1609 C.C.; arts. 868 y 870 C. Co."
+        ],
+        [
+          "Solución de controversias",
+          "Si hay pacto arbitral y cómo está redactado",
+          "Arts. 3 a 5 de la Ley 1563 de 2012"
+        ],
+        [
+          "Datos personales",
+          "Quién trata los datos y con qué finalidad",
+          "Arts. 4 y 26 de la Ley 1581 de 2012"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Objeto y obligaciones"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 1602 del Código Civil dice que todo contrato legalmente celebrado es ley para los contratantes. El 1603 agrega que los contratos se ejecutan de buena fe y obligan no solo a lo que expresan, sino a lo que emana de la naturaleza de la obligación o le pertenece por ley; el artículo 871 del Código de Comercio dice algo parecido para los mercantiles. En la práctica: una obligación que la IA marca como «no pactada» puede existir igual por ley."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Cláusula penal: el error más común"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según el artículo 1592 del Código Civil, la cláusula penal es aquella en que una persona, para asegurar el cumplimiento de una obligación, se sujeta a una pena si no la cumple o la retarda. Tres reglas que la IA suele pasar por alto:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pena y obligación principal no se cobran a la vez, salvo que la pena se haya pactado por el simple retardo o que se haya estipulado que pagarla no extingue la obligación principal (art. 1594 C.C.).",
+        "Pena e indemnización de perjuicios tampoco se piden juntas, salvo que se haya pactado expresamente (art. 1600 C.C.).",
+        "Hay un tope, y no es el mismo en lo civil que en lo mercantil."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/images/revisar-contratos-con-ia/tope-clausula-penal.webp",
+      "alt": "Tope de la cláusula penal cuando la obligación principal es una suma de dinero: en un contrato civil, hasta el doble (se puede pedir que se rebaje lo que exceda el duplo, art. 1601 del Código Civil); en un contrato mercantil, hasta el mismo monto (la pena no puede superar el valor de la obligación principal, art. 867 del Código de Comercio).",
+      "caption": "En el mutuo civil, la pena se rebaja en lo que exceda el máximo interés permitido (art. 1601 C.C.)."
+    },
+    {
+      "type": "paragraph",
+      "text": "En lo mercantil, el artículo 867 agrega que, si la obligación principal no se puede determinar en una suma de dinero, el juez puede reducir la pena si la considera manifiestamente excesiva, y que lo mismo hará cuando la obligación se haya cumplido en parte. Antes de revisar la pena, entonces, la primera pregunta para la IA es si el contrato es civil o mercantil."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Terminación e incumplimiento"
+    },
+    {
+      "type": "paragraph",
+      "text": "En los contratos bilaterales va envuelta la condición resolutoria: si una parte incumple, la otra puede pedir la resolución o el cumplimiento, con indemnización de perjuicios (art. 1546 C.C.; en lo mercantil, art. 870 C. Co.). Además, ninguna parte está en mora mientras la otra no cumpla o no se allane a cumplir (art. 1609 C.C.)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Si el contrato es de ejecución sucesiva, periódica o diferida, revise también el artículo 868 del Código de Comercio: permite pedir la revisión cuando circunstancias extraordinarias e imprevisibles hacen excesivamente onerosa la prestación. No aplica a los contratos aleatorios ni a los de ejecución instantánea."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Solución de controversias"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si hay cláusula compromisoria, la Ley 1563 de 2012 recuerda que el pacto arbitral implica renunciar a acudir a los jueces (art. 3), que puede ir en el contrato o en documento separado que identifique el contrato con precisión (art. 4) y que es autónoma: la invalidez del contrato no la afecta (art. 5). Si no se dice nada sobre la naturaleza del laudo, se profiere en derecho."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo verificar lo que te dice la IA"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cuando el modelo encuentre una cláusula ambigua, no adopte su interpretación sin más. El Código Civil trae reglas de interpretación que valen también para los negocios mercantiles, porque el artículo 822 del Código de Comercio remite a los principios civiles:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Conocida claramente la intención de los contratantes, se está a ella más que a lo literal de las palabras (art. 1618).",
+        "Se prefiere el sentido en que la cláusula produce algún efecto (art. 1620).",
+        "Si no hay voluntad contraria, vale la interpretación que mejor cuadre con la naturaleza del contrato (art. 1621).",
+        "Si nada de lo anterior resuelve, la cláusula ambigua se interpreta a favor del deudor; pero si la redactó una de las partes y la ambigüedad viene de una explicación que debió dar, se interpreta contra ella (art. 1624)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Y si el concepto termina en una demanda o una contestación, cada cita debe salir de la fuente. En el Auto AC739-2026, la Sala de Casación Civil, Agraria y Rural de la Corte Suprema multó con 15 salarios mínimos a un abogado que citó sentencias inexistentes generadas con IA."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Prompts para abogados: plantillas para litigio",
+      "href": "https://blog.wabog.com/prompts-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cuando el contrato llega a un proceso"
+    },
+    {
+      "type": "paragraph",
+      "text": "Revisar contratos es trabajo previo; si el incumplimiento termina en un proceso, cambia la herramienta. Según su página de IA para abogados (consultada el 21 de diciembre de 2026), Wabog vigila los procesos en la Rama Judicial, Publicaciones Procesales, SAMAI, SIUGJ, TYBA y los casos de la Fiscalía, lee cada auto nuevo, muestra de dónde saca cada dato, propone el término para que usted lo confirme y avisa por WhatsApp. Se puede probar 15 días gratis."
+    },
+    {
+      "type": "cta_pill",
+      "label": "IA para abogados: de la cláusula incumplida al proceso vigilado",
+      "href": "https://wabog.com/ia-para-abogados/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si el incumplimiento consta en un título que presta mérito ejecutivo, el siguiente paso es este:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Demanda ejecutiva con IA: cómo redactarla paso a paso",
+      "href": "https://blog.wabog.com/demanda-ejecutiva-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Se puede revisar un contrato con inteligencia artificial?",
+          "answer": "Sí. Ninguna norma lo prohíbe, pero el abogado responde por el concepto que da. Use la IA para la ficha de cláusulas y verifique cada hallazgo en el Código Civil, el de Comercio o la ley especial antes de recomendar algo."
+        },
+        {
+          "question": "¿Qué IA sirve para revisar contratos?",
+          "answer": "Cualquier asistente general (ChatGPT, Claude, Gemini) puede hacer la primera lectura. Lo que importa es cómo trata sus datos: prefiera opciones que permitan desactivar el entrenamiento con sus conversaciones y anonimice el documento antes de subirlo."
+        },
+        {
+          "question": "¿Cuál es el tope de la cláusula penal en Colombia?",
+          "answer": "Depende del contrato. En lo civil, si la obligación principal y la pena son sumas determinadas, se puede pedir que se rebaje lo que exceda el doble (art. 1601 C.C.). En lo mercantil, si la obligación principal es una suma de dinero, la pena no puede superarla (art. 867 C. Co.)."
+        },
+        {
+          "question": "¿Puedo pegar el contrato de un cliente en ChatGPT?",
+          "answer": "Con cuidado. El secreto profesional (art. 28 de la Ley 1123 de 2007) y la Ley 1581 de 2012 siguen aplicando. Quite nombres, identificaciones y datos que no hagan falta y revise las condiciones de privacidad de la herramienta."
+        }
+      ]
+    },
+    {
+      "type": "cta_pill",
+      "label": "ChatGPT para abogados: usos y límites",
+      "href": "https://blog.wabog.com/chatgpt-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_civil_pr047.html",
+      "title": "Secretaría del Senado – Código Civil, artículo 1546 (condición resolutoria tácita)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_civil_pr049.html",
+      "title": "Secretaría del Senado – Código Civil, artículos 1592 a 1624 (cláusula penal, efecto de las obligaciones e interpretación de los contratos)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_comercio_pr025.html",
+      "title": "Secretaría del Senado – Código de Comercio, artículo 822 (aplicación del derecho civil)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_comercio_pr026.html",
+      "title": "Secretaría del Senado – Código de Comercio, artículos 867, 868, 870 y 871 (cláusula penal, imprevisión, resolución y buena fe)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1563_2012.html",
+      "title": "Secretaría del Senado – Ley 1563 de 2012, artículos 3 a 5 (pacto arbitral y cláusula compromisoria)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html",
+      "title": "Secretaría del Senado – Ley 1581 de 2012, artículos 4 y 26 (principios y transferencia internacional de datos)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1123_2007.html",
+      "title": "Secretaría del Senado – Ley 1123 de 2007, artículo 28 (deberes profesionales del abogado)"
+    },
+    {
+      "type": "embed",
+      "url": "https://cortesuprema.gov.co/sala-civil-agraria-y-rural-sanciona-a-abogado-por-temeridad-procesal-al-citar-textos-legales-y-referencias-jurisprudenciales-apocrifas-generadas-por-la-ia/",
+      "title": "Corte Suprema – Sala Civil sanciona a abogado por citas apócrifas generadas por IA (Auto AC739-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/ia-para-abogados/",
+      "title": "Wabog – IA para abogados (consultado el 21-dic-2026)"
+    }
+  ]
+}
