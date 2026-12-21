@@ -1,6 +1,6 @@
 {
   "slug": "consultar-proceso-tyba",
-  "title": "Cómo consultar un proceso en TYBA paso a paso",
+  "title": "TYBA consulta de procesos: paso a paso (Justicia XXI Web)",
   "date": "2026-12-01",
   "tags": [
     {
@@ -8,7 +8,7 @@
       "name": "Vigilancia judicial"
     }
   ],
-  "excerpt": "Consulta de procesos TYBA (Justicia XXI Web): busque por código de 23 dígitos o por ciudadano, lea las actuaciones y descargue los autos del despacho.",
+  "excerpt": "TYBA consulta de procesos (Justicia XXI Web): busque por código de 23 dígitos o por ciudadano, lea las actuaciones y descargue los autos del despacho.",
   "coverImage": "/covers/consultar-proceso-tyba.webp",
   "readingTime": 7,
   "author": "Wabog",
