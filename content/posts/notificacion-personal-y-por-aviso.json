@@ -1,0 +1,321 @@
+{
+  "slug": "notificacion-personal-y-por-aviso",
+  "title": "Notificación personal y por aviso: arts. 291 y 292 CGP",
+  "date": "2026-12-20",
+  "tags": [
+    {
+      "slug": "vigilancia-judicial",
+      "name": "Vigilancia judicial"
+    },
+    {
+      "slug": "panorama-juridico",
+      "name": "Panorama jurídico"
+    }
+  ],
+  "excerpt": "Notificación personal y por aviso (arts. 291 y 292 del CGP): plazos del citatorio, cuándo queda surtida y desde cuándo corre el término. Y la Ley 2213.",
+  "coverImage": "/covers/notificacion-personal-y-por-aviso.webp",
+  "readingTime": 10,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "La notificación personal del auto admisorio o del mandamiento de pago se hace por dos vías que no se mezclan. Por el CGP: la parte envía un citatorio (art. 291) para que el demandado comparezca al juzgado en 5 días (10 si es otro municipio, 30 si es el exterior); si no va, se le envía un aviso (art. 292) y la notificación queda surtida al finalizar el día siguiente a su entrega. Por la Ley 2213 (art. 8): se envía la providencia por mensaje de datos, sin citatorio ni aviso. En la notificación por aviso, el demandado tiene 3 días para pedir copias de la demanda antes de que corra el traslado (art. 91)."
+    },
+    {
+      "type": "paragraph",
+      "text": "La notificación personal y por aviso de los artículos 291 y 292 del Código General del Proceso (CGP) define el momento en que el demandado queda vinculado al proceso y, con él, el día en que empieza a correr su término para contestar, pagar o proponer excepciones. Un error en el citatorio o en el aviso puede terminar en una nulidad; un error al contar los días, en una contestación extemporánea."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué se notifica personalmente según el CGP"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 289 del CGP fija la regla general: salvo excepciones, ninguna providencia produce efectos antes de notificarse. Y el artículo 290 dice cuáles deben notificarse personalmente:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Al demandado, o a su representante o apoderado, el auto admisorio de la demanda y el mandamiento ejecutivo.",
+        "A los terceros y a los funcionarios públicos en su carácter de tales, el auto que ordene citarlos.",
+        "Las demás que ordene la ley para casos especiales."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Todo lo demás se notifica, por regla general, por estado (art. 295) o en estrados si se dicta en audiencia (art. 294). El demandante, por ejemplo, se entera del auto admisorio por estado antes de que se notifique al demandado: es la notificación mixta del artículo 296."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Estados electrónicos de la Rama Judicial: cómo consultarlos",
+      "href": "https://blog.wabog.com/estados-electronicos-rama-judicial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Notificación personal: el citatorio del artículo 291"
+    },
+    {
+      "type": "paragraph",
+      "text": "La notificación personal por la vía del CGP empieza con una comunicación, conocida en la práctica como citatorio, que envía la parte interesada (no el juzgado) a quien debe ser notificado. Según el numeral 3 del artículo 291, debe:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Enviarse por un servicio postal autorizado por el Ministerio de Tecnologías de la Información y las Comunicaciones.",
+        "Informar la existencia del proceso, su naturaleza y la fecha de la providencia que se notifica.",
+        "Prevenir al destinatario para que comparezca al juzgado a recibir la notificación dentro de los 5 días siguientes a la entrega en el lugar de destino; 10 días si se entrega en un municipio distinto a la sede del juzgado y 30 días si es en el exterior.",
+        "Dirigirse a una de las direcciones informadas al juez. Si es persona jurídica de derecho privado, a la dirección registrada en la cámara de comercio."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "La empresa postal expide una constancia de entrega que se incorpora al expediente. Si en el lugar rehúsan recibir la comunicación, se entiende entregada; si la devuelven porque la dirección no existe o la persona no vive ni trabaja allí, a petición del interesado se ordena el emplazamiento (art. 291, num. 4)."
+    },
+    {
+      "type": "paragraph",
+      "text": "El mismo artículo permite enviar el citatorio por correo electrónico cuando se conoce la dirección del destinatario, y presume que lo recibió cuando el remitente obtiene acuse de recibo, del cual se deja constancia en el expediente."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Qué pasa cuando el citado comparece"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si la persona va al juzgado, se le pone en conocimiento la providencia y se levanta un acta que firman ella y el empleado (art. 291, num. 5). El término corre desde el día siguiente (art. 118). Si no comparece dentro del plazo, el interesado debe practicar la notificación por aviso (art. 291, num. 6)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Notificación por aviso: artículo 292 del CGP"
+    },
+    {
+      "type": "paragraph",
+      "text": "El aviso procede cuando no se pudo hacer la notificación personal del auto admisorio, del mandamiento ejecutivo, del auto que ordena citar a un tercero o de cualquier otra providencia que debía notificarse personalmente. Según el artículo 292, el aviso:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Lo elabora el interesado y debe expresar su fecha, la fecha de la providencia, el juzgado, la naturaleza del proceso y el nombre de las partes.",
+        "Debe advertir que la notificación se considerará surtida al finalizar el día siguiente al de la entrega del aviso en el lugar de destino.",
+        "Si notifica un auto admisorio o un mandamiento ejecutivo, va acompañado de copia informal de la providencia.",
+        "Se envía por servicio postal autorizado a la misma dirección a la que se envió el citatorio. La empresa expide constancia de entrega, que se incorpora al expediente con la copia cotejada y sellada del aviso.",
+        "También puede remitirse por correo electrónico si se conoce la dirección, con la misma presunción de recibo cuando hay acuse."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/images/notificacion-personal-y-por-aviso/del-citatorio-al-termino.webp",
+      "alt": "Línea de pasos de la notificación por la vía del CGP: citatorio con 5, 10 o 30 días para comparecer; aviso con copia de la providencia; notificación surtida al finalizar el día siguiente a la entrega; 3 días para pedir copias antes del traslado.",
+      "caption": "De la entrega del citatorio al inicio del término, según los artículos 291, 292 y 91 del CGP."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Desde cuándo corre el término en cada caso"
+    },
+    {
+      "type": "paragraph",
+      "text": "Aquí está la diferencia práctica más importante. El artículo 118 del CGP dice que el término que se concede fuera de audiencia corre desde el día siguiente al de la notificación. Pero el artículo 91 agrega una regla para el traslado de la demanda: cuando el auto admisorio o el mandamiento de pago se notifica por aviso, por conducta concluyente o mediante comisionado, el demandado puede pedir en la secretaría la reproducción de la demanda y sus anexos dentro de los 3 días siguientes, y solo cuando vencen esos 3 días empiezan a correr la ejecutoria y el traslado."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Modalidad",
+        "Cuándo queda notificado",
+        "Desde cuándo corre el término"
+      ],
+      "rows": [
+        [
+          "Personal en el juzgado (art. 291)",
+          "El día en que firma el acta",
+          "Día siguiente a la notificación (art. 118)"
+        ],
+        [
+          "Por aviso (art. 292)",
+          "Al finalizar el día siguiente a la entrega del aviso",
+          "Tras los 3 días para pedir copias (art. 91)"
+        ],
+        [
+          "Conducta concluyente (art. 301)",
+          "Fecha del escrito o de la manifestación; o la del auto que reconoce personería",
+          "Tras los 3 días para pedir copias (art. 91)"
+        ],
+        [
+          "Electrónica (Ley 2213, art. 8)",
+          "2 días hábiles después del envío del mensaje",
+          "Desde el acuse de recibo o el acceso comprobado al mensaje"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Un ejemplo, en una semana sin festivos: si el aviso se entrega un lunes, la notificación queda surtida al terminar el martes; el miércoles, jueves y viernes son los 3 días del artículo 91, y el traslado empieza a contar el lunes siguiente. En un proceso verbal ese traslado es de 20 días (art. 369); en el verbal sumario, de 10 (art. 391). Recuerda que en los términos de días no se cuentan los de vacancia judicial ni aquellos en que el juzgado permanezca cerrado (art. 118): la vacancia 2026-2027 va del 20 de diciembre al 10 de enero."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Cómo contar términos judiciales en días hábiles",
+      "href": "https://blog.wabog.com/como-contar-terminos-judiciales/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Notificación por conducta concluyente"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 301 añade una vía que a veces sorprende al demandado. Si una parte manifiesta que conoce una providencia o la menciona en un escrito que firma, queda notificada por conducta concluyente en la fecha de ese escrito, con los mismos efectos de la notificación personal. Y quien constituye apoderado queda notificado de todas las providencias del proceso, incluido el auto admisorio o el mandamiento ejecutivo, el día en que se notifica el auto que le reconoce personería, salvo que ya estuviera notificado."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo conviven el CGP y la notificación electrónica de la Ley 2213"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 8 de la Ley 2213 de 2022 permite hacer las notificaciones personales enviando la providencia como mensaje de datos a la dirección electrónica que suministre el interesado, «sin necesidad del envío de previa citación o aviso físico o virtual». Quien la pide afirma bajo juramento que esa dirección es la que usa la persona, explica cómo la obtuvo y aporta las evidencias. La notificación se entiende hecha dos días hábiles después del envío, y los términos se cuentan desde que hay acuse de recibo o se puede constatar el acceso al mensaje."
+    },
+    {
+      "type": "paragraph",
+      "text": "La Corte Suprema de Justicia explicó en la sentencia de tutela STC7684-2021, del 24 de junio de 2021 (magistrado ponente Octavio Augusto Tejeiro Duque), que el interesado tiene dos posibilidades: notificar por correo electrónico según el artículo 8 (entonces del Decreto 806 de 2020, hoy de la Ley 2213) o hacerlo según los artículos 291 y 292 del CGP, y que, según la opción que escoja, debe ajustarse a las pautas de cada una para que el acto se cumpla en debida forma. Juzgados y tribunales que citan esa sentencia lo resumen así: no hay una notificación híbrida regulada."
+    },
+    {
+      "type": "image",
+      "src": "/images/notificacion-personal-y-por-aviso/dos-vias-de-notificacion.webp",
+      "alt": "Comparación de las dos vías de notificación personal: CGP con citatorio y aviso, notificado al terminar el día siguiente a la entrega del aviso; Ley 2213 por mensaje de datos, notificado dos días hábiles después del envío, con el término desde el acuse o el acceso; y la regla de elegir una sola vía.",
+      "caption": "Las dos vías de la notificación personal y la regla de la STC7684-2021."
+    },
+    {
+      "type": "paragraph",
+      "text": "En la práctica, el error típico es mezclar: enviar por correo un citatorio del artículo 291 que pide comparecer al juzgado y luego contar los dos días del artículo 8, o enviar un aviso sin haber enviado antes el citatorio. El detalle del conteo en la vía electrónica, con la STC200-2026 sobre el acuse de recibo, está en esta guía:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Notificación electrónica: desde cuándo corren los términos",
+      "href": "https://blog.wabog.com/notificacion-electronica-terminos-acuse-de-recibo/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué pasa si la notificación fue indebida"
+    },
+    {
+      "type": "paragraph",
+      "text": "El numeral 8 del artículo 133 del CGP establece como causal de nulidad no practicar en legal forma la notificación del auto admisorio a personas determinadas o el emplazamiento de quienes deben ser citados. Si se decreta la nulidad por indebida notificación, la providencia se entiende notificada por conducta concluyente el día en que se pidió la nulidad, pero los términos solo corren desde el día siguiente a la ejecutoria del auto que la decretó (art. 301). En la vía electrónica, el artículo 8 de la Ley 2213 exige además que quien alegue no haberse enterado lo manifieste bajo juramento al pedir la nulidad."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo saber si ya te notificaron: vigilancia de procesos judiciales"
+    },
+    {
+      "type": "paragraph",
+      "text": "Para el demandado, el riesgo es enterarse tarde: un aviso entregado a la recepción de un edificio o un correo con acuse en una bandeja que nadie revisa ya pone a correr el reloj. Para el demandante, el riesgo es no ver a tiempo cuándo el juzgado da por surtida la notificación o cuándo vence el traslado. En los dos casos la respuesta es la misma: revisar el proceso con frecuencia."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Consulta el radicado en la Consulta de Procesos Nacional Unificada o en el portal que use el despacho (SAMAI, SIUGJ, TYBA) y revisa las actuaciones registradas.",
+        "Revisa los estados electrónicos del juzgado: ahí se publican los autos que se notifican por estado, como el que reconoce personería.",
+        "Si eres el demandante, guarda las constancias de entrega del citatorio y del aviso, o el acuse del correo, y apórtalas al expediente.",
+        "Cuenta el término desde la fecha correcta según la vía usada y descuenta la vacancia y los días en que el juzgado estuvo cerrado."
+      ]
+    },
+    {
+      "type": "cta_pill",
+      "label": "Consulta de Procesos Nacional Unificada: guía",
+      "href": "https://blog.wabog.com/consulta-de-procesos-nacional-unificada/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Con muchos procesos, esa revisión diaria se vuelve el cuello de botella. Un software de vigilancia judicial la automatiza: Wabog, según su página de producto, revisa todos los días la Rama Judicial, SAMAI, SIUGJ, TYBA, los estados electrónicos y los casos de la Fiscalía, y avisa por WhatsApp o por correo cuando un proceso tiene una actuación nueva, con un resumen del auto hecho con IA. Ofrece 15 días de prueba gratis. Lo que no hace ninguna herramienta es contar el término por ti: esa decisión sigue siendo del abogado."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Software de vigilancia judicial: vigilancia de procesos judiciales para abogados y firmas",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Cuál es la diferencia entre notificación personal y por aviso?",
+          "answer": "En la notificación personal del artículo 291 del CGP, el demandado comparece al juzgado tras recibir el citatorio y firma un acta. La notificación por aviso del artículo 292 se usa cuando no comparece: se le envía un aviso con copia de la providencia y queda notificado al finalizar el día siguiente a su entrega."
+        },
+        {
+          "question": "¿Cuántos días hay para comparecer después del citatorio?",
+          "answer": "Cinco días desde la entrega en el lugar de destino; diez si la comunicación se entrega en un municipio distinto a la sede del juzgado y treinta si es en el exterior (art. 291, num. 3)."
+        },
+        {
+          "question": "¿Cuándo empieza a correr el traslado si me notificaron por aviso?",
+          "answer": "El artículo 91 del CGP da 3 días para pedir en la secretaría la reproducción de la demanda y sus anexos. Vencidos esos 3 días comienzan a correr la ejecutoria y el traslado."
+        },
+        {
+          "question": "¿Se puede notificar por correo electrónico sin citatorio ni aviso?",
+          "answer": "Sí, con el artículo 8 de la Ley 2213 de 2022: se envía la providencia como mensaje de datos a la dirección del destinatario, bajo juramento sobre su origen. Pero la Corte Suprema (STC7684-2021) advirtió que hay que seguir las reglas de la vía escogida y no mezclarla con la del CGP."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr010.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículos 291 a 301 (notificación personal, por aviso, por estado y por conducta concluyente)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr009.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículos 289 y 290 (procedencia de la notificación personal)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr003.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículo 91 (traslado de la demanda)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr004.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículos 118 (cómputo de términos) y 133 (causales de nulidad)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr012.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículo 369 (traslado en el proceso verbal)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr013.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículo 391 (contestación en el verbal sumario)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2213_2022.html",
+      "title": "Secretaría del Senado – Ley 2213 de 2022, artículo 8 (notificaciones personales)"
+    },
+    {
+      "type": "embed",
+      "url": "https://cortesuprema.gov.co/corte/wp-content/uploads/2022/02/STC7684-2021-.pdf",
+      "title": "Corte Suprema de Justicia – Sentencia STC7684-2021 (24 de junio de 2021), dos vías para la notificación personal"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/vigilancia-judicial/",
+      "title": "Wabog – Software de vigilancia judicial: fuentes que revisa y canales de aviso"
+    }
+  ]
+}
