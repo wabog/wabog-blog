@@ -1,7 +1,8 @@
 {
   "slug": "suspension-de-terminos-falla-microsoft",
-  "title": "Suspensión de términos por falla de Microsoft: qué hacer",
+  "title": "Suspensión de términos por falla de Microsoft: qué pasó",
   "date": "2026-11-14",
+  "updatedAt": "2026-12-20",
   "tags": [
     {
       "slug": "vigilancia-judicial",
@@ -12,18 +13,24 @@
       "name": "Panorama jurídico"
     }
   ],
-  "excerpt": "Suspensión de términos por falla de Microsoft: qué ordenó la Judicatura del 13 al 17 de noviembre, qué quedó por fuera y cómo recalcular sus plazos.",
+  "excerpt": "Suspensión de términos por falla de Microsoft: se suspendió el viernes 13 de noviembre y los términos se reanudaron el martes 17 (Acuerdo PCSJA26-12616).",
   "coverImage": "/covers/suspension-de-terminos-falla-microsoft.webp",
   "readingTime": 7,
   "author": "Wabog",
   "blocks": [
     {
       "type": "tldr",
-      "text": "La caída global de Microsoft 365 del 12 de noviembre de 2026 dejó sin correo institucional, Teams ni SharePoint a los despachos judiciales. El Consejo Seccional de Bogotá suspendió primero los términos del viernes 13 en su distrito (Acuerdo CSJBTA26-155) y, según lo publicado por medios jurídicos y por la propia Judicatura, el Consejo Superior extendió la medida a todo el país del 13 al 17 de noviembre, ambas fechas inclusive (Acuerdo PCSJA26-12615). Como el lunes 16 es festivo, se pierden dos días hábiles: si no hay prórroga, los términos vuelven a correr el miércoles 18. Tutelas con medida provisional, hábeas corpus y control de garantías con persona capturada siguieron funcionando."
+      "text": "La caída global de Microsoft 365 del 12 de noviembre de 2026 dejó sin correo institucional, Teams ni SharePoint a los despachos judiciales. El Consejo Seccional de Bogotá suspendió primero los términos del viernes 13 en su distrito (Acuerdo CSJBTA26-155) y el Consejo Superior de la Judicatura extendió la medida a todo el país del 13 al 17 de noviembre (Acuerdo PCSJA26-12615). El lunes 16, con el servicio restablecido, el Consejo Superior terminó la medida (Acuerdo PCSJA26-12616): los términos se reanudaron el martes 17 de noviembre, inclusive. En la práctica solo se suspendió un día hábil, el viernes 13. Tutelas con medida provisional, hábeas corpus y control de garantías con persona capturada siguieron funcionando."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Corrección del 20 de diciembre de 2026",
+      "text": "La primera versión de este artículo (14 de noviembre) preveía que los términos se reanudarían el miércoles 18. No fue así: el Acuerdo PCSJA26-12616 del 16 de noviembre terminó la medida y los términos volvieron a correr el martes 17, inclusive. Corregimos la cronología, el cómputo y el ejemplo."
     },
     {
       "type": "paragraph",
-      "text": "La suspensión de términos por falla de Microsoft es una medida poco común: esta vez no fue un desastre natural ni una emergencia sanitaria, sino la caída tecnológica de un proveedor la que frenó los plazos en los juzgados del país. Para abogados, firmas y casas de cobranza, la consecuencia práctica es inmediata: hay que revisar qué vencimientos caían entre el 13 y el 17 de noviembre, qué memoriales enviados por correo pudieron no llegar y qué audiencias por Teams quedaron en el aire."
+      "text": "La suspensión de términos por falla de Microsoft fue una medida poco común: esta vez no fue un desastre natural ni una emergencia sanitaria, sino la caída tecnológica de un proveedor la que frenó los plazos en los juzgados del país. Para abogados, firmas y casas de cobranza, la consecuencia práctica fue revisar qué términos estaban corriendo el viernes 13 de noviembre, qué memoriales enviados por correo pudieron no llegar y qué audiencias por Teams quedaron en el aire."
     },
     {
       "type": "heading",
@@ -45,40 +52,41 @@
     },
     {
       "type": "paragraph",
-      "text": "La respuesta llegó en dos pasos el mismo viernes 13 de noviembre:"
+      "text": "La respuesta llegó en tres pasos:"
     },
     {
       "type": "list",
       "ordered": true,
       "items": [
         "Bogotá, solo el 13 de noviembre. El Consejo Seccional de la Judicatura de Bogotá expidió el Acuerdo CSJBTA26-155, que autorizó suspender los términos durante el 13 de noviembre en los despachos del Distrito Judicial de Bogotá. Exceptuó las audiencias inmediatas o actos urgentes de control de garantías (adultos y adolescentes), las peticiones de libertad ante los jueces de ejecución de penas, las tutelas con medida provisional o que versen sobre salud o riesgo para la vida, y el hábeas corpus.",
-        "Todo el país, del 13 al 17 de noviembre. Horas después, de acuerdo con El País, Ámbito Jurídico y El Espectador, el Consejo Superior de la Judicatura expidió el Acuerdo PCSJA26-12615, publicado en la Gaceta de la Judicatura, que ordena suspender los términos judiciales en todo el territorio nacional desde el 13 hasta el 17 de noviembre de 2026, inclusive."
+        "Todo el país, del 13 al 17 de noviembre. Horas después, el Consejo Superior de la Judicatura expidió el Acuerdo PCSJA26-12615, que ordenó suspender los términos judiciales en todo el territorio nacional desde el 13 hasta el 17 de noviembre de 2026, inclusive.",
+        "Fin de la medida desde el 17 de noviembre. El lunes 16, el Consejo Superior expidió el Acuerdo PCSJA26-12616: su artículo 1 termina la suspensión «a partir del 17 de noviembre 2026, inclusive» y el parágrafo dispone que los términos se reanudan ese mismo día."
       ]
     },
     {
       "type": "paragraph",
-      "text": "Según esos mismos medios, el acuerdo nacional exceptúa las acciones de tutela con medida provisional, el hábeas corpus, las diligencias de control de garantías con persona capturada y las demás audiencias, trámites o diligencias que involucren personas privadas de la libertad. Para esas actuaciones, los consejos y direcciones seccionales pueden usar cualquier medio tecnológico, electrónico o análogo que resulte idóneo."
+      "text": "El acuerdo nacional exceptuó las acciones de tutela con medida provisional, el hábeas corpus, las diligencias de control de garantías con persona capturada y las demás audiencias, trámites o diligencias que involucren personas privadas de la libertad. Para esas actuaciones, los consejos y direcciones seccionales podían usar cualquier medio tecnológico, electrónico o análogo que resultara idóneo."
     },
     {
       "type": "image",
       "src": "/images/suspension-de-terminos-falla-microsoft/cronologia-suspension-microsoft.webp",
-      "alt": "Cronología de la suspensión de términos por falla de Microsoft en la Rama Judicial, del 12 al 18 de noviembre de 2026",
-      "caption": "Del inicio de la falla a la reanudación prevista de los términos."
+      "alt": "Cronología de la suspensión de términos por falla de Microsoft en la Rama Judicial: caída el jueves 12, suspensión el viernes 13, fin de la medida el lunes 16 y reanudación el martes 17 de noviembre de 2026",
+      "caption": "Del inicio de la falla a la reanudación de los términos el martes 17."
     },
     {
       "type": "callout",
-      "tone": "warning",
-      "title": "Verifique el texto oficial",
-      "text": "Al cierre de este artículo (14 de noviembre) no encontramos el PDF del Acuerdo PCSJA26-12615 en el repositorio de actos administrativos de la Rama Judicial; sus datos provienen de la Gaceta de la Judicatura citada por la prensa jurídica. La medida puede prorrogarse o levantarse antes si el servicio se normaliza. Revise el portal de la Rama Judicial y el micrositio de su despacho antes de dar por cierto un vencimiento."
+      "tone": "info",
+      "title": "Textos oficiales",
+      "text": "Los dos acuerdos del Consejo Superior están en el repositorio de actos administrativos de la Rama Judicial y se enlazan en la sección «Fuentes». Si un despacho adoptó una decisión particular sobre el cómputo en un expediente, prevalece lo que diga ese despacho."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Cuántos días se pierden y cuándo se reanudan los términos"
+      "text": "Cuántos días se suspendieron y cuándo se reanudaron los términos"
     },
     {
       "type": "paragraph",
-      "text": "El calendario juega a favor de la claridad. El sábado 14 y el domingo 15 no son hábiles, y el lunes 16 de noviembre es festivo por la Independencia de Cartagena. En la práctica, la suspensión nacional elimina dos días hábiles: el viernes 13 y el martes 17. Si el Consejo Superior no adopta una prórroga, los términos se reanudan el miércoles 18 de noviembre."
+      "text": "El sábado 14 y el domingo 15 no son hábiles, y el lunes 16 de noviembre fue festivo por la Independencia de Cartagena. El Acuerdo PCSJA26-12615 cubría hasta el martes 17, pero el PCSJA26-12616 terminó la medida a partir de ese día, inclusive. Resultado: la suspensión nacional solo quitó un día hábil, el viernes 13, y los términos volvieron a correr el martes 17 de noviembre."
     },
     {
       "type": "paragraph",
@@ -91,14 +99,14 @@
     },
     {
       "type": "paragraph",
-      "text": "El recurso de reposición contra un auto dictado por fuera de audiencia debe interponerse dentro de los tres días siguientes a su notificación (artículo 318 del CGP). Suponga un auto notificado por estado el miércoles 11 de noviembre en un juzgado de Medellín:"
+      "text": "El recurso de reposición contra un auto dictado por fuera de audiencia debe interponerse dentro de los tres días siguientes a su notificación (artículo 318 del CGP). Suponga un auto notificado por estado el miércoles 11 de noviembre en un juzgado de Medellín, con calendario ordinario y sin ninguna decisión particular del despacho:"
     },
     {
       "type": "table",
       "headers": [
         "Día del término",
         "Sin suspensión",
-        "Con la suspensión nacional"
+        "Con la suspensión (como ocurrió)"
       ],
       "rows": [
         [
@@ -109,38 +117,38 @@
         [
           "Día 2",
           "Viernes 13",
-          "Miércoles 18"
+          "Martes 17"
         ],
         [
           "Día 3 (vencimiento)",
           "Martes 17",
-          "Jueves 19"
+          "Miércoles 18"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "text": "El jueves 12 sí corrió, porque la suspensión empieza el 13, aunque la falla comenzó a media mañana de ese día. Si ese jueves no pudo radicar por la caída del correo, documéntelo (capturas, mensajes rebotados, constancia del despacho): le servirá si necesita discutir el cómputo."
+      "text": "El jueves 12 sí corrió, porque la suspensión empezó el 13, aunque la falla comenzó a media mañana de ese día. El viernes 13 no contó. Este ejemplo solo ilustra el cómputo general: no lo aplique de forma mecánica a un expediente sin revisar lo que haya dispuesto el despacho. Si ese jueves no pudo radicar por la caída del correo, la prueba (capturas, mensajes rebotados, constancia del despacho) le sirve para discutir el cómputo."
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Qué deben hacer abogados y casas de cobranza"
+      "text": "Qué revisar si tenía términos corriendo esos días"
     },
     {
       "type": "list",
       "ordered": true,
       "items": [
-        "Liste los vencimientos entre el 12 y el 19 de noviembre y recalcúlelos: corra cada uno dos días hábiles si el término estaba en curso el 13.",
-        "Reenvíe lo enviado durante la falla. Si radicó memoriales o demandas por correo desde el mediodía del 12, confirme que llegaron; si no hay acuse de recibo, vuelva a enviarlos cuando el servicio se restablezca y conserve la prueba del primer envío.",
-        "Revise las notificaciones electrónicas en curso. La Ley 2213 entiende surtida la notificación personal por mensaje de datos dos días hábiles después del envío; si su mensaje salió durante la caída, verifique que el destinatario lo recibió antes de contar.",
-        "Confirme las audiencias por Teams programadas para esos días. Salvo las exceptuadas, esté atento a la nueva fecha que fije el despacho en estados o por correo.",
-        "No asuma efectos sobre prescripción o caducidad. Las fuentes consultadas hablan de términos judiciales y no traen una regla expresa sobre prescripción o caducidad: si una demanda vence por estos días, radíquela apenas pueda."
+        "Identifique los términos que estaban en curso el viernes 13 de noviembre y verifique que su cómputo descuenta ese día, y solo ese día.",
+        "Confirme lo enviado durante la falla. Si radicó memoriales o demandas por correo desde el mediodía del 12, compruebe que llegaron; si no hubo acuse de recibo, conserve la prueba del primer envío y del reenvío.",
+        "Revise las notificaciones electrónicas de esos días. La Ley 2213 entiende surtida la notificación personal por mensaje de datos dos días hábiles después del envío; si su mensaje salió durante la caída, verifique que el destinatario lo recibió antes de contar.",
+        "Confirme la nueva fecha de las audiencias por Teams que no se hicieron: el despacho la fija por estado o por correo.",
+        "No asuma efectos sobre prescripción o caducidad. Los acuerdos hablan de términos judiciales y no traen una regla expresa sobre prescripción o caducidad."
       ]
     },
     {
       "type": "paragraph",
-      "text": "Un riesgo menos visible es el de la reanudación: cuando el correo y SharePoint vuelvan a operar, es probable que los despachos publiquen en pocos días los estados y autos acumulados. Ese es el momento en que se pierden términos por no ver una actuación a tiempo; una herramienta de vigilancia judicial como Wabog, que avisa de cada movimiento en sus procesos, ayuda a no depender de la revisión manual en esa semana."
+      "text": "Un riesgo menos visible fue el de la reanudación: cuando el correo y SharePoint volvieron a operar, los despachos publicaron en pocos días los estados y autos acumulados. Ese es el momento en que se pierden términos por no ver una actuación a tiempo; una herramienta de vigilancia judicial como Wabog, que avisa de cada movimiento en sus procesos, ayuda a no depender de la revisión manual en una semana así."
     },
     {
       "type": "cta_pill",
@@ -166,20 +174,24 @@
       "type": "faq",
       "items": [
         {
-          "question": "¿La suspensión de términos por la falla de Microsoft aplica en todo el país?",
-          "answer": "Según lo reportado sobre el Acuerdo PCSJA26-12615 del Consejo Superior de la Judicatura, sí: del 13 al 17 de noviembre de 2026, inclusive. Antes, el Consejo Seccional de Bogotá había suspendido solo el 13 de noviembre en su distrito."
+          "question": "¿La suspensión de términos por la falla de Microsoft aplicó en todo el país?",
+          "answer": "Sí. El Acuerdo PCSJA26-12615 del Consejo Superior de la Judicatura suspendió los términos en todo el territorio nacional desde el 13 de noviembre de 2026. Antes, el Consejo Seccional de Bogotá había suspendido solo el 13 de noviembre en su distrito."
         },
         {
-          "question": "¿Cuándo se reanudan los términos judiciales?",
-          "answer": "Si no hay prórroga, el miércoles 18 de noviembre de 2026, porque el 16 es festivo y la suspensión cubre hasta el 17. Confírmelo en el portal de la Rama Judicial."
+          "question": "¿Cuándo se reanudaron los términos judiciales?",
+          "answer": "El martes 17 de noviembre de 2026, inclusive. Lo dispuso el Acuerdo PCSJA26-12616 del 16 de noviembre, que terminó la medida antes de lo previsto."
         },
         {
-          "question": "¿Se pueden presentar tutelas durante la suspensión?",
+          "question": "¿Cuántos días hábiles se suspendieron?",
+          "answer": "Uno: el viernes 13 de noviembre. El 14 y el 15 fueron fin de semana, el lunes 16 fue festivo y el martes 17 los términos ya corrieron."
+        },
+        {
+          "question": "¿Se podían presentar tutelas durante la suspensión?",
           "answer": "Sí. Las tutelas con medida provisional y el hábeas corpus quedaron exceptuados, al igual que el control de garantías con persona capturada y las actuaciones con personas privadas de la libertad."
         },
         {
-          "question": "¿La suspensión reinicia mis plazos?",
-          "answer": "No. Es una suspensión, no una interrupción: al reanudarse corren solo los días que faltaban cuando empezó."
+          "question": "¿La suspensión reinició mis plazos?",
+          "answer": "No. Fue una suspensión, no una interrupción: al reanudarse corrieron solo los días que faltaban cuando empezó."
         }
       ]
     },
@@ -192,6 +204,16 @@
       "type": "embed",
       "url": "https://www.ambitojuridico.com/sites/default/files/2026-11/Acu-CSJBTA26-155-26.pdf",
       "title": "Consejo Seccional de la Judicatura de Bogotá – Acuerdo CSJBTA26-155 de 2026"
+    },
+    {
+      "type": "embed",
+      "url": "https://actosadministrativos.ramajudicial.gov.co/Home/GetFile?nombreArchivo=PCSJA26-12615.pdf",
+      "title": "Consejo Superior de la Judicatura – Acuerdo PCSJA26-12615 de 2026 (suspensión de términos)"
+    },
+    {
+      "type": "embed",
+      "url": "https://actosadministrativos.ramajudicial.gov.co/Home/GetFile?nombreArchivo=PCSJA26-12616+MMBD.pdf",
+      "title": "Consejo Superior de la Judicatura – Acuerdo PCSJA26-12616 de 2026 (termina la suspensión desde el 17 de noviembre)"
     },
     {
       "type": "embed",
