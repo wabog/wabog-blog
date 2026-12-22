@@ -1,0 +1,306 @@
+{
+  "slug": "consulta-de-procesos-por-cedula",
+  "title": "Consulta de procesos judiciales por cédula: dónde y cómo",
+  "date": "2026-12-22",
+  "tags": [
+    {
+      "slug": "vigilancia-judicial",
+      "name": "Vigilancia judicial"
+    }
+  ],
+  "excerpt": "Consulta de procesos judiciales por cédula: TYBA, SIUGJ y SAMAI sí lo permiten; la CPNU y la Fiscalía no. Cómo buscar en cada portal y sus límites.",
+  "coverImage": "/covers/consulta-de-procesos-por-cedula.webp",
+  "readingTime": 7,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "La consulta de procesos judiciales por cédula se puede hacer en tres portales públicos: TYBA (Justicia XXI Web), en la pestaña Ciudadano; SIUGJ, con el documento de identidad (mínimo 8 caracteres), y SAMAI, en la opción «Parte procesal». La Consulta de Procesos Nacional Unificada (CPNU) no busca por cédula, solo por radicado, nombre o razón social o despacho, y la Fiscalía solo por el número de noticia criminal de 21 dígitos. Para saber si una persona tiene procesos hay que buscar en varios."
+    },
+    {
+      "type": "paragraph",
+      "text": "La consulta de procesos judiciales por cédula es lo primero que intenta quien no tiene el radicado: un cliente que recibió una llamada de cobro, una empresa que quiere saber cuántas demandas tiene o un abogado que hereda una cartera sin datos completos. El problema es que en Colombia no hay un buscador único. Cada sistema de la Rama Judicial y la Fiscalía tiene su propia consulta, y no todos aceptan el número de documento. Esta guía revisa, portal por portal, dónde se puede buscar por cédula o NIT, cómo hacerlo y qué límites tiene, con lo que muestran hoy los formularios oficiales (revisados el 22 de diciembre de 2026)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Consulta de procesos judiciales por cédula: qué portal lo permite"
+    },
+    {
+      "type": "paragraph",
+      "text": "La respuesta corta: sí se puede en TYBA, SIUGJ y SAMAI; no se puede en la CPNU ni en la consulta de denuncias de la Fiscalía. Cada portal solo muestra los procesos de los despachos que trabajan en él, así que una búsqueda vacía en uno no significa que la persona no tenga procesos en otro."
+    },
+    {
+      "type": "image",
+      "src": "/images/consulta-de-procesos-por-cedula/portales-busqueda-por-cedula.webp",
+      "alt": "Tabla de cinco portales y si su consulta pública busca por cédula: TYBA sí, en la pestaña Ciudadano con cédula o NIT; SIUGJ sí, con documento, nombre exacto o CUP; SAMAI sí, con la opción Parte procesal; CPNU no, solo nombre o razón social; Fiscalía no, solo el NUNC de 21 dígitos",
+      "caption": "Qué portal acepta la cédula en su consulta pública (revisado el 22-dic-2026)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Portal",
+        "¿Busca por cédula?",
+        "Qué procesos tiene",
+        "Otras búsquedas"
+      ],
+      "rows": [
+        [
+          "TYBA (Justicia XXI Web)",
+          "Sí: pestaña Ciudadano, con tipo y número de documento (cédula, NIT, pasaporte y otros)",
+          "Los de los despachos que trabajan en Justicia XXI Web",
+          "Código del proceso de 23 dígitos, nombre o razón social, predio"
+        ],
+        [
+          "SIUGJ",
+          "Sí: documento de identidad, mínimo 8 caracteres",
+          "Sobre todo procesos laborales nuevos de los despachos donde ya se implementó",
+          "Nombre completo exacto o CUP"
+        ],
+        [
+          "SAMAI",
+          "Sí, en «Parte procesal», según instructivos de los despachos",
+          "Jurisdicción de lo contencioso administrativo",
+          "Radicado, clase de proceso, filtros por corporación y tipo de parte"
+        ],
+        [
+          "CPNU",
+          "No",
+          "Lo que registran los despachos de la justicia ordinaria en sus sistemas de gestión",
+          "Radicado, nombre o razón social, juez y clase de proceso"
+        ],
+        [
+          "Fiscalía (Consulte su denuncia)",
+          "No",
+          "Noticias criminales en etapa de investigación",
+          "Solo el NUNC de 21 dígitos"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "TYBA: consulta por cédula en la pestaña Ciudadano"
+    },
+    {
+      "type": "paragraph",
+      "text": "TYBA es el más completo para buscar por documento. Su consulta pública tiene tres pestañas: Proceso, Ciudadano y Predio. El propio portal explica que la búsqueda se puede hacer por ubicación del proceso, por despacho, «por el número de cédula, NIT u otro tipo de identificación de alguna de las partes procesales» y por los predios involucrados, y que la consulta es gratuita."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Entre a procesojudicial.ramajudicial.gov.co y abra la consulta de procesos de Justicia XXI Web.",
+        "Elija la pestaña Ciudadano.",
+        "En Tipo Documento escoja cédula de ciudadanía, cédula de extranjería, NIT, pasaporte u otro de la lista, y escriba el Número de Identificación sin puntos. También puede llenar los nombres y apellidos o la razón social.",
+        "Resuelva el captcha y pulse Consultar. Abra cada resultado para ver el código del proceso y sus actuaciones."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "El límite: TYBA solo devuelve los procesos de los despachos que usan Justicia XXI Web. Si no aparece nada, el mismo portal remite a la consulta del sistema anterior, y el proceso puede estar en la CPNU, en SAMAI o en SIUGJ."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Guía completa: TYBA consulta de procesos paso a paso",
+      "href": "https://blog.wabog.com/consultar-proceso-tyba/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "SIUGJ: documento, nombre exacto o CUP en un solo campo"
+    },
+    {
+      "type": "paragraph",
+      "text": "En SIUGJ la consulta de procesos tiene un único campo que acepta el nombre completo exacto, el documento de identidad o el código único del proceso (CUP), con un mínimo de 8 caracteres. El formulario aclara que el nombre debe coincidir exactamente, mientras que el documento y el CUP «se buscan por prefijo»."
+    },
+    {
+      "type": "paragraph",
+      "text": "Eso tiene dos consecuencias prácticas. Primero, como la búsqueda es por prefijo, un número puede traer también procesos de documentos más largos que empiezan igual: confirme en cada resultado que la identificación coincide completa antes de darlo por bueno. Segundo, si la cédula tiene menos de 8 dígitos, el campo no la acepta; en ese caso busque por el nombre completo, tal como está registrado. Recuerde que SIUGJ se usa sobre todo para procesos laborales nuevos: los procesos anteriores a la implementación en cada despacho siguen en su sistema de origen."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Guía completa: SIUGJ consulta de procesos",
+      "href": "https://blog.wabog.com/consultar-proceso-siugj/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "SAMAI: consulta por parte procesal"
+    },
+    {
+      "type": "paragraph",
+      "text": "La consulta pública de SAMAI, el sistema de la jurisdicción de lo contencioso administrativo, ofrece tres formas de buscar: radicado (para la consulta pública pide los 23 dígitos), clase de proceso y parte procesal. Con «Parte procesal» se pueden sumar filtros por corporación, sección o juzgado, fechas de ingreso, estado (vigentes o archivados) y tipo de parte: demandante o titular, demandado, apoderado u opositor. También hay una casilla de coincidencia exacta."
+    },
+    {
+      "type": "paragraph",
+      "text": "Los manuales no coinciden del todo sobre qué dato acepta ese campo. La guía de SAMAI publicada por la Rama Judicial con el ejemplo del Tribunal Administrativo de Antioquia habla del nombre del actor o del demandado, y el instructivo del Juzgado Cuarto Administrativo de Villavicencio indica que se puede consultar por parte procesal «con número de cédula o nombre», escribiendo la cédula sin puntos. La recomendación práctica: pruebe primero con la cédula sin puntos y, si no hay resultados, con el nombre completo; use el filtro de tipo de parte para reducir la lista."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Guía completa: SAMAI consulta de procesos",
+      "href": "https://blog.wabog.com/consultar-proceso-samai/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "CPNU: no busca por cédula, pero sí por nombre"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Consulta de Procesos Nacional Unificada es el buscador más usado de la Rama Judicial, pero su consulta pública no tiene un campo para la cédula ni el NIT. Según la página de preguntas de la Rama Judicial sobre la CPNU, se puede buscar por número de radicado, por nombre o razón social, por últimas actuaciones por nombre o razón social, construyendo el número del proceso, y por juez o magistrado y clase de proceso."
+    },
+    {
+      "type": "paragraph",
+      "text": "Si solo tiene la cédula, la vía en la CPNU es buscar por el nombre de la persona o la razón social de la empresa, marcar la consulta de todos los procesos y revisar con cuidado los homónimos: confirme el despacho y las partes de cada resultado y anote el radicado de 23 dígitos para las consultas siguientes."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Consulta de Procesos Nacional Unificada (CPNU) paso a paso",
+      "href": "https://blog.wabog.com/consulta-de-procesos-nacional-unificada/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fiscalía: la consulta de denuncias no acepta la cédula"
+    },
+    {
+      "type": "paragraph",
+      "text": "La herramienta «Consulte su denuncia» de la Fiscalía General de la Nación busca solo por el Número Único de Noticia Criminal (NUNC), de 21 dígitos. No permite buscar por cédula ni por nombre. Si su cliente no tiene ese número, debe pedirlo en la unidad o el despacho donde se presentó la denuncia. Cuando el caso llega a un juez, se le asigna un radicado de 23 dígitos que ya se consulta en la Rama Judicial."
+    },
+    {
+      "type": "cta_pill",
+      "label": "SPOA Fiscalía: cómo consultar una noticia criminal",
+      "href": "https://blog.wabog.com/consultar-noticia-criminal-fiscalia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo saber si una persona tiene un proceso en su contra"
+    },
+    {
+      "type": "paragraph",
+      "text": "Como no hay un buscador nacional por cédula, la revisión completa se hace por partes. Este orden ahorra tiempo:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "TYBA, pestaña Ciudadano, con el tipo y número de documento.",
+        "SIUGJ, con el número de documento y, si no aparece, con el nombre completo exacto.",
+        "SAMAI, en «Parte procesal», con la cédula sin puntos o con el nombre, si puede haber procesos contra el Estado o de lo contencioso administrativo.",
+        "CPNU, por nombre o razón social, con la consulta de todos los procesos, y revisando los homónimos.",
+        "Para asuntos penales en investigación, el NUNC en la consulta de la Fiscalía; sin ese número, la información se pide en el despacho fiscal."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Tenga en cuenta tres límites. Los portales muestran lo que cada despacho registra, con el retraso que eso implique. Los procesos o documentos con reserva no aparecen en la consulta pública. Y una demanda recién presentada puede no figurar todavía: la forma en que el demandado se entera formalmente es la notificación personal o por aviso, no la búsqueda en un portal."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "text": "La información de los procesos es pública para consulta, no para cualquier uso. Los términos de uso de SAMAI recuerdan, con base en la Ley 1581 de 2012, que esa disponibilidad no autoriza el tratamiento ni el uso de los datos para otros fines contrarios a la ley. Busque por la cédula de una persona solo cuando tenga un motivo legítimo, como la defensa de un cliente."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Notificación personal y por aviso: cómo se entera el demandado",
+      "href": "https://blog.wabog.com/notificacion-personal-y-por-aviso/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Después de encontrar el proceso: anote el radicado y vigílelo"
+    },
+    {
+      "type": "paragraph",
+      "text": "La búsqueda por cédula sirve para ubicar un proceso; para seguirlo, lo práctico es usar el radicado de 23 dígitos, que es el identificador único en todos los sistemas. Una vez lo tenga, la tarea es revisar todos los días si hay una actuación nueva, y para un abogado con decenas de procesos en portales distintos eso se vuelve una carga."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ahí entra la vigilancia de procesos judiciales. Según wabog.com, Wabog revisa todos los días, incluidos sábados, domingos y la vacancia judicial, la CPNU, Publicaciones Procesales, SAMAI, SIUGJ, TYBA y los casos de la Fiscalía, y avisa por WhatsApp o por correo cuando un proceso tiene una actuación nueva, con un resumen del auto hecho con IA. Los procesos se registran con el número de radicado y hay una prueba de 15 días gratis."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Vigilancia de procesos judiciales con aviso por WhatsApp",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Se puede consultar un proceso judicial con la cédula?",
+          "answer": "Sí, pero no en todos los portales. TYBA (pestaña Ciudadano), SIUGJ (documento de identidad, mínimo 8 caracteres) y SAMAI (opción Parte procesal) permiten buscar por número de documento. La Consulta de Procesos Nacional Unificada solo busca por radicado, nombre o razón social y despacho, y la Fiscalía solo por el número de noticia criminal."
+        },
+        {
+          "question": "¿La Consulta de Procesos Nacional Unificada busca por cédula?",
+          "answer": "No. Según la Rama Judicial, la CPNU busca por número de radicado, por nombre o razón social, por últimas actuaciones, construyendo el número o por juez y clase de proceso. Si solo tiene la cédula, busque por el nombre de la persona y revise los homónimos."
+        },
+        {
+          "question": "¿Cómo sé si tengo una demanda en mi contra?",
+          "answer": "Busque por su documento en TYBA, SIUGJ y SAMAI, y por su nombre en la Consulta de Procesos Nacional Unificada. Ninguna búsqueda es definitiva: los procesos reservados no aparecen y una demanda reciente puede no estar registrada. La forma oficial de enterarse es la notificación personal o por aviso."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "https://procesojudicial.ramajudicial.gov.co/Justicia21/Administracion/Ciudadanos/frmConsulta.aspx",
+      "title": "Rama Judicial – TYBA, consulta pública de procesos judiciales (pestañas Proceso, Ciudadano y Predio; consultado el 22-dic-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://siugj.ramajudicial.gov.co/principalPortal/consultarProceso.php",
+      "title": "Rama Judicial – SIUGJ, consultar procesos por nombre exacto, documento o CUP (consultado el 22-dic-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://samai.consejodeestado.gov.co/Vistas/Casos/procesos.aspx",
+      "title": "Consejo de Estado – SAMAI, consulta de procesos y términos de uso de la información (consultado el 22-dic-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/2343644/97053341/INSTRUCTIVO+CONSULTA+PROCESOS+SAMAI+CIUDADANOS.pdf/bed0bb5d-26df-49b1-8ee2-d76f7539d1a8",
+      "title": "Juzgado 4 Administrativo de Villavicencio – Instructivo para consulta de procesos en SAMAI (consulta por cédula o nombre)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/2186516/59062445/CONSULTA+DE+PROCESOS+Y+DOCUMENTOS+ASOCIADOS+POR+EL+SISTEMA+DE+GESTION+JUDICIAL+SAMAI+%283%29.pdf/d1f223c0-36f9-41cd-ab35-ed27c5c472b5",
+      "title": "Rama Judicial – Guía de consulta de procesos y documentos asociados en SAMAI (Tribunal Administrativo de Antioquia)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.consejodeestado.gov.co/manuales/manualsujetos/knowledge-base/como-buscar-un-proceso-judicial/",
+      "title": "Consejo de Estado – Manual SAMAI: búsqueda de un proceso"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/pregunta-cpnu",
+      "title": "Rama Judicial – Preguntas sobre la Consulta de Procesos Nacional Unificada (opciones de búsqueda)"
+    },
+    {
+      "type": "embed",
+      "url": "https://consultaprocesos.ramajudicial.gov.co/",
+      "title": "Rama Judicial – Consulta de Procesos Nacional Unificada"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.fiscalia.gov.co/fiscalia-mas-cerca/paso-a-paso-para-consultar-el-estado-de-tu-denuncia/",
+      "title": "Fiscalía General de la Nación – Paso a paso para consultar el estado de tu denuncia"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/vigilancia-judicial/",
+      "title": "Wabog – Software de vigilancia judicial (consultado el 22-dic-2026)"
+    }
+  ]
+}
