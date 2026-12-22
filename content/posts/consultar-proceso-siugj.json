@@ -112,6 +112,11 @@
       "text": "La búsqueda por nombre sirve cuando no tiene el radicado, por ejemplo para encontrar las demandas contra una empresa o un fondo de pensiones. Como el nombre debe coincidir exactamente, pruebe también con la razón social completa o con el número de identificación. Cuando encuentre el proceso, anote el radicado y úselo en adelante."
     },
     {
+      "type": "cta_pill",
+      "label": "Consulta de procesos judiciales por cédula: qué portal lo permite",
+      "href": "https://blog.wabog.com/consulta-de-procesos-por-cedula/"
+    },
+    {
       "type": "heading",
       "level": 2,
       "text": "SIUGJ estados y notificaciones de los procesos"

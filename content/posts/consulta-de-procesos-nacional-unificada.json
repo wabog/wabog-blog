@@ -104,6 +104,11 @@
       "text": "Si no tiene el radicado, busque por el nombre de una de las partes. El micrositio del Juzgado 33 Civil Municipal de Cali explica que, cuando la persona tiene varios procesos o la demanda lleva más de 30 días radicada, conviene elegir la consulta completa. Escriba el nombre como figura en el proceso (persona natural o jurídica) y tenga en cuenta que pueden salir homónimos: confirme el despacho y las partes antes de dar por bueno un resultado, y anote el radicado para usarlo en adelante. La CPNU no ofrece una búsqueda pública por número de cédula o NIT."
     },
     {
+      "type": "cta_pill",
+      "label": "Consulta de procesos judiciales por cédula: qué portal lo permite",
+      "href": "https://blog.wabog.com/consulta-de-procesos-por-cedula/"
+    },
+    {
       "type": "heading",
       "level": 2,
       "text": "Cómo leer el resultado de la CPNU"

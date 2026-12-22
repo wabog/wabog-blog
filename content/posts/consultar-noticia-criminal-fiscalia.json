@@ -129,6 +129,11 @@
       "text": "No en la consulta pública. La herramienta de la Fiscalía solo busca por el NUNC; no permite buscar por número de cédula ni por nombre. Si su cliente no tiene el número, la vía es pedirlo en la unidad o el despacho donde se presentó la denuncia."
     },
     {
+      "type": "cta_pill",
+      "label": "Consulta de procesos judiciales por cédula: qué portal lo permite",
+      "href": "https://blog.wabog.com/consulta-de-procesos-por-cedula/"
+    },
+    {
       "type": "heading",
       "level": 2,
       "text": "Qué significa que el caso esté inactivo o archivado"
