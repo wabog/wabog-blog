@@ -95,6 +95,11 @@
       "text": "SAMAI también busca por clase de proceso (según la catalogación que le dio el despacho, por ejemplo «acciones de tutela») y por el nombre de una de las partes. Es útil para encontrar los procesos de una entidad demandada o de un cliente, pero los resultados pueden ser muchos: una guía de la Rama Judicial advierte que la consulta por parte procesal muestra como máximo los últimos 100 registros. Cuando identifique el proceso, anote el radicado completo y úselo en adelante."
     },
     {
+      "type": "cta_pill",
+      "label": "Consulta de procesos judiciales por cédula: qué portal lo permite",
+      "href": "https://blog.wabog.com/consulta-de-procesos-por-cedula/"
+    },
+    {
       "type": "heading",
       "level": 3,
       "text": "Qué dice el radicado de 23 dígitos"

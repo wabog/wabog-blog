@@ -108,6 +108,11 @@
       "text": "La consulta por ciudadano sirve cuando no tiene el radicado. Según las guías de los despachos, se busca con el tipo y número de documento de una de las partes, o con su nombre o razón social, y el sistema devuelve todos los procesos en los que esa persona aparece en los despachos que trabajan en TYBA. Cuando encuentre el proceso, anote su código y úselo en adelante: es la búsqueda más precisa."
     },
     {
+      "type": "cta_pill",
+      "label": "Consulta de procesos judiciales por cédula: qué portal lo permite",
+      "href": "https://blog.wabog.com/consulta-de-procesos-por-cedula/"
+    },
+    {
       "type": "heading",
       "level": 2,
       "text": "Cómo leer las actuaciones y descargar los documentos"
