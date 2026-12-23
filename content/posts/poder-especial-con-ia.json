@@ -141,7 +141,7 @@
     {
       "type": "code",
       "lang": "text",
-      "code": "Actúa como abogado litigante en Colombia.\nRedacta un poder especial para un proceso.\nUsa marcadores entre corchetes:\n[PODERDANTE], [CC PODERDANTE],\n[APODERADO], [TP], [CORREO RNA],\n[CONTRAPARTE], [CLASE DE PROCESO],\n[DESPACHO], [RADICADO].\nFacultades especiales que da el cliente:\n[LISTA EXACTA].\nNo agregues otras facultades.\nNo cites leyes ni sentencias.\nIncluye un espacio para la antefirma\ny para la aceptación del apoderado."
+      "code": "Actúa como abogado\nlitigante en Colombia.\nRedacta un poder especial\npara un proceso.\nUsa estos marcadores:\n[PODERDANTE] [CC]\n[APODERADO] [TP]\n[CORREO RNA]\n[CONTRAPARTE]\n[CLASE DE PROCESO]\n[DESPACHO] [RADICADO]\nFacultades especiales\nque da el cliente:\n[LISTA EXACTA].\nNo agregues otras.\nNo cites leyes\nni sentencias.\nDeja espacio para\nla antefirma y para\nla aceptación\ndel apoderado."
     },
     {
       "type": "paragraph",
