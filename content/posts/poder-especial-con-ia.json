@@ -1,0 +1,271 @@
+{
+  "slug": "poder-especial-con-ia",
+  "title": "Poder especial con IA: cómo redactarlo y verificarlo",
+  "date": "2026-12-23",
+  "tags": [
+    {
+      "slug": "ia-legal",
+      "name": "IA para abogados"
+    },
+    {
+      "slug": "legaltech",
+      "name": "LegalTech"
+    }
+  ],
+  "excerpt": "Poder especial con IA: qué exigen el CGP y la Ley 2213, qué facultades van expresas, un prompt para el borrador y qué verificar antes de enviarlo.",
+  "coverImage": "/covers/poder-especial-con-ia.webp",
+  "readingTime": 7,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "Un poder especial con IA se redacta en minutos, pero el abogado responde por lo que dice. Para un proceso basta un documento privado que identifique con claridad el asunto (art. 74 CGP), y hoy puede enviarse por mensaje de datos sin firma ni presentación personal, con el correo del apoderado inscrito en el Registro Nacional de Abogados (art. 5, Ley 2213 de 2022). La IA arma el borrador; usted verifica las partes, el proceso y las facultades que exigen mención expresa: recibir, disponer del derecho, desistir y transigir."
+    },
+    {
+      "type": "paragraph",
+      "text": "Redactar un poder especial con IA es una de las tareas más seguras para empezar a usar inteligencia artificial en el despacho: el documento es corto, tiene una estructura conocida y casi todo lo que debe contener está en la ley. Justo por eso los errores se notan: un correo que no coincide con el registro, un radicado mal copiado o una facultad que el cliente no dio pueden costar una inadmisión o un problema con el cliente. Esta guía explica qué exige la ley, cómo pedirle el borrador a la IA y qué revisar antes de enviarlo."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué es el poder especial y cuándo se necesita"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 73 del Código General del Proceso (CGP) establece el derecho de postulación: quien comparece a un proceso debe hacerlo por medio de abogado, salvo que la ley permita la intervención directa. El poder es el documento con el que la parte le da esa representación al abogado."
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 74 distingue dos clases. El poder general para toda clase de procesos solo puede conferirse por escritura pública. El poder especial, para uno o varios procesos, puede darse por documento privado, y en él «los asuntos deberán estar determinados y claramente identificados». Esa frase es la que más debe cuidar cuando el borrador lo hace una máquina."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo se otorga hoy un poder especial"
+    },
+    {
+      "type": "paragraph",
+      "text": "El CGP y la Ley 2213 de 2022, que adoptó como legislación permanente las reglas del Decreto 806 de 2020 sobre el uso de tecnologías en los procesos (art. 1), dejan varias vías:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Vía",
+        "Qué exige",
+        "Norma"
+      ],
+      "rows": [
+        [
+          "Documento privado",
+          "Presentación personal del poderdante ante juez, oficina judicial de apoyo o notario",
+          "Art. 74 CGP"
+        ],
+        [
+          "Verbal o por memorial",
+          "Se confiere en audiencia o diligencia, o por memorial dirigido al juez del conocimiento",
+          "Art. 74 CGP"
+        ],
+        [
+          "Mensaje de datos con firma digital",
+          "Firma digital del poderdante",
+          "Art. 74 CGP"
+        ],
+        [
+          "Mensaje de datos sin firma",
+          "Sola antefirma; se presume auténtico, sin presentación personal ni reconocimiento",
+          "Art. 5, Ley 2213"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Si el poder se envía por correo sin firma, rige el artículo 5 de la Ley 2213, que trae dos condiciones: el poder debe indicar expresamente el correo del apoderado, que tiene que coincidir con el inscrito en el Registro Nacional de Abogados, y si el poderdante está inscrito en el registro mercantil (una sociedad, por ejemplo), debe enviarlo desde el correo que tenga inscrito para notificaciones judiciales."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Requisitos de la demanda en la Ley 2213: canal digital, anexos y poder",
+      "href": "https://blog.wabog.com/ley-2213-requisitos-demanda/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué facultades debe escribir expresamente"
+    },
+    {
+      "type": "paragraph",
+      "text": "Aquí está el error que más se repite en los modelos de poder que circulan en internet y que la IA tiende a copiar: listas larguísimas de facultades que la ley ya da o, al revés, facultades delicadas incluidas sin que el cliente las haya autorizado."
+    },
+    {
+      "type": "paragraph",
+      "text": "Según el artículo 77 del CGP, salvo pacto en contrario, el poder para litigar ya cubre adelantar todo el trámite, pedir medidas cautelares, interponer los recursos ordinarios, de casación y de anulación, y cobrar ejecutivamente la condena en el mismo expediente. También habilita para reconvenir y para recibir la notificación del auto admisorio o del mandamiento ejecutivo, prestar juramento estimatorio y confesar espontáneamente; cualquier restricción a estas tres últimas facultades se tiene por no escrita."
+    },
+    {
+      "type": "paragraph",
+      "text": "Lo que no cubre sin mención expresa: el mismo artículo dice que el apoderado no puede recibir, allanarse ni disponer del derecho en litigio, salvo autorización expresa del poderdante. A eso se suman dos reglas:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Desistir: el artículo 315 del CGP dice que no pueden desistir de las pretensiones los apoderados que no tengan facultad expresa para ello.",
+        "Transigir: el artículo 2471 del Código Civil exige poder especial para transigir y que en él se especifiquen los bienes, derechos y acciones sobre los que se quiere transigir.",
+        "Sustituir: el artículo 75 del CGP permite sustituir el poder siempre que no esté prohibido expresamente. Si el cliente no quiere sustituciones, debe decirlo."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/images/poder-especial-con-ia/facultades-poder-especial.webp",
+      "alt": "Qué cubre el poder especial. Ya incluido sin escribirlo: trámite completo y recursos, medidas cautelares, notificarse del auto admisorio y cobrar ejecutivamente la condena. Solo si se dice de forma expresa: recibir, allanarse o disponer del derecho, desistir de las pretensiones y transigir, especificando bienes y derechos.",
+      "caption": "Facultades por defecto y facultades expresas, según los arts. 77 y 315 del CGP y el 2471 del Código Civil."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo redactar un poder especial con IA, paso a paso"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Reúna los datos reales: nombre e identificación del poderdante (y de su representante legal si es persona jurídica), contraparte, clase de proceso, despacho y, si ya existe, el número de radicación de 23 dígitos.",
+        "Pregúntele al cliente qué facultades especiales da: recibir, conciliar, transigir, desistir, sustituir. Anótelo antes de abrir la herramienta.",
+        "Pídale a la IA la estructura con marcadores en lugar de datos personales, como en la instrucción de abajo.",
+        "Reemplace los marcadores con los datos reales en su procesador de texto, fuera de la herramienta.",
+        "Verifique el resultado con la lista de la siguiente sección."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Esta instrucción sirve para el paso 3:"
+    },
+    {
+      "type": "code",
+      "lang": "text",
+      "code": "Actúa como abogado\nlitigante en Colombia.\nRedacta un poder especial\npara un proceso.\nUsa estos marcadores:\n[PODERDANTE] [CC]\n[APODERADO] [TP]\n[CORREO RNA]\n[CONTRAPARTE]\n[CLASE DE PROCESO]\n[DESPACHO] [RADICADO]\nFacultades especiales\nque da el cliente:\n[LISTA EXACTA].\nNo agregues otras.\nNo cites leyes\nni sentencias.\nDeja espacio para\nla antefirma y para\nla aceptación\ndel apoderado."
+    },
+    {
+      "type": "paragraph",
+      "text": "Las tres últimas instrucciones evitan los problemas más comunes: que el modelo invente facultades, que cite artículos equivocados o de otro país y que omita la aceptación (que, según el artículo 74, también puede darse por el ejercicio del poder). El secreto profesional es la razón para trabajar con marcadores: el artículo 28 de la Ley 1123 de 2007 lo incluye entre los deberes del abogado."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Prompts para abogados: plantillas para litigio",
+      "href": "https://blog.wabog.com/prompts-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué verificar antes de enviar el poder"
+    },
+    {
+      "type": "image",
+      "src": "/images/poder-especial-con-ia/checklist-poder-especial.webp",
+      "alt": "Antes de enviar el poder, lo que revisa usted y no la IA: 1. proceso identificado con partes, clase de proceso y despacho o radicado; 2. facultades expresas como recibir, desistir o transigir, solo si el cliente las da; 3. correo del apoderado igual al del Registro Nacional de Abogados; 4. si el poderdante es sociedad, enviarlo desde el correo inscrito para notificaciones judiciales.",
+      "caption": "Cuatro revisiones que no se le delegan a la IA."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Asunto determinado: que el poder diga contra quién, qué clase de proceso y ante qué despacho. Un poder genérico «para todos los asuntos» no es especial (art. 74 CGP).",
+        "Datos copiados del expediente, no de la conversación con la IA: el radicado y los nombres salen de la consulta del proceso o de la demanda.",
+        "Correo del apoderado idéntico al del Registro Nacional de Abogados (art. 5, Ley 2213).",
+        "Si el poderdante es sociedad: que lo envíe desde el correo inscrito para notificaciones judiciales y que quien lo otorga sea su representante legal.",
+        "Facultades: solo las que el cliente autorizó. Si incluye transigir, que especifique bienes, derechos y acciones (art. 2471 C.C.).",
+        "Un solo apoderado actuando a la vez: el artículo 75 dice que en ningún caso podrá actuar simultáneamente más de un apoderado judicial de una misma persona."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Si el proceso ya está en curso, el poder se allega al despacho como memorial. Conserve el mensaje con el que el cliente se lo envió: es la prueba de que lo otorgó por mensaje de datos."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Cómo radicar un memorial en la Rama Judicial",
+      "href": "https://blog.wabog.com/como-radicar-un-memorial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Después de radicar: renuncia, revocación y seguimiento"
+    },
+    {
+      "type": "paragraph",
+      "text": "El poder no termina cuando usted quiera. Según el artículo 76 del CGP, la renuncia surte efecto cinco días después de presentado el memorial, acompañado de la comunicación enviada al poderdante, y la revocación desde que se radica el escrito que la contiene o que designa otro apoderado; el apoderado al que se le revocó el poder tiene 30 días desde la notificación del auto que la admite para pedir que se regulen sus honorarios por incidente. Mientras tanto, siguen corriendo términos, y conviene saber qué decidió el juzgado sobre el poder."
+    },
+    {
+      "type": "paragraph",
+      "text": "Según su página de IA para abogados (consultada el 23 de diciembre de 2026), Wabog vigila los procesos en la Rama Judicial, Publicaciones Procesales, SAMAI, SIUGJ, TYBA y los casos de la Fiscalía, lee cada auto nuevo y avisa por WhatsApp o correo; también genera borradores que el abogado revisa antes de radicar. Ofrece 15 días gratis."
+    },
+    {
+      "type": "cta_pill",
+      "label": "IA para abogados: del poder al proceso vigilado",
+      "href": "https://wabog.com/ia-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Se puede redactar un poder especial con inteligencia artificial?",
+          "answer": "Sí. Ninguna norma lo impide, pero el abogado responde por su contenido. Use la IA para la estructura, con marcadores en vez de datos personales, y verifique partes, proceso, facultades y correo antes de enviarlo."
+        },
+        {
+          "question": "¿El poder especial enviado por correo necesita firma o presentación personal?",
+          "answer": "No, si se otorga por mensaje de datos según el artículo 5 de la Ley 2213 de 2022: basta la antefirma y se presume auténtico. Debe indicar el correo del apoderado inscrito en el Registro Nacional de Abogados."
+        },
+        {
+          "question": "¿Qué facultades hay que escribir de forma expresa?",
+          "answer": "Recibir, allanarse y disponer del derecho en litigio (art. 77 CGP), desistir de las pretensiones (art. 315 CGP) y transigir, con los bienes y derechos especificados (art. 2471 del Código Civil)."
+        },
+        {
+          "question": "¿Puedo sustituir un poder especial?",
+          "answer": "Sí, siempre que el poder no lo prohíba expresamente (art. 75 CGP). Quien sustituye puede reasumir el poder en cualquier momento, y con eso queda revocada la sustitución."
+        },
+        {
+          "question": "¿Cuándo produce efecto la renuncia al poder?",
+          "answer": "Cinco días después de presentar en el juzgado el memorial de renuncia, acompañado de la comunicación enviada al poderdante (art. 76 CGP)."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr002.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículos 73 a 77 (postulación, poderes, sustitución, terminación y facultades del apoderado)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr010.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículo 315 (quiénes no pueden desistir de las pretensiones)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2213_2022.html",
+      "title": "Secretaría del Senado – Ley 2213 de 2022, artículos 1 y 5 (objeto y poderes por mensaje de datos)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_civil_pr076.html",
+      "title": "Secretaría del Senado – Código Civil, artículo 2471 (poder especial para transigir)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1123_2007.html",
+      "title": "Secretaría del Senado – Ley 1123 de 2007, artículo 28 (deberes profesionales del abogado)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/ia-para-abogados/",
+      "title": "Wabog – IA para abogados (consultado el 23-dic-2026)"
+    }
+  ]
+}
