@@ -219,7 +219,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Según su página de IA para abogados (consultada el 10 de diciembre de 2026), Wabog vigila los procesos por su radicado en la Rama Judicial, Publicaciones Procesales, SAMAI y SIUGJ, lee cada auto nuevo, lo resume con el fragmento y la página de donde sale cada dato y avisa por WhatsApp o correo. Su Asistente IA busca jurisprudencia con enlaces para verificar cada fuente y redacta borradores (un derecho de petición, un memorial) que usted revisa. Tiene prueba gratis de 15 días."
+      "text": "Según su página de IA para abogados (consultada el 24 de diciembre de 2026), Wabog vigila los procesos por su radicado en la Rama Judicial, Publicaciones Procesales, SAMAI y SIUGJ, lee cada auto nuevo, lo resume con el fragmento y la página de donde sale cada dato y avisa por WhatsApp o correo. Orion, su chat, busca jurisprudencia, muestra las fuentes que consultó y le ayuda con la estructura y la redacción de apartes de un escrito. Tiene prueba gratis de 15 días."
     },
     {
       "type": "cta_pill",
@@ -301,7 +301,7 @@
     {
       "type": "embed",
       "url": "https://wabog.com/ia-para-abogados/",
-      "title": "Wabog – IA para abogados (consultado el 10-dic-2026)"
+      "title": "Wabog – IA para abogados (consultado el 24-dic-2026)"
     }
   ]
 }

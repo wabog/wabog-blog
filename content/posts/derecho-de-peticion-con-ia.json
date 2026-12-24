@@ -223,11 +223,11 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Borradores con IA para abogados en Wabog"
+      "text": "Ayuda con IA para sus escritos en Wabog"
     },
     {
       "type": "paragraph",
-      "text": "Según su página de IA para abogados (consultada el 12 de diciembre de 2026), el Asistente IA de Wabog redacta borradores como un derecho de petición, un poder o un memorial a partir de la descripción que usted le da, como documento de Google que puede copiar a su Drive o descargar en Word. Wabog lo presenta como un punto de partida: el abogado lo revisa, lo ajusta y lo radica. Además, vigila los procesos por su radicado y avisa por WhatsApp o correo. Tiene prueba gratis de 15 días."
+      "text": "Según su página de IA para abogados (consultada el 24 de diciembre de 2026), Orion, el chat de Wabog, propone la estructura, los argumentos y la redacción de apartes de un escrito, y lee los PDF que usted le adjunta. No entrega el documento final: el abogado lo arma, lo revisa y lo radica. Además, vigila los procesos por su radicado y avisa por WhatsApp o correo. Tiene prueba gratis de 15 días."
     },
     {
       "type": "cta_pill",
@@ -298,7 +298,7 @@
     {
       "type": "embed",
       "url": "https://wabog.com/ia-para-abogados/",
-      "title": "Wabog – IA para abogados (consultado el 12-dic-2026)"
+      "title": "Wabog – IA para abogados (consultado el 24-dic-2026)"
     }
   ]
 }
