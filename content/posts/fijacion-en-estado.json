@@ -1,0 +1,278 @@
+{
+  "slug": "fijacion-en-estado",
+  "title": "Fijación en estado: qué significa y desde cuándo corre",
+  "date": "2026-12-24",
+  "tags": [
+    {
+      "slug": "vigilancia-judicial",
+      "name": "Vigilancia judicial"
+    },
+    {
+      "slug": "panorama-juridico",
+      "name": "Panorama jurídico"
+    }
+  ],
+  "excerpt": "Fijación en estado: qué significa en un proceso, qué día queda notificada la parte, desde cuándo corren los términos y la ejecutoria, con un ejemplo.",
+  "coverImage": "/covers/fijacion-en-estado.webp",
+  "readingTime": 8,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "La fijación en estado es la forma en que el juzgado notifica los autos y sentencias que no deben notificarse de otra manera (art. 295 del CGP). El secretario incluye la providencia en el estado el día hábil siguiente a su fecha y, desde la Ley 2213 de 2022, el estado se fija virtualmente con la providencia insertada. La parte queda notificada el día de la fijación, el término que concede el auto empieza a correr el día hábil siguiente (art. 118) y, si nadie recurre, el auto queda en firme tres días después de notificado (art. 302)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Cuando en la consulta de un proceso aparece la anotación «Fijación estado», muchos clientes, e incluso algunos abogados, preguntan qué significa la fijación en estado y si hay que hacer algo. La respuesta corta: sí. Significa que el juez decidió algo y que esa decisión ya quedó notificada. Desde ese momento empiezan a correr los plazos. Esta guía explica, con el texto del Código General del Proceso (CGP), qué es la fijación en estado, qué día queda notificada la parte, desde cuándo corren los términos y la ejecutoria, y qué hacer si el estado tiene un error."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué significa fijación en estado en un proceso judicial"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según el artículo 289 del CGP, las providencias judiciales se dan a conocer a las partes por medio de notificaciones y, salvo excepciones, ninguna produce efectos antes de notificarse. La notificación por estado es la vía por defecto: el artículo 295 dice que los autos y sentencias que no deban notificarse de otra manera se notifican mediante anotación en estados que elabora el secretario."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fijar el estado es publicar esa lista. El mismo artículo 295 fija las reglas: la inserción en el estado se hace al día siguiente a la fecha de la providencia y la anotación debe indicar la clase de proceso, los nombres del demandante y del demandado (basta el primero con «y otros»), la fecha de la providencia y la fecha del estado. En la versión en papel, el estado se fijaba en un lugar visible de la secretaría al comenzar la primera hora hábil del día y se desfijaba al terminar la última. Por eso se habla de «fijación» y «desfijación»."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hoy el estado es electrónico. El artículo 9 de la Ley 2213 de 2022 dispone que las notificaciones por estado se fijan virtualmente, con inserción de la providencia, sin imprimirlas ni firmarlas, y que los estados se conservan en línea para consulta permanente. No se insertan las providencias que decretan medidas cautelares, las que mencionan a menores ni las que el juez sujete a reserva legal. Dónde se publican los estados de cada despacho lo explicamos aparte:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Estados electrónicos de la Rama Judicial: dónde consultarlos",
+      "href": "https://blog.wabog.com/estados-electronicos-rama-judicial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué providencias se notifican por estado"
+    },
+    {
+      "type": "paragraph",
+      "text": "Casi todas las que el juez dicta fuera de audiencia: autos de trámite, requerimientos, decisiones sobre pruebas, autos que resuelven recursos, que fijan fecha de audiencia o que aprueban una liquidación. Las excepciones son las que la ley manda notificar de otra forma:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Las que se dictan en audiencia, que quedan notificadas en estrados de inmediato (art. 294 del CGP).",
+        "El auto admisorio de la demanda y el mandamiento de pago frente al demandado, que se notifican personalmente (art. 290). Al demandante, en cambio, esos mismos autos se le notifican por estado antes que al demandado (art. 296, notificación mixta).",
+        "Las demás que la ley ordene notificar en forma personal."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "En lo contencioso administrativo la regla equivalente es el artículo 201 del CPACA: los autos que no requieren notificación personal se notifican en estados electrónicos que se insertan el día siguiente al auto, con la providencia, y además se envía un mensaje de datos al canal digital de los sujetos procesales."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Desde cuándo corren los términos después de la fijación en estado"
+    },
+    {
+      "type": "paragraph",
+      "text": "La parte queda notificada el día en que se fija el estado. El término que concede la providencia no empieza ese día sino el siguiente: según el artículo 118 del CGP, el término concedido fuera de audiencia corre a partir del día siguiente al de la notificación. Y solo cuentan los días hábiles."
+    },
+    {
+      "type": "image",
+      "src": "/images/fijacion-en-estado/del-auto-al-termino.webp",
+      "alt": "Línea de tiempo de una fijación en estado: el jueves 4 de febrero de 2027 el juez firma el auto, el viernes 5 se fija el estado y la parte queda notificada, el sábado y el domingo no cuentan, el lunes 8 es el día 1 del término y el miércoles 10 vence un término de tres días y queda la ejecutoria",
+      "caption": "Fecha del auto, fecha del estado y primer día del término son tres días distintos."
+    },
+    {
+      "type": "paragraph",
+      "text": "Un ejemplo con fechas de 2027: el juez firma el jueves 4 de febrero un auto que concede tres días para subsanar. El secretario lo fija en estado el viernes 5, y ese día la parte queda notificada. El sábado y el domingo no cuentan, así que el día 1 es el lunes 8, el día 2 el martes 9 y el término vence el miércoles 10 de febrero. Si el auto admitía reposición, ese también es el último día para presentarla, porque el artículo 318 da tres días desde la notificación del auto."
+    },
+    {
+      "type": "paragraph",
+      "text": "La ejecutoria sigue la misma cuenta. Según el artículo 302 del CGP, las providencias dictadas fuera de audiencia quedan ejecutoriadas tres días después de notificadas cuando no tienen recursos, cuando vencieron los términos sin que se interpusieran o cuando queda ejecutoriada la providencia que resuelve los recursos. Para los festivos, la vacancia y los términos de meses, está la guía completa:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Artículo 118 CGP: cómo contar términos judiciales",
+      "href": "https://blog.wabog.com/como-contar-terminos-judiciales/"
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "La fecha que manda es la del estado",
+      "text": "No cuente desde la fecha del auto ni desde el día en que la actuación apareció en la Consulta de Procesos Nacional Unificada. El parágrafo del artículo 295 del CGP dice que, cuando existan sistemas de información de la gestión judicial, la notificación por estado solo puede hacerse después de incorporar la información en ese sistema. El registro en la consulta da publicidad; la notificación es el estado."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fijación en estado, fijación en lista y «al despacho»"
+    },
+    {
+      "type": "paragraph",
+      "text": "En la consulta de procesos se ven anotaciones parecidas que significan cosas distintas. Confundirlas lleva a contar mal un plazo:"
+    },
+    {
+      "type": "image",
+      "src": "/images/fijacion-en-estado/estado-lista-despacho.webp",
+      "alt": "Comparación de tres anotaciones: la fijación en estado (art. 295) notifica un auto o sentencia y el término corre desde el día siguiente; la fijación en lista (art. 110) es el traslado de un escrito por tres días desde el día siguiente a la lista; y al despacho (art. 118) significa que el juez va a decidir y los términos no corren",
+      "caption": "Tres anotaciones que se confunden en la consulta de procesos."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Anotación",
+        "Qué significa"
+      ],
+      "rows": [
+        [
+          "Fijación en estado",
+          "Se notificó un auto o sentencia (art. 295). El término corre desde el día hábil siguiente"
+        ],
+        [
+          "Fijación en lista o traslado",
+          "Se corre traslado de un escrito, por regla general por tres días, que corren desde el día siguiente a la lista (art. 110)"
+        ],
+        [
+          "Al despacho",
+          "El expediente pasó al juez. Mientras esté al despacho no corren los términos (art. 118)"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "La fijación en lista no notifica una decisión: pone a disposición de las partes un escrito de la contraparte, como un recurso o unas excepciones, para que se pronuncien. Si la parte ya envió el escrito a las demás por canal digital, el parágrafo del artículo 9 de la Ley 2213 de 2022 permite prescindir del traslado por secretaría: se entiende hecho dos días hábiles después del envío. El significado de las demás anotaciones está en esta guía:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Actuaciones procesales: qué significa «al despacho» y más",
+      "href": "https://blog.wabog.com/actuaciones-procesales-significado/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué hacer si el estado no inserta la providencia o tiene un error"
+    },
+    {
+      "type": "paragraph",
+      "text": "Desde el Decreto 806 de 2020, hoy Ley 2213 de 2022, el estado electrónico debe traer la providencia. La guía de jurisprudencia «Servicio eficiente de justicia» de la Relatoría de la Sala de Casación Civil de la Corte Suprema reseña varias decisiones sobre el tema:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "En la STC11010-2020 (3 de diciembre de 2020), la Corte señaló que en los estados electrónicos no basta enunciar el sentido de la decisión: hay que adjuntar la providencia para que los interesados conozcan su argumentación y puedan ejercer sus recursos a tiempo.",
+        "En la STC5158-2020 (5 de agosto de 2020) y otras posteriores, precisó que la notificación por estado electrónico no exige enviar el auto al correo electrónico de la parte.",
+        "En la STC11279-2020 (10 de diciembre de 2020), indicó que tampoco hay que remitir un enlace al expediente: la norma solo exige insertar la providencia que se notifica.",
+        "En el AC5151-2021 (3 de noviembre de 2021), ordenó corregir y volver a practicar la notificación de un auto por un error mecanográfico de la secretaría en la publicación del estado."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ni el Decreto 806 ni la Ley 2213 dicen expresamente qué pasa si la providencia no se inserta. El Departamento de Derecho Procesal de la Universidad Externado plantea que el defecto puede alegarse por la vía de la nulidad procesal, si se cumplen sus presupuestos, y en casos extremos por tutela, pero también recuerda el deber de diligencia del apoderado: si el estado sale sin el documento, lo prudente es pedirlo de inmediato al despacho y dejar constancia, sin esperar a que el término venza."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo enterarse a tiempo de cada fijación en estado"
+    },
+    {
+      "type": "paragraph",
+      "text": "El estado dura un día y nadie avisa: la ley no obliga al juzgado a escribirle al abogado. Con un proceso basta revisar a diario. Con 50 o 100, repartidos entre Publicaciones Procesales, los micrositios, SAMAI y SIUGJ, la revisión manual es donde se pierden los términos."
+    },
+    {
+      "type": "paragraph",
+      "text": "Para eso existen los programas de vigilancia de procesos judiciales. Según wabog.com, Wabog revisa todos los días la Consulta de Procesos Nacional Unificada, el portal de Publicaciones Procesales (estados, traslados, fijaciones y edictos), SAMAI, SIUGJ y TYBA, y avisa por WhatsApp o correo cuando hay una actuación nueva, con un resumen del auto hecho con IA. Se puede probar 15 días gratis."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Vigilancia de procesos judiciales: software de vigilancia judicial para abogados",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Qué significa «fijación estado» en la consulta de procesos?",
+          "answer": "Que el juzgado notificó por estado una providencia, casi siempre un auto dictado fuera de audiencia. La parte queda notificada ese día y los términos que conceda la providencia empiezan a correr el día hábil siguiente (arts. 295 y 118 del CGP)."
+        },
+        {
+          "question": "¿La fijación en estado es lo mismo que la notificación?",
+          "answer": "Sí. La fijación del estado es el acto que notifica la providencia. Lo que no notifica es la anotación en la consulta de procesos ni la fecha del auto: el término se cuenta desde la fecha del estado."
+        },
+        {
+          "question": "¿Cuántos días después de la fijación en estado queda en firme un auto?",
+          "answer": "Si nadie lo recurre, tres días después de la notificación, contados en días hábiles desde el día siguiente al estado (art. 302 del CGP)."
+        },
+        {
+          "question": "¿El juzgado debe enviarme el auto al correo?",
+          "answer": "En la justicia ordinaria, no: según la Corte Suprema (STC5158-2020), la notificación por estado electrónico no exige enviar el auto al correo de la parte. En lo contencioso administrativo, el artículo 201 del CPACA sí ordena enviar un mensaje de datos al canal digital de los sujetos procesales."
+        },
+        {
+          "question": "¿Qué hago si el estado no trae la providencia?",
+          "answer": "Pídala de inmediato al despacho y deje constancia. Si la falta de inserción le impidió conocer la decisión, puede evaluar una nulidad procesal; no espere a que venza el término."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr010.html",
+      "title": "Secretaría del Senado – Código General del Proceso, arts. 294, 295, 296 y 302: notificación en estrados, por estado, mixta y ejecutoria"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr009.html",
+      "title": "Secretaría del Senado – Código General del Proceso, arts. 289 y 290: notificación de las providencias y notificación personal"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr004.html",
+      "title": "Secretaría del Senado – Código General del Proceso, art. 118: cómputo de términos"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr003.html",
+      "title": "Secretaría del Senado – Código General del Proceso, art. 110: traslados"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr011.html",
+      "title": "Secretaría del Senado – Código General del Proceso, art. 318: recurso de reposición"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2213_2022.html",
+      "title": "Secretaría del Senado – Ley 2213 de 2022, art. 9: notificación por estado y traslados"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1437_2011_pr004.html",
+      "title": "Secretaría del Senado – CPACA (Ley 1437 de 2011), art. 201: notificaciones por estado"
+    },
+    {
+      "type": "embed",
+      "url": "https://cortesuprema.gov.co/corte/wp-content/uploads/2022/08/SERVICIO-EFICIENTE-DE-JUSTICIA-TIC-P.pdf",
+      "title": "Corte Suprema de Justicia – Relatoría Sala de Casación Civil: guía «Servicio eficiente de justicia», notificación por estado electrónico"
+    },
+    {
+      "type": "embed",
+      "url": "https://procesal.uexternado.edu.co/a-proposito-de-los-estados-electronicos-en-tiempos-de-pandemia/",
+      "title": "Universidad Externado – A propósito de los estados electrónicos en tiempos de pandemia"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/vigilancia-judicial/",
+      "title": "Wabog – Software de vigilancia judicial (consultado el 24-dic-2026)"
+    }
+  ]
+}
