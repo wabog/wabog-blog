@@ -202,7 +202,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Según su sitio web (consultado el 23 de noviembre de 2026), vLex describe Vincent AI como una herramienta que busca jurisprudencia, normas y doctrina en su base de datos y entrega respuestas con citas. En el caso de Wabog, su página de IA para abogados indica que todos los planes incluyen consultas de jurisprudencia y generación de documentos, que la IA lee cada auto nuevo de los procesos que usted vigila y que junto a cada dato muestra el fragmento y la página de donde sale."
+      "text": "Según su sitio web (consultado el 23 de noviembre de 2026), vLex describe Vincent AI como una herramienta que busca jurisprudencia, normas y doctrina en su base de datos y entrega respuestas con citas. En el caso de Wabog, su página de IA para abogados (consultada el 24 de diciembre de 2026) indica que todos los planes pagos incluyen a Orion, el chat que consulta jurisprudencia y muestra sus fuentes, que la IA lee cada auto nuevo de los procesos que usted vigila y que junto a cada dato muestra el fragmento y la página de donde sale."
     },
     {
       "type": "cta_pill",
@@ -322,7 +322,7 @@
     {
       "type": "embed",
       "url": "https://wabog.com/ia-para-abogados/",
-      "title": "Wabog – IA para abogados (consultado el 23-nov-2026)"
+      "title": "Wabog – IA para abogados (consultado el 24-dic-2026)"
     }
   ]
 }
