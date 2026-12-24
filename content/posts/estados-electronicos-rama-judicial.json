@@ -148,6 +148,11 @@
       ]
     },
     {
+      "type": "cta_pill",
+      "label": "Fijación en estado: qué significa y desde cuándo corre",
+      "href": "https://blog.wabog.com/fijacion-en-estado/"
+    },
+    {
       "type": "paragraph",
       "text": "Los traslados tienen una regla especial. Según el artículo 9 de la Ley 2213 de 2022, cuando una parte acredita que envió su escrito a las demás por un canal digital, no hace falta el traslado por secretaría: se entiende hecho dos días hábiles después del envío y el término empieza a correr al día siguiente. Lo explicamos en la guía de notificación electrónica:"
     },

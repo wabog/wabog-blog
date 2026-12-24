@@ -109,6 +109,11 @@
       "href": "https://blog.wabog.com/estados-electronicos-rama-judicial/"
     },
     {
+      "type": "cta_pill",
+      "label": "Fijación en estado: qué significa y desde cuándo corre el término",
+      "href": "https://blog.wabog.com/fijacion-en-estado/"
+    },
+    {
       "type": "heading",
       "level": 3,
       "text": "Traslado y fijación en lista"
