@@ -1,0 +1,314 @@
+{
+  "slug": "liquidacion-del-credito-con-ia",
+  "title": "Liquidación del crédito con IA: cómo hacerla y verificarla",
+  "date": "2026-12-25",
+  "tags": [
+    {
+      "slug": "ia-legal",
+      "name": "IA para abogados"
+    },
+    {
+      "slug": "legaltech",
+      "name": "LegalTech"
+    }
+  ],
+  "excerpt": "Liquidación del crédito con IA: qué exige el art. 446 del CGP, cómo liquidar intereses y abonos, un prompt para la tabla y qué verificar antes de radicar.",
+  "coverImage": "/covers/liquidacion-del-credito-con-ia.webp",
+  "readingTime": 9,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "La liquidación del crédito con IA ahorra horas en una cartera ejecutiva, pero la cuenta la firma usted. El art. 446 del CGP permite presentarla a cualquiera de las partes cuando queda ejecutoriado el auto que ordena seguir adelante la ejecución, con capital e intereses causados hasta la fecha de presentación; la otra parte tiene 3 días para objetarla, y solo puede hacerlo con una liquidación alternativa. La IA arma la tabla; usted verifica las fechas de corte, la tasa certificada de cada mes (en diciembre de 2026, máximo 29,27 % E.A. para consumo y ordinario), la imputación de abonos y que no haya interés sobre interés."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hacer la liquidación del crédito con IA es una de las tareas que más tiempo le devuelve a un despacho de cobro: es repetitiva, sigue reglas fijas y se hace en cada proceso, a veces varias veces. También es donde un error sale caro. Una tasa mal tomada, un abono imputado al capital o un mes con intereses compuestos bastan para que la contraparte objete y el juez modifique la cuenta. Esta guía explica qué exige el artículo 446 del Código General del Proceso (CGP), cómo se calculan los intereses moratorios, cómo pedirle la tabla a la IA y qué revisar antes de radicarla."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué es la liquidación del crédito y cuándo se presenta"
+    },
+    {
+      "type": "paragraph",
+      "text": "La liquidación del crédito es el estado de cuenta del proceso ejecutivo: cuánto capital se debe y cuántos intereses se han causado según el mandamiento de pago. Según el artículo 440 del CGP, si el ejecutado no propone excepciones a tiempo, el juez ordena seguir adelante la ejecución, practicar la liquidación del crédito y condenar en costas."
+    },
+    {
+      "type": "paragraph",
+      "text": "El numeral 1 del artículo 446 fija el momento: una vez ejecutoriado el auto que ordena seguir adelante la ejecución, o notificada la sentencia que resuelve las excepciones (si no es totalmente favorable al ejecutado), cualquiera de las partes puede presentar la liquidación «con especificación del capital y de los intereses causados hasta la fecha de su presentación», de acuerdo con lo dispuesto en el mandamiento ejecutivo y con los documentos que la sustenten, si hacen falta."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dos consecuencias prácticas: la fecha de corte es la de presentación, no la de la demanda, y la liquidación no puede ir más allá de lo que ordenó el mandamiento. Si el mandamiento fijó intereses desde una fecha o a una tasa, la tabla parte de ahí."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Demanda ejecutiva con IA: cómo redactarla paso a paso",
+      "href": "https://blog.wabog.com/demanda-ejecutiva-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "El trámite del artículo 446, paso a paso"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Traslado: de la liquidación se da traslado a la otra parte en la forma del artículo 110 del CGP, por 3 días. Ese traslado se surte en secretaría, sin auto, y se incluye en una lista que queda un día a disposición de las partes; el término corre desde el día siguiente.",
+        "Objeciones: dentro del traslado solo se pueden objetar aspectos del estado de cuenta, y quien objeta debe acompañar, so pena de rechazo, una liquidación alternativa que precise los errores puntuales de la objetada.",
+        "Decisión: vencido el traslado, el juez aprueba o modifica la liquidación por auto. Ese auto solo es apelable cuando resuelve una objeción o altera de oficio la cuenta; el recurso va en el efecto diferido y no impide el remate ni la entrega de dineros en la parte no apelada.",
+        "Actualización: cuando la ley lo prevé, la liquidación se actualiza por el mismo trámite, tomando como base la que esté en firme."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/images/liquidacion-del-credito-con-ia/tramite-liquidacion-credito.webp",
+      "alt": "Trámite de la liquidación del crédito según el artículo 446 del CGP: 1. presentarla, cualquier parte, ya en firme la orden de seguir adelante; 2. traslado de 3 días, se objeta solo con una liquidación alternativa; 3. auto del juez que aprueba o modifica la cuenta; 4. actualizarla sobre la última liquidación en firme.",
+      "caption": "Los cuatro momentos del art. 446 del CGP."
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 447 explica por qué importa tenerla al día: cuando lo embargado es dinero, el juez ordena entregarlo al acreedor hasta el valor liquidado una vez queda ejecutoriado el auto que aprueba cada liquidación."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo se liquidan los intereses moratorios"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "La tasa: pactada, legal o la máxima certificada"
+    },
+    {
+      "type": "paragraph",
+      "text": "En los negocios mercantiles, el artículo 884 del Código de Comercio dice que, si las partes no estipularon el interés moratorio, este equivale a una y media veces el interés bancario corriente, y que si se cobra por encima de ese monto el acreedor pierde todos los intereses. El interés bancario corriente se prueba con la certificación de la Superintendencia Financiera."
+    },
+    {
+      "type": "paragraph",
+      "text": "En las obligaciones civiles, el artículo 1617 del Código Civil dispone que se siguen debiendo los intereses convencionales si se pactó un interés superior al legal, o empiezan a deberse los legales en caso contrario; el mismo artículo fija el interés legal en el seis por ciento anual. Por eso el primer dato que necesita la IA no es una tasa, sino qué dice el título y qué ordenó el mandamiento."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "La tasa de cada mes, con su fuente"
+    },
+    {
+      "type": "paragraph",
+      "text": "La certificación cambia cada mes, así que una mora de un año se liquida con doce tasas distintas. Para diciembre de 2026, la Superintendencia Financiera expidió la Resolución 1908 del 30 de noviembre: certificó el interés bancario corriente del crédito de consumo y ordinario en 19,51 % efectivo anual, y la propia entidad publica en el mismo comunicado que el interés remuneratorio y de mora máximo y la usura para esa modalidad quedan en 29,27 % efectivo anual, vigentes del 1 al 31 de diciembre de 2026. La tasa de enero de 2027 todavía no estaba certificada al 25 de diciembre: no la use hasta que salga la resolución."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Modalidad (dic. 2026)",
+        "Interés bancario corriente",
+        "Mora máxima y usura"
+      ],
+      "rows": [
+        [
+          "Consumo y ordinario",
+          "19,51 %",
+          "29,27 %"
+        ],
+        [
+          "Consumo de bajo monto",
+          "48,79 %",
+          "73,19 %"
+        ],
+        [
+          "Productivo de mayor monto",
+          "29,15 %",
+          "43,73 %"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Fuente: comunicado de la Superintendencia Financiera sobre la Resolución 1908 de 2026. Tasas efectivas anuales."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Ejemplo: un mes de mora con la tasa de diciembre"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las tasas se certifican en efectivo anual, pero la liquidación se hace por meses o por días. La conversión a tasa mensual equivalente es (1 + tasa E.A.) elevado a 1/12, menos 1. Con 29,27 % E.A. da cerca de 2,1625 % mensual. Sobre un capital de 10.000.000 de pesos, un mes completo de mora a la tasa máxima de diciembre de 2026 suma unos 216.249 pesos de intereses. Para fracciones de mes se usa el mismo cálculo con el exponente días/365; lo importante es aplicar un solo método en toda la tabla y explicarlo."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Los abonos: primero a intereses"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 1653 del Código Civil dice que, si se deben capital e intereses, el pago se imputa primero a los intereses, salvo que el acreedor consienta expresamente en imputarlo al capital. Siguiendo el ejemplo: si el deudor abonó 500.000 pesos al final de ese mes, 216.249 cubren los intereses y los 283.751 restantes bajan el capital a 9.716.249 pesos, que es la base del mes siguiente. Ojo con el inciso segundo: si el acreedor da carta de pago del capital sin mencionar los intereses, estos se presumen pagados."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Sin interés sobre interés"
+    },
+    {
+      "type": "paragraph",
+      "text": "El numeral 3 del artículo 1617 del Código Civil dice que los intereses atrasados no producen interés. En materia mercantil, el artículo 886 del Código de Comercio solo permite que los intereses pendientes produzcan intereses desde la demanda judicial o por acuerdo posterior al vencimiento, y siempre que se deban con al menos un año de anterioridad. Una hoja de cálculo o una IA que capitalice la mora mes a mes infla la cuenta: es de los primeros errores que busca quien objeta."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Tasa de usura: cómo liquidar la mora mes a mes",
+      "href": "https://blog.wabog.com/tasa-de-usura-noviembre-2026/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo hacer la liquidación del crédito con IA"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Reúna el mandamiento de pago, el auto que ordena seguir adelante la ejecución y la relación de abonos con sus fechas.",
+        "Descargue de la Superintendencia Financiera la tasa certificada de cada mes del periodo, en la modalidad que corresponda al crédito.",
+        "Pídale a la IA la tabla con datos anonimizados, como en la instrucción de abajo. No pegue nombres ni cédulas del deudor.",
+        "Pídale que muestre la fórmula de cada fila, para poder rehacer el cálculo en su hoja de cálculo.",
+        "Verifique el resultado con la lista de la siguiente sección y redacte el memorial con la cifra comprobada."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Esta instrucción sirve para el paso 3:"
+    },
+    {
+      "type": "code",
+      "lang": "text",
+      "code": "Actúa como abogado\nlitigante en Colombia.\nPrepara la liquidación\ndel crédito (art. 446\nCGP) en una tabla.\nDatos:\nCapital: [VALOR]\nMora desde: [FECHA]\nCorte: [FECHA]\nTasas por mes:\n[MES] [TASA E.A.]\nAbonos:\n[FECHA] [VALOR]\nReglas:\n- Abono primero a\nintereses (1653 C.C.).\n- Tasa mensual =\n(1+E.A.)^(1/12)-1.\n- Interés simple\nsobre el capital.\n- No capitalices\nintereses.\n- No inventes tasas.\n- Muestra fórmulas\ny una fila por mes."
+    },
+    {
+      "type": "paragraph",
+      "text": "Las tres últimas reglas evitan los errores más comunes de los asistentes: inventar una tasa «aproximada» cuando no se la dan, aplicar interés compuesto y entregar un total sin el desarrollo. Si la herramienta no puede mostrar el cálculo, la tabla no sirve para radicar: la contraparte tiene derecho a revisarla y el juez a modificarla."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Cobro jurídico con IA: qué automatizar en una cartera",
+      "href": "https://blog.wabog.com/cobro-juridico-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué verificar antes de radicar la liquidación"
+    },
+    {
+      "type": "image",
+      "src": "/images/liquidacion-del-credito-con-ia/checklist-liquidacion-credito.webp",
+      "alt": "Antes de radicar la liquidación, lo que revisa usted y no la IA: 1. fechas de corte, desde la mora hasta la fecha de presentación; 2. tasa de cada mes, certificada por la Superfinanciera, sin pasar el tope; 3. abonos, primero a intereses y luego a capital según el art. 1653 del Código Civil; 4. sin interés sobre interés ni capitalizar la mora mes a mes.",
+      "caption": "Cuatro revisiones que no se le delegan a la IA."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Fechas: la mora empieza donde lo dice el mandamiento y el corte es la fecha de presentación (art. 446, num. 1).",
+        "Tasas: una por mes, de la modalidad correcta, con la resolución de la Superintendencia Financiera a la mano; ninguna por encima del máximo de mora certificado (art. 884 C. Co.).",
+        "Abonos: cada uno con su fecha, imputado primero a intereses (art. 1653 C.C.).",
+        "Capital: el del mandamiento, sin sumarle intereses vencidos (art. 1617 C.C. y art. 886 C. Co.).",
+        "Si es una actualización: parte de la última liquidación en firme, no de cero (art. 446, num. 4).",
+        "Si usted es quien objeta: acompañe la liquidación alternativa con los errores puntuales; sin ella, la objeción se rechaza (art. 446, num. 2)."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Después de radicar: traslado, auto y seguimiento"
+    },
+    {
+      "type": "paragraph",
+      "text": "Radicada la liquidación, lo que sigue son plazos cortos: la lista de traslado, los 3 días para objetar y el auto que la aprueba o la modifica, con su posible apelación. En una cartera con cientos de procesos, enterarse tarde de ese auto significa no recurrir a tiempo o retrasar la entrega de los dineros embargados."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ahí encaja una herramienta de vigilancia con IA. Wabog revisa los procesos todos los días en la Rama Judicial, Publicaciones Procesales, SAMAI, SIUGJ y TYBA, lee cada auto nuevo y avisa por WhatsApp o correo con el resumen y la fuente de cada dato; en Orion, su chat, se puede preguntar qué ordenó un auto y calcular términos. La liquidación la sigue preparando y firmando el abogado."
+    },
+    {
+      "type": "cta_pill",
+      "label": "IA para abogados: del auto que aprueba la liquidación a tu agenda",
+      "href": "https://wabog.com/ia-para-abogados/"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Requisitos formales del título ejecutivo: qué cambió",
+      "href": "https://blog.wabog.com/requisitos-formales-titulo-ejecutivo/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Quién presenta la liquidación del crédito?",
+          "answer": "Cualquiera de las partes, según el art. 446 del CGP. En la práctica suele hacerlo el ejecutante, pero el ejecutado también puede presentarla."
+        },
+        {
+          "question": "¿Cuándo se puede presentar la liquidación del crédito?",
+          "answer": "Cuando queda ejecutoriado el auto que ordena seguir adelante la ejecución, o notificada la sentencia que resuelve las excepciones si no es totalmente favorable al ejecutado (art. 446, num. 1, CGP)."
+        },
+        {
+          "question": "¿Cuánto tiempo hay para objetar la liquidación del crédito?",
+          "answer": "Tres días de traslado, que se surte en secretaría según el art. 110 del CGP. La objeción solo puede referirse al estado de cuenta y debe ir con una liquidación alternativa; si no, se rechaza."
+        },
+        {
+          "question": "¿Qué tasa de interés de mora se usa?",
+          "answer": "La que ordenó el mandamiento según el título. En créditos mercantiles sin tasa pactada, una y media veces el interés bancario corriente certificado (art. 884 C. Co.). En diciembre de 2026, el máximo para consumo y ordinario fue 29,27 % E.A. (Res. 1908 de 2026)."
+        },
+        {
+          "question": "¿Puedo usar ChatGPT u otra IA para liquidar el crédito?",
+          "answer": "Sí, como ayuda para armar la tabla, siempre con datos anonimizados y pidiéndole que muestre las fórmulas. La cifra que va al memorial debe estar verificada por el abogado con las tasas oficiales de cada mes."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr015.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículos 440, 446 y 447 (seguir adelante la ejecución, liquidación del crédito y entrega de dineros)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr003.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículo 110 (traslados)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_civil_pr049.html",
+      "title": "Secretaría del Senado – Código Civil, artículo 1617 (indemnización por mora en obligaciones de dinero)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_civil_pr051.html",
+      "title": "Secretaría del Senado – Código Civil, artículo 1653 (imputación del pago a intereses)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_comercio_pr027.html",
+      "title": "Secretaría del Senado – Código de Comercio, artículos 884 y 886 (límite de intereses y anatocismo)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.superfinanciera.gov.co/publicaciones/10116342/",
+      "title": "Superintendencia Financiera – Certifica el interés bancario corriente para diciembre de 2026, Resolución 1908 (consultado el 25-dic-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/ia-para-abogados/",
+      "title": "Wabog – IA para abogados (consultado el 25-dic-2026)"
+    }
+  ]
+}
