@@ -154,6 +154,11 @@
       "text": "Revise si el proceso está en SIUGJ. Si lo está, el despacho puede exigir que el memorial se registre en la plataforma. Guarde siempre el acuse que genera el sistema."
     },
     {
+      "type": "cta_pill",
+      "label": "Expediente digital Rama Judicial: cómo consultarlo y qué hacer si el enlace venció",
+      "href": "https://blog.wabog.com/expediente-digital/"
+    },
+    {
       "type": "heading",
       "level": 2,
       "text": "Por qué su proceso no aparece en SIUGJ"

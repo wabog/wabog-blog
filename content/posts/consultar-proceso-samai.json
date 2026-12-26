@@ -146,6 +146,11 @@
       "text": "En la consulta pública solo se pueden descargar los documentos que el despacho dejó visibles para el público. Según el manual de sujetos procesales del Consejo de Estado, quien se registra como abogado o parte puede ver los procesos en los que figura, pero los permisos para hacer trámites en cada uno se otorgan de forma individual. Si necesita un expediente con acceso especial y el proceso está en el Consejo de Estado, el camino es pedir el acceso por la Ventanilla Virtual; en los tribunales y juzgados, cada despacho publica cómo hacerlo."
     },
     {
+      "type": "cta_pill",
+      "label": "Expediente digital Rama Judicial: cómo consultarlo y qué hacer si el enlace venció",
+      "href": "https://blog.wabog.com/expediente-digital/"
+    },
+    {
       "type": "callout",
       "tone": "info",
       "title": "Antes de radicar un memorial",
