@@ -1,0 +1,334 @@
+{
+  "slug": "expediente-digital",
+  "title": "Expediente digital Rama Judicial: cómo consultarlo",
+  "date": "2026-12-26",
+  "tags": [
+    {
+      "slug": "vigilancia-judicial",
+      "name": "Vigilancia judicial"
+    }
+  ],
+  "excerpt": "Expediente digital de la Rama Judicial: cómo pedir el enlace al juzgado, verlo en SAMAI o SIUGJ y qué hacer si el enlace venció o no abre. Con checklist.",
+  "coverImage": "/covers/expediente-digital.webp",
+  "readingTime": 8,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "El expediente digital es el conjunto de documentos electrónicos de un proceso. No está en la Consulta de Procesos Nacional Unificada, que solo muestra actuaciones: según el sistema del despacho, se ve con un enlace que el juzgado comparte (OneDrive o SharePoint), en SAMAI con acceso pedido por la Ventanilla Virtual o en SIUGJ como usuario externo. Lo pueden examinar las partes, sus apoderados y dependientes autorizados (art. 123 del CGP). Los vínculos de OneDrive que envía la Rama vencen a los 180 días: si no abre, pida el reenvío por escrito con el radicado."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ver el expediente digital de un proceso en la Rama Judicial no es tan simple como buscar el radicado. La consulta de procesos dice qué pasó, pero no entrega la demanda, la contestación ni el auto completo. Esos documentos están en el expediente electrónico, y dónde se consultan depende del sistema que use cada despacho. Esta guía explica qué es, cómo pedir el acceso o el enlace, dónde se ve en cada plataforma y qué hacer cuando el enlace no abre."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué es el expediente digital de un proceso"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 122 del Código General del Proceso (CGP) dice que de cada proceso se forma un expediente con la demanda, la contestación y los demás documentos, y que en los juzgados donde esté implementado el Plan de Justicia Digital el expediente estará conformado íntegramente por mensajes de datos. El artículo 103 encarga a ese plan las herramientas para formar y gestionar expedientes digitales y litigar en línea, de forma gradual por despachos o zonas."
+    },
+    {
+      "type": "paragraph",
+      "text": "La Ley 2213 de 2022 lo hizo cotidiano. Su artículo 4 prevé que, cuando no haya acceso al expediente físico, el juez y los sujetos procesales colaboren aportando por cualquier medio las piezas que tengan, y permite a los despachos usar expedientes digitales de forma híbrida. El Consejo Superior de la Judicatura fijó cómo se arman: el Protocolo para la gestión de documentos electrónicos, digitalización y conformación del expediente (Circular PCSJC20-27 de 2020, actualizado por la Circular PCSJC21-6 del 18 de febrero de 2021) exige carpetas electrónicas con nombres estándar y un índice electrónico por expediente."
+    },
+    {
+      "type": "paragraph",
+      "text": "El índice es la puerta de entrada. El manual de uso del expediente digital del Juzgado Promiscuo Municipal de Chivatá, publicado en ramajudicial.gov.co, muestra cómo se ve: una carpeta con el número de 23 dígitos, el índice con las partes y la lista de documentos en orden cronológico (nombre, fecha de creación, fecha de incorporación) y un enlace que abre cada documento."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hacia dónde va todo: la Circular PCSJC24-23 del 26 de julio de 2024 adoptó el Sistema de Gestión Documental Electrónica (SGDE), un componente del SIUGJ, como sistema obligatorio en todas las jurisdicciones, con despliegue gradual y la meta de que en 2025 todos los despachos gestionaran allí sus expedientes. La misma circular reconoce que los expedientes digitalizados han estado en repositorios temporales y de transición como OneDrive, SharePoint, Gestor Proceso, Azure y BestDoc. Por eso un abogado con varios procesos encuentra expedientes en lugares distintos."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Expediente digital y consulta de procesos no son lo mismo"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Consulta de Procesos Nacional Unificada (CPNU) y TYBA muestran el registro de actuaciones que hace el despacho: fecha, nombre de la actuación y anotación. Sirven para saber que hubo un auto o que el expediente pasó «al despacho», pero no son el expediente. Para leer la providencia hay que ir al estado electrónico del día o al expediente."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dónde",
+        "Qué muestra",
+        "Cómo se accede"
+      ],
+      "rows": [
+        [
+          "CPNU y TYBA",
+          "Actuaciones registradas, sin documentos",
+          "Consulta pública por radicado"
+        ],
+        [
+          "Estado electrónico",
+          "La providencia notificada ese día",
+          "Consulta pública en Publicaciones Procesales o el micrositio"
+        ],
+        [
+          "Enlace del despacho (OneDrive o SharePoint)",
+          "Carpeta del expediente con su índice",
+          "Enlace que el juzgado envía al correo del interesado"
+        ],
+        [
+          "SAMAI",
+          "Expediente de la jurisdicción contencioso administrativa",
+          "Usuario y acceso pedido por la Ventanilla Virtual"
+        ],
+        [
+          "SIUGJ (SGDE)",
+          "Documentos del proceso, audiencias y escritos",
+          "Usuario externo y solicitud de acceso al proceso"
+        ]
+      ]
+    },
+    {
+      "type": "cta_pill",
+      "label": "Actuaciones procesales: qué significa «al despacho» y más",
+      "href": "https://blog.wabog.com/actuaciones-procesales-significado/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo ver el expediente digital según el sistema del despacho"
+    },
+    {
+      "type": "image",
+      "src": "/images/expediente-digital/donde-esta-el-expediente.webp",
+      "alt": "Esquema de dónde está el expediente digital: el enlace del despacho en OneDrive o SharePoint llega por correo; en SAMAI se pide el acceso por la Ventanilla Virtual; en SIUGJ se registra como usuario externo y solicita acceso; la CPNU solo muestra actuaciones, no documentos.",
+      "caption": "Dónde se consulta el expediente según el sistema del despacho."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Juzgados que comparten el expediente por enlace"
+    },
+    {
+      "type": "paragraph",
+      "text": "Muchos juzgados de la jurisdicción ordinaria llevan el expediente en una carpeta de OneDrive o SharePoint y dan acceso enviando un enlace. Una cartilla «ABC Expediente Digital» publicada en ramajudicial.gov.co, para los despachos de Florencia y del Caquetá, lo describe así: los juzgados notifican a los correos que figuran en el proceso y por ese mismo medio dan los permisos para consultarlo, con un link que permite ver su estado en tiempo real."
+    },
+    {
+      "type": "paragraph",
+      "text": "El enlace no llega solo a cualquiera. Según el artículo 123 del CGP, el expediente lo pueden examinar las partes, sus apoderados y los dependientes autorizados por escrito; los abogados inscritos que no son apoderados, una vez notificado el demandado; los auxiliares de la justicia en lo de su cargo; y algunos otros. Quien tiene pendiente una notificación personal solo puede verlo después de notificado."
+    },
+    {
+      "type": "paragraph",
+      "text": "Para pedirlo, escriba al correo del despacho desde el correo que registró en el proceso, que en el poder debe coincidir con el inscrito en el Registro Nacional de Abogados (art. 5 de la Ley 2213). El artículo 103 del CGP presume auténticos los memoriales enviados desde el correo suministrado en el proceso. Indique el radicado de 23 dígitos, las partes, su calidad (apoderado, parte, dependiente) y el correo al que quiere recibir el acceso."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Cómo radicar un memorial: SAMAI, SIUGJ y correo",
+      "href": "https://blog.wabog.com/como-radicar-un-memorial/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "SAMAI: acceso por la Ventanilla Virtual"
+    },
+    {
+      "type": "paragraph",
+      "text": "En la jurisdicción de lo contencioso administrativo, el expediente está en SAMAI. La Ventanilla Virtual del Consejo de Estado tiene una opción «Acceso a expedientes» para solicitar acceso o seguimiento sobre documentos y expediente digital, junto a las de memoriales y copias. Los permisos se dan proceso por proceso, así que tener usuario no basta: hay que pedir el acceso a cada expediente."
+    },
+    {
+      "type": "cta_pill",
+      "label": "SAMAI consulta de procesos por radicado, nombre y estados",
+      "href": "https://blog.wabog.com/consultar-proceso-samai/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "SIUGJ y el SGDE: solicitud de acceso como usuario externo"
+    },
+    {
+      "type": "paragraph",
+      "text": "En los despachos que ya migraron a SIUGJ, la consulta pública muestra lo que el despacho deja visible. La guía de la Rama Judicial para usuarios externos explica el trámite: con usuario y contraseña, en el menú «Trámites» se elige «Solicitud de Acceso al Proceso Judicial», se registra una nueva solicitud con el número del proceso, se adjunta el documento de solicitud y se envía. Con el acceso aprobado, el proceso muestra tres pestañas: documentos del proceso (incluidas las providencias), audiencias y actuaciones o escritos, desde donde también se radican memoriales."
+    },
+    {
+      "type": "cta_pill",
+      "label": "SIUGJ consulta de procesos por radicado, cédula y nombre",
+      "href": "https://blog.wabog.com/consultar-proceso-siugj/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Superintendencias con funciones jurisdiccionales"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los procesos que tramitan las superintendencias no pasan por los sistemas de la Rama. La Superintendencia de Sociedades publica estados, traslados y avisos en su Baranda Virtual. La Superintendencia Financiera indica que quien demandó a una entidad vigilada puede revisar su proceso en la página web, en «Consumidor Financiero», enlace «Consulta expediente», o en la Secretaría de la Delegatura para Funciones Jurisdiccionales."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué hacer si el enlace del expediente venció o no abre"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una guía del Centro de Documentación Judicial (CENDOJ) sobre el correo de Office 365 explica que, en la Rama Judicial, un archivo compartido como vínculo de OneDrive tiene una vigencia de 180 días: después no descarga y hay que volver a enviarlo. Antes de dar el expediente por perdido, revise esto:"
+    },
+    {
+      "type": "image",
+      "src": "/images/expediente-digital/si-el-enlace-no-abre.webp",
+      "alt": "Lista de qué hacer si el enlace del expediente no abre: abrirlo con el correo al que se compartió, recordar que los vínculos de OneDrive de la Rama vencen a los 180 días, pedir el reenvío por escrito con el radicado, revisar si el proceso migró a SIUGJ o SAMAI y guardar copia de las piezas clave.",
+      "caption": "Cinco pasos antes de dar por perdido el acceso al expediente."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Ábralo con la misma cuenta de correo a la que se compartió. Si lo abre con otra, el sistema puede pedirle permiso.",
+        "Si pasaron más de 180 días desde el envío, pida que se lo compartan de nuevo.",
+        "Haga la solicitud por escrito, con el radicado y su calidad en el proceso. A petición verbal, el secretario expide copias sin necesidad de auto, salvo reserva (art. 114 del CGP).",
+        "Revise en la consulta de procesos si el expediente cambió de sistema o de despacho: un proceso que migró a SIUGJ o que se remitió a otra instancia puede tener otro acceso.",
+        "Descargue y guarde las piezas clave (demanda, contestación, autos importantes): el enlace puede cambiar, su copia no."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "No todo lo que hay en el expediente se publica",
+      "text": "El artículo 9 de la Ley 2213 manda no insertar en el estado electrónico las providencias que decretan medidas cautelares o mencionan a menores, ni las sujetas a reserva. Si el estado anuncia un auto que no puede leer, la vía es el expediente, con acceso autorizado."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Checklist para pedir el expediente digital"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Identifique el sistema del despacho en la consulta de procesos: CPNU o TYBA, SAMAI o SIUGJ.",
+        "Confirme que puede examinarlo según el artículo 123 del CGP y que no tiene una notificación personal pendiente.",
+        "Escriba desde el correo registrado en el proceso, con el radicado de 23 dígitos, las partes y su calidad.",
+        "En SAMAI, pida el acceso en la Ventanilla Virtual; en SIUGJ, use «Solicitud de Acceso al Proceso Judicial».",
+        "Cuando reciba el acceso, abra primero el índice electrónico y compárelo con las actuaciones de la consulta.",
+        "Anote la fecha en que recibió el enlace para pedir uno nuevo antes de que venza."
+      ]
+    },
+    {
+      "type": "cta_pill",
+      "label": "Dependiente judicial: funciones, autorización y vigilancia",
+      "href": "https://blog.wabog.com/dependiente-judicial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Vigilar el proceso sin abrir el expediente todos los días"
+    },
+    {
+      "type": "paragraph",
+      "text": "El expediente sirve para leer; para enterarse a tiempo de que hay algo nuevo sirve la vigilancia diaria, que con decenas de procesos en varios portales es donde se escapan los términos."
+    },
+    {
+      "type": "paragraph",
+      "text": "Según wabog.com, Wabog revisa todos los días la Consulta de Procesos Nacional Unificada, Publicaciones Procesales (estados, traslados, fijaciones y edictos), SAMAI, SIUGJ, TYBA y los casos de la Fiscalía, y avisa por WhatsApp o correo cuando hay una actuación nueva, con un resumen del auto hecho con IA. Trabaja solo con información pública: ve lo que el despacho publica en estados y traslados, nunca el expediente reservado. Tiene prueba gratis de 15 días."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Vigilancia de procesos judiciales: software de vigilancia judicial para abogados",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Cómo consulto el expediente digital de un proceso en la Rama Judicial?",
+          "answer": "Depende del sistema del despacho. En juzgados que usan OneDrive o SharePoint, pidiendo el enlace por correo; en SAMAI, solicitando el acceso por la Ventanilla Virtual del Consejo de Estado; en SIUGJ, registrándose como usuario externo y usando la opción «Solicitud de Acceso al Proceso Judicial». La Consulta de Procesos Nacional Unificada solo muestra actuaciones."
+        },
+        {
+          "question": "¿Por qué el enlace del expediente ya no abre?",
+          "answer": "Puede haber vencido: según una guía del CENDOJ, los archivos que la Rama comparte como vínculo de OneDrive están disponibles 180 días. También puede que lo esté abriendo con un correo distinto al que se compartió o que el proceso haya cambiado de sistema. Pida el reenvío por escrito con el radicado."
+        },
+        {
+          "question": "¿Qué es el índice electrónico del expediente?",
+          "answer": "Es la relación ordenada de todos los documentos del expediente electrónico. El protocolo del Consejo Superior de la Judicatura exige diligenciarlo y actualizarlo en cada expediente; suele traer el número del proceso, las partes y, por cada documento, su nombre, fechas y un enlace para abrirlo."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr004.html",
+      "title": "Secretaría del Senado – Código General del Proceso, arts. 114 (copias), 122 (formación de los expedientes) y 123 (examen de los expedientes)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr003.html",
+      "title": "Secretaría del Senado – Código General del Proceso, art. 103: uso de las TIC y Plan de Justicia Digital"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2213_2022.html",
+      "title": "Secretaría del Senado – Ley 2213 de 2022, arts. 4 (expedientes), 5 (poderes) y 9 (estados)"
+    },
+    {
+      "type": "embed",
+      "url": "https://cortesuprema.gov.co/corte/wp-content/uploads/secgen/archivo/NORMATIVIDAD/CIRCULAR%20PCSJC21-6.pdf",
+      "title": "Consejo Superior de la Judicatura – Circular PCSJC21-6 de 2021: actualización del protocolo de conformación del expediente (PDF)"
+    },
+    {
+      "type": "embed",
+      "url": "https://actosadministrativos.ramajudicial.gov.co/Home/GetFile?nombreArchivo=PCSJC24-23.pdf",
+      "title": "Consejo Superior de la Judicatura – Circular PCSJC24-23 de 2024: Expediente Judicial Electrónico y SGDE (PDF)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/consejo-seccional-de-la-judicatura-del-huila/sgde",
+      "title": "Rama Judicial – Consejo Seccional del Huila: SGDE, Sistema de Gestión Documental Electrónica"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/28727823/102171219/000ManualUsoExpedienteDigital+DEF.pdf/1194b517-e0b7-463b-a85c-503a64237c7b",
+      "title": "Rama Judicial – Juzgado Promiscuo Municipal de Chivatá: manual para el uso del expediente digital (PDF)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/2309039/138925187/01CartillaABCExpedienteDigital.pdf/9311b1ad-a37a-617e-2632-56c2081c2d85",
+      "title": "Rama Judicial – Cartilla ABC Expediente Digital (PDF)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/34563201/97430445/4+ADJUNTAR+ARCHIVOS+POR+OFFICE+365.pdf/db4b0699-41e0-4bbf-a566-29e9e581f142",
+      "title": "CENDOJ – Adjuntar archivos por Office 365: vigencia de 180 días de los vínculos de OneDrive (PDF)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/2339481/155719914/Paso+a+paso+para+radicar+memoriales+y+solicitar+acceso+a+expediente+judicial+en+SIUGJ+como+usuario+externo.pdf/d18032a6-1ac5-5b15-f709-a650365dd6b4?t=1740604708434",
+      "title": "Rama Judicial – Paso a paso para radicar memoriales y solicitar acceso al expediente en SIUGJ (PDF)"
+    },
+    {
+      "type": "embed",
+      "url": "https://ventanillavirtual.consejodeestado.gov.co/",
+      "title": "Consejo de Estado – Ventanilla Virtual: acceso a expedientes, memoriales y copias"
+    },
+    {
+      "type": "embed",
+      "url": "https://sucursal-digital-ext.supersociedades.gov.co/BarandaVirtual/traslados",
+      "title": "Superintendencia de Sociedades – Baranda Virtual: estados y traslados"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.superfinanciera.gov.co/preguntas-frecuentes/23/23-accion-jurisdiccional-de-proteccion-al-consumidor-financiero/",
+      "title": "Superintendencia Financiera – Acción jurisdiccional de protección al consumidor financiero: consulta del expediente"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/vigilancia-judicial/",
+      "title": "Wabog – Software de vigilancia judicial (consultado el 26-dic-2026)"
+    }
+  ]
+}
