@@ -1,0 +1,310 @@
+{
+  "slug": "incidente-de-desacato-con-ia",
+  "title": "Incidente de desacato con IA: cómo redactarlo",
+  "date": "2026-12-27",
+  "tags": [
+    {
+      "slug": "ia-legal",
+      "name": "IA para abogados"
+    },
+    {
+      "slug": "legaltech",
+      "name": "LegalTech"
+    }
+  ],
+  "excerpt": "Incidente de desacato con IA: qué dice el artículo 52 del Decreto 2591, qué lleva el escrito, cómo se tramita, un prompt de ejemplo y qué verificar.",
+  "coverImage": "/covers/incidente-de-desacato-con-ia.webp",
+  "readingTime": 9,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "El incidente de desacato es la vía para que el juez de tutela sancione a quien no cumple su fallo: arresto de hasta seis meses y multa de hasta 20 salarios mínimos (artículo 52 del Decreto 2591 de 1991). El escrito pide poco, y la IA puede ordenar los hechos y armar el borrador. Lo que no puede hacer es comprobar la orden literal, quién debía cumplirla, si el plazo venció y cuáles son las pruebas: eso, y cada cita, lo verifica usted."
+    },
+    {
+      "type": "paragraph",
+      "text": "El incidente de desacato con IA es el paso que sigue a muchas tutelas: el fallo salió a favor, la EPS o la entidad no cumplió y hay que volver al juez. Un asistente de inteligencia artificial puede convertir en minutos las fechas y los soportes en un escrito ordenado. Esta guía explica qué es el desacato según el Decreto 2591 de 1991 y la Corte Constitucional, qué debe llevar el escrito, cómo se tramita y qué revisar antes de radicar un borrador hecho con IA."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué es el incidente de desacato"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 52 del Decreto 2591 de 1991 dice que la persona que incumpla una orden de un juez dictada con base en ese decreto incurre en desacato, sancionable con arresto hasta de seis meses y multa hasta de 20 salarios mínimos mensuales, sin perjuicio de las sanciones penales. El mismo juez impone la sanción mediante trámite incidental, y la decisión se consulta con el superior jerárquico, que tiene tres días para decidir si la revoca."
+    },
+    {
+      "type": "paragraph",
+      "text": "La Corte Constitucional ha revisado ese artículo varias veces. En la sentencia C-243 de 1996 declaró exequible el trámite incidental y la consulta, e inexequible la frase que decía que la consulta se hacía en el efecto devolutivo; en la C-092 de 1997 declaró exequible el primer inciso. En la C-367 de 2014 condicionó ese inciso: el incidente debe resolverse dentro del término del artículo 86 de la Constitución, es decir, en no más de diez días contados desde su apertura, salvo casos excepcionales que la misma sentencia describe (por ejemplo, la práctica de pruebas indispensables)."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Cumplimiento del fallo y desacato no son lo mismo"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 27 del decreto regula el cumplimiento: la autoridad responsable debe cumplir el fallo sin demora; si no lo hace en 48 horas, el juez se dirige a su superior para que lo haga cumplir y abra un proceso disciplinario, y puede adoptar directamente las medidas para el cabal cumplimiento. El juez mantiene la competencia hasta que el derecho quede restablecido."
+    },
+    {
+      "type": "paragraph",
+      "text": "La Sala Plena de la Corte, en la sentencia SU-034 de 2018, lo resumió así: todo desacato implica incumplimiento, pero no todo incumplimiento es desacato. Para sancionar, el juez debe encontrar el incumplimiento objetivo y, además, la responsabilidad subjetiva (dolo o culpa) de quien debía cumplir. Si falta lo segundo, no hay sanción, pero el juez sigue obligado a tomar las medidas para que el fallo se cumpla."
+    },
+    {
+      "type": "image",
+      "src": "/images/incidente-de-desacato-con-ia/tramite-incidente-de-desacato.webp",
+      "alt": "Trámite del incidente de desacato en cuatro pasos: fallo con plazo que se cumple sin demora (artículo 27), escrito de desacato ante el juez de tutela con pruebas, incidente que se decide en máximo diez días y sanción revisada en consulta por el superior en tres días",
+      "caption": "Del fallo incumplido a la consulta, según el Decreto 2591 y la C-367 de 2014."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué debe llevar el escrito de desacato"
+    },
+    {
+      "type": "paragraph",
+      "text": "El Decreto 2591 no fija un formato para pedir que se abra el incidente. Por eso lo que importa es que el juez pueda comprobar rápido lo que la Corte exige revisar. Un escrito útil trae:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "La identificación de la tutela: juzgado, número de radicado, partes y fecha del fallo (y de la segunda instancia, si la hubo).",
+        "La orden copiada tal como está en la parte resolutiva, con el plazo que fijó el juez.",
+        "Quién debía cumplir: la entidad y, si el fallo lo dice o se conoce, el cargo del funcionario responsable.",
+        "Los hechos del incumplimiento, numerados y con fecha: cuándo se notificó el fallo, qué se pidió después y qué respondió o no respondió la entidad.",
+        "Las pruebas: el fallo, la constancia de notificación si la tiene, los correos, las respuestas, las fórmulas o autorizaciones negadas.",
+        "La solicitud concreta: que se abra el incidente, se requiera al responsable y, si persiste el incumplimiento, se le sancione, además de las medidas para que el fallo se cumpla."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "La precisión de la orden decide el incidente",
+      "text": "Según la SU-034 de 2018, no procede la sanción cuando la orden no fue precisa (no se dijo quién debía cumplirla o su contenido es difuso) o cuando el obligado ya ha hecho algo de buena fe para cumplirla y no ha tenido oportunidad de terminar. Si la orden es ambigua, dígalo y pida que el juez precise su alcance."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Incidente de desacato con IA: qué puede hacer la herramienta"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un asistente de IA es útil para el trabajo mecánico del escrito: ordenar por fecha los hechos que usted le da, redactar la solicitud y convertir una cadena de correos en una cronología. No conoce el expediente, no sabe si la entidad respondió ayer ni puede leer el fallo que usted no le entregue. Y si se le pide jurisprudencia, puede inventarla."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Parte del escrito",
+        "Papel de la IA"
+      ],
+      "rows": [
+        [
+          "Hechos",
+          "Los ordena por fecha a partir de los documentos que usted le dé"
+        ],
+        [
+          "Orden incumplida",
+          "Ninguno: se copia literal del fallo"
+        ],
+        [
+          "Responsable",
+          "Ninguno: sale del fallo o de la entidad"
+        ],
+        [
+          "Pruebas",
+          "Puede listar los anexos; usted confirma que existen"
+        ],
+        [
+          "Solicitud",
+          "Redacta la petición; usted ajusta lo que pide"
+        ],
+        [
+          "Jurisprudencia",
+          "Solo la que usted lea en la relatoría oficial"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Esta instrucción sirve para el primer borrador. Pegue debajo los datos, sin nombres ni cédulas ni diagnósticos (use etiquetas como ACCIONANTE o EPS), y la parte resolutiva del fallo:"
+    },
+    {
+      "type": "code",
+      "lang": "text",
+      "code": "Actúa como abogado\nen Colombia. Con los\ndatos de abajo, redacta\nun incidente de\ndesacato: hechos\nnumerados por fecha,\nla orden copiada\nliteral y la solicitud.\nIndica el documento que\nsoporta cada hecho o\nescribe «FALTA SOPORTE».\nNo cites sentencias.\nNo inventes fechas,\ncargos ni nombres."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pedir que marque lo que no tiene soporte evita que el borrador complete los vacíos con datos inventados. El mismo método, aplicado al escrito que va antes:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Tutela con IA: cómo redactarla y qué verificar",
+      "href": "https://blog.wabog.com/tutela-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo se tramita y qué sanción puede haber"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Radica el escrito ante el juez que conoció la tutela, que conserva la competencia mientras el fallo no se cumpla (artículo 27).",
+        "El juez abre el incidente, vincula a quien debía cumplir y le da la oportunidad de explicar y probar lo que ha hecho.",
+        "Decide en no más de diez días desde la apertura (C-367 de 2014). Si encuentra incumplimiento y responsabilidad subjetiva, impone arresto, multa o ambos, dentro de los topes del artículo 52.",
+        "Si hay sanción, el expediente va en consulta al superior, que decide en tres días si la revoca. Si el juez no sanciona, no hay consulta."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "La SU-034 de 2018 aclara dos puntos que conviene conocer. El auto que pone fin al incidente no tiene recurso de apelación; la única revisión automática es la consulta, y solo cuando hay sanción. Y la finalidad del incidente no es castigar, sino lograr que el fallo se cumpla: la sanción es un medio de presión. Por eso, como recoge esa misma sentencia, la jurisprudencia admite que la sanción se levante cuando se acredita que el fallo se cumplió."
+    },
+    {
+      "type": "paragraph",
+      "text": "Aparte del desacato, el artículo 53 del decreto dice que quien incumpla el fallo de tutela puede incurrir en fraude a resolución judicial o en las sanciones penales que correspondan. Son procesos distintos: el incidente lo decide el juez de tutela; lo penal, la jurisdicción penal."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Si la sanción ya quedó en firme"
+    },
+    {
+      "type": "paragraph",
+      "text": "La decisión del desacato solo puede atacarse con una nueva tutela cuando está ejecutoriada (incluida la consulta), cumple los requisitos de la tutela contra providencias judiciales y no trae argumentos ni pruebas nuevas que no se plantearon en el incidente. Son las tres condiciones que fijó la SU-034 de 2018."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué verificar antes de radicar"
+    },
+    {
+      "type": "image",
+      "src": "/images/incidente-de-desacato-con-ia/checklist-antes-de-radicar.webp",
+      "alt": "Lista de verificación antes de radicar un incidente de desacato: orden literal copiada de la parte resolutiva, destinatario con entidad y cargo, plazo vencido desde la notificación del fallo, prueba del incumplimiento con fechas y documentos reales y citas verificadas en la relatoría",
+      "caption": "Cinco puntos que la IA no puede comprobar por usted."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "La orden del escrito es idéntica a la del fallo, palabra por palabra, incluido el plazo.",
+        "El plazo ya venció: cuéntelo desde la notificación del fallo, no desde su fecha.",
+        "El responsable está bien identificado, y la entidad no ha cumplido después de su última revisión.",
+        "Cada hecho tiene un documento detrás, y las fechas coinciden con los anexos.",
+        "Si cita sentencias, cada una existe y dice lo que el escrito afirma. Búsquela en la relatoría de la Corte Constitucional.",
+        "No quedaron etiquetas, notas ni frases de la IA en el texto final."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "El riesgo de las citas inventadas ya tuvo consecuencias en Colombia. En el Auto AC739-2026 la Sala de Casación Civil de la Corte Suprema sancionó por temeridad a un abogado que citó textos legales y jurisprudencia apócrifos generados con IA. Para un desacato basta con el decreto y la orden; cite poco y bien. Cómo comprobar cada cita:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Búsqueda de jurisprudencia con IA: cómo verificar cada cita",
+      "href": "https://blog.wabog.com/busqueda-de-jurisprudencia-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "No perder de vista el expediente"
+    },
+    {
+      "type": "paragraph",
+      "text": "En un desacato los tiempos son cortos: el auto que abre el incidente, el requerimiento al responsable y la decisión pueden salir en pocos días, y pueden notificarse por estado o por correo. Si el fallo de tutela se originó en un derecho de petición sin respuesta, también sirve tener a mano esa cronología:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Derecho de petición con IA: cómo redactarlo y qué verificar",
+      "href": "https://blog.wabog.com/derecho-de-peticion-con-ia/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según su página de IA para abogados (consultada el 27 de diciembre de 2026), Wabog vigila los procesos en la Rama Judicial, Publicaciones Procesales, SAMAI, SIUGJ, TYBA y los casos de la Fiscalía, lee cada auto nuevo, le dice qué decidió el juzgado con la fuente de cada dato y avisa por WhatsApp o correo. Su chat, Orion, busca jurisprudencia con sus fuentes y genera borradores que usted revisa. Tiene prueba gratis de 15 días."
+    },
+    {
+      "type": "cta_pill",
+      "label": "IA para abogados: autos leídos, jurisprudencia con fuentes y borradores",
+      "href": "https://wabog.com/ia-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Qué es un incidente de desacato?",
+          "answer": "Es el trámite para que el juez de tutela sancione a quien incumple su fallo. Lo regula el artículo 52 del Decreto 2591 de 1991: arresto hasta de seis meses y multa hasta de 20 salarios mínimos mensuales, con consulta ante el superior."
+        },
+        {
+          "question": "¿Cuánto tarda en resolverse un incidente de desacato?",
+          "answer": "Según la sentencia C-367 de 2014 de la Corte Constitucional, no más de diez días desde su apertura, salvo casos excepcionales, como la necesidad de practicar pruebas indispensables."
+        },
+        {
+          "question": "¿Se puede redactar un incidente de desacato con inteligencia artificial?",
+          "answer": "Sí. Ninguna norma lo prohíbe, pero quien lo presenta responde por su contenido. La orden, el responsable, el plazo y las pruebas deben salir del expediente, y cada cita debe comprobarse en la relatoría oficial."
+        },
+        {
+          "question": "¿Si la entidad cumple, igual la sancionan?",
+          "answer": "La Corte Constitucional ha dicho que el propósito del desacato es lograr el cumplimiento del fallo, no castigar. Para sancionar, el juez debe encontrar incumplimiento y responsabilidad subjetiva (SU-034 de 2018)."
+        },
+        {
+          "question": "¿Se puede apelar la sanción por desacato?",
+          "answer": "No. El auto que decide el incidente no tiene apelación; si hay sanción, el superior la revisa en grado de consulta y decide en tres días si la revoca."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_2591_1991.html",
+      "title": "Secretaría del Senado – Decreto 2591 de 1991 (arts. 23, 27 y 29)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_2591_1991_pr001.html",
+      "title": "Secretaría del Senado – Decreto 2591 de 1991 (arts. 52 y 53: desacato y sanciones penales)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/1996/C-243-96.htm",
+      "title": "Corte Constitucional – Sentencia C-243 de 1996 (trámite incidental y consulta del artículo 52)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/1997/C-092-97.htm",
+      "title": "Corte Constitucional – Sentencia C-092 de 1997 (exequibilidad del primer inciso del artículo 52)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2014/C-367-14.htm",
+      "title": "Corte Constitucional – Sentencia C-367 de 2014 (el desacato se resuelve en diez días)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2018/SU034-18.htm",
+      "title": "Corte Constitucional – Sentencia SU-034 de 2018 (naturaleza, finalidad y límites del desacato)"
+    },
+    {
+      "type": "embed",
+      "url": "https://cortesuprema.gov.co/sala-civil-agraria-y-rural-sanciona-a-abogado-por-temeridad-procesal-al-citar-textos-legales-y-referencias-jurisprudenciales-apocrifas-generadas-por-la-ia/",
+      "title": "Corte Suprema – Sala Civil sanciona a abogado por citas apócrifas generadas por IA (Auto AC739-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/ia-para-abogados/",
+      "title": "Wabog – IA para abogados (consultado el 27-dic-2026)"
+    }
+  ]
+}
