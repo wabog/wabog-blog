@@ -1,0 +1,288 @@
+{
+  "slug": "audiencia-virtual",
+  "title": "Audiencia virtual Rama Judicial: cómo conectarse por Teams",
+  "date": "2026-12-28",
+  "tags": [
+    {
+      "slug": "vigilancia-judicial",
+      "name": "Vigilancia judicial"
+    }
+  ],
+  "excerpt": "Audiencia virtual en la Rama Judicial: cómo llega el enlace, cómo conectarse por Teams sin cuenta, la sala de espera y qué hacer si falla o llega tarde.",
+  "coverImage": "/covers/audiencia-virtual.webp",
+  "readingTime": 10,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "La audiencia virtual en la Rama Judicial se hace por Microsoft Teams Premium desde el 1 de abril de 2024 (Circular PCSJC24-10). La fecha la fija un auto que se notifica por estado, y el enlace llega por correo desde la cuenta institucional del despacho. Se puede entrar desde la aplicación o desde el navegador, con cualquier correo, y se espera en la sala hasta que el despacho lo admita. La audiencia empieza en el primer minuto de la hora señalada (art. 107 del CGP): si llega tarde, la toma en el estado en que esté, y faltar a la audiencia inicial sin justa causa trae presunciones y multa (art. 372)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Una audiencia virtual en la Rama Judicial se pierde por razones muy poco jurídicas: el correo con el enlace se fue a spam, alguien hizo clic en «Rechazar» y la invitación desapareció, o el celular pidió instalar Teams cinco minutos antes de empezar. Con la reanudación de términos el martes 12 de enero de 2027, después de la vacancia, los despachos vuelven a programar audiencias. Esta guía explica cómo conectarse a una audiencia virtual por Teams, qué dicen la ley y los protocolos de los despachos y qué hacer si algo falla."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué dice la ley sobre la audiencia virtual"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 7 de la Ley 2213 de 2022 dice que las audiencias se harán con los medios tecnológicos que tengan las autoridades judiciales, o con otro medio que pongan las partes, y que en ellas se debe permitir la presencia de todos los sujetos procesales, de manera virtual o telefónica. No hace falta la autorización del juez que pedía el artículo 107 del Código General del Proceso (CGP) para intervenir por videoconferencia. La misma norma permite que un empleado del despacho, con autorización del titular, se comunique antes con las partes para informarles la herramienta o concertar otra."
+    },
+    {
+      "type": "paragraph",
+      "text": "La presencialidad es la excepción: según el mismo artículo 7, son presenciales las audiencias de práctica de pruebas cuando la seguridad, la inmediatez y la fidelidad lo requieran, y el juez lo dispone de oficio o a solicitud motivada de una parte. Y el artículo 2 de la ley recuerda que quien tenga dificultad para usar medios digitales puede acudir al despacho y recibir atención presencial."
+    },
+    {
+      "type": "paragraph",
+      "text": "La herramienta es una sola. La Circular PCSJC24-10 del 15 de marzo de 2024 del Consejo Superior de la Judicatura adoptó Teams Premium de Microsoft como plataforma institucional para audiencias virtuales, videoconferencias y streaming desde el 1 de abril de 2024, y le encargó al Centro de Documentación Judicial (CENDOJ) la gestión del servicio."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo llega el enlace de la audiencia virtual"
+    },
+    {
+      "type": "image",
+      "src": "/images/audiencia-virtual/del-auto-a-la-audiencia.webp",
+      "alt": "Del auto a la audiencia en cinco pasos: el auto que fija fecha se notifica por estado, la invitación llega desde el correo del despacho, se revisa spam y se guarda sin aceptar ni rechazar, los documentos se envían antes en PDF y la conexión se hace temprano porque la audiencia empieza a la hora.",
+      "caption": "El recorrido de una audiencia virtual, desde el auto hasta la conexión."
+    },
+    {
+      "type": "paragraph",
+      "text": "Primero llega el auto. La fecha y la hora de la audiencia se fijan en una providencia que se notifica por estado, como lo dice, por ejemplo, el protocolo de audiencias virtuales del Juzgado Doce Laboral del Circuito de Cali publicado en ramajudicial.gov.co: la celebración se dispone por auto notificado en los estados electrónicos y, además, por correo electrónico a quien lo haya registrado. Si no revisa los estados, puede enterarse tarde."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Fijación en estado: qué significa y desde cuándo corren los términos",
+      "href": "https://blog.wabog.com/fijacion-en-estado/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Después llega la invitación. Los protocolos de los despachos coinciden en que la secretaría envía el enlace de Teams desde el correo institucional del juzgado a los correos de los apoderados, las partes y los demás intervinientes. Por eso importa que su correo esté bien registrado en el proceso: el protocolo del Juzgado Cuarto Administrativo de Tunja recuerda que el de los apoderados debe coincidir con el inscrito en el Registro Nacional de Abogados (SIRNA)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Un detalle que evita sustos: un instructivo para asistir a audiencias virtuales publicado en ramajudicial.gov.co, basado en el protocolo del Tribunal Superior de Montería, recomienda no hacer clic en «Sí» ni en «No» al recibir la invitación, porque el correo puede moverse a otra bandeja y luego cuesta encontrar el enlace. Aceptar o no la invitación no cambia nada: la audiencia se hace igual. Si necesita pedir el aplazamiento, hágalo en un correo aparte con la prueba de la causa."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Revise la carpeta de spam o correo no deseado cuando sepa que hay un auto que fija audiencia.",
+        "Guarde el correo de la invitación en una carpeta o márquelo; no lo acepte ni lo rechace.",
+        "Si la invitación no llega unos días antes, escriba al correo del despacho con el radicado y su calidad en el proceso.",
+        "Si debe aportar documentos, envíelos antes por correo en PDF: los protocolos piden al menos un día de antelación."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo conectarse a una audiencia virtual por Teams, paso a paso"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según el instructivo de Montería, el día de la audiencia se busca el correo, se hace clic en el enlace para unirse y se elige entre abrir la aplicación de Teams, si ya está instalada, o «Continuar en este explorador». En el navegador se escribe el nombre completo (el instructivo pide también el número de cédula) y se hace clic en «Unirse ahora». Luego queda en una sala de espera hasta que quien preside la audiencia, u otro participante ya conectado, lo admita."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Abra el correo de la invitación y haga clic en el enlace para unirse a la reunión.",
+        "Elija la aplicación de Teams o «Continuar en este explorador».",
+        "Permita el acceso a la cámara y al micrófono y pruébelos en la pantalla previa.",
+        "Escriba su nombre completo como aparece en el proceso y haga clic en «Unirse ahora».",
+        "Espere en la sala de espera: el despacho lo admite."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "No necesita una cuenta de Microsoft 365. El instructivo de Montería y el protocolo de Tunja explican que cualquier correo sirve para entrar y participar con audio y video (Gmail, Yahoo u otros), aunque con una cuenta de Outlook o Hotmail y la aplicación de Teams se tiene el chat, que algunos despachos usan para pedir la palabra o compartir archivos."
+    },
+    {
+      "type": "image",
+      "src": "/images/audiencia-virtual/antes-de-unirse.webp",
+      "alt": "Lista de qué tener listo antes de unirse a una audiencia virtual: un solo dispositivo, cámara y micrófono probados, cédula y tarjeta profesional a la mano, el nombre completo para entrar por el navegador y la espera en la sala hasta que el despacho lo admita.",
+      "caption": "Lo que piden los protocolos de los despachos antes de entrar."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Desde el celular o la tableta"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los protocolos admiten computador, tableta o celular, siempre que tenga cámara y micrófono. Si va a entrar desde el celular, instale la aplicación de Teams con tiempo y no el día de la audiencia, y mantenga el equipo cargado: el protocolo de Cali lo pide de manera expresa. Conéctese desde un solo dispositivo; los protocolos de Cali y Montería piden no conectarse con dos equipos a la vez."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Qué piden los despachos durante la audiencia"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Micrófono apagado salvo cuando le den la palabra; la cámara, según el protocolo de cada despacho, encendida durante toda la diligencia o al intervenir.",
+        "Documento de identidad y, si es apoderado, tarjeta profesional a la mano para mostrarlos a la cámara.",
+        "Un lugar fijo, con buena luz y sin ruido; el protocolo de Cali prohíbe comer o beber durante la audiencia.",
+        "La grabación empieza al instalar la audiencia: entrar implica aceptar que quede registrada."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "La anticipación varía según el despacho: el protocolo de Cali pide ingresar 30 minutos antes. El instructivo de Montería sugiere una conexión a internet de al menos 5 Mbps. Lea el protocolo del despacho, que suele estar en su micrositio de ramajudicial.gov.co o en el auto que fija la fecha."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué pasa si no se conecta a tiempo o el enlace falla"
+    },
+    {
+      "type": "paragraph",
+      "text": "La regla del artículo 107 del CGP aplica igual en la audiencia virtual: las audiencias empiezan en el primer minuto de la hora señalada, aunque no esté ninguna de las partes, y quien llegue después asume la actuación en el estado en que se encuentre."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Faltar a la audiencia inicial tiene consecuencias",
+      "text": "Según el artículo 372 del CGP, la inasistencia por hechos anteriores a la audiencia solo se justifica con prueba siquiera sumaria de una justa causa. Las excusas presentadas después solo se aprecian si llegan dentro de los 3 días siguientes y si se fundan en fuerza mayor o caso fortuito. La inasistencia injustificada hace presumir ciertos los hechos susceptibles de confesión y trae una multa de 5 salarios mínimos para la parte o el apoderado que no concurra."
+    },
+    {
+      "type": "paragraph",
+      "text": "Si el enlace no abre o lo dejan en la sala de espera mucho tiempo, actúe de inmediato y deje rastro:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Pruebe la otra vía: si falló el navegador, use la aplicación, o al revés.",
+        "Escriba en ese momento al correo del despacho con el radicado, su nombre y la hora, y diga que está intentando conectarse.",
+        "Si tiene el teléfono del despacho, llame; el protocolo de Tunja pide avisar la imposibilidad de acceso con al menos 5 días de antelación para recibir soporte.",
+        "Guarde capturas de pantalla con la hora: sirven como prueba sumaria si debe justificar la inasistencia dentro de los 3 días."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Sobre el soporte: la Circular PCSJC24-10 dice que el agendamiento y el soporte del servicio de audiencias virtuales siguen a cargo del CENDOJ por el correo audienciavirtual@cendoj.ramajudicial.gov.co. Es el canal del servicio para los despachos; como abogado, su primer contacto es el despacho que programó la audiencia."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Grabación, acta y copia de la audiencia"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 107 del CGP manda grabar las audiencias en audio, video u otro medio seguro, y limita el acta a lo básico: nombres de quienes intervinieron, documentos presentados y, si es el caso, la parte resolutiva de la sentencia. Cualquier interesado puede pedir copia de la grabación o del acta, aportando los medios necesarios, y el juzgado no hace transcripciones escritas."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Transcribir audiencias con IA: cómo hacerlo y verificarlo",
+      "href": "https://blog.wabog.com/transcribir-audiencias-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo no perder la fecha de una audiencia virtual"
+    },
+    {
+      "type": "paragraph",
+      "text": "El riesgo grande no es la tecnología, sino enterarse tarde. El auto que fija la audiencia sale en el estado de un día cualquiera, a veces con semanas de anticipación, y la invitación puede no llegar o llegar a un correo viejo. Con decenas de procesos en varios juzgados, revisar los estados a mano todos los días es donde se escapa una fecha."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Estados electrónicos de la Rama Judicial: cómo consultarlos",
+      "href": "https://blog.wabog.com/estados-electronicos-rama-judicial/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según wabog.com, Wabog revisa todos los días los portales de la Rama Judicial y avisa de las actuaciones nuevas por WhatsApp o correo; sus agentes proponen llevar los términos y las audiencias a la agenda, y al confirmarlas quedan en el calendario. El centro de ayuda (ayuda.wabog.com) explica que las audiencias confirmadas se pueden sincronizar con Google Calendar u Outlook."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Vigilancia judicial de procesos: software de vigilancia judicial para no perder audiencias",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Qué plataforma usa la Rama Judicial para las audiencias virtuales?",
+          "answer": "Microsoft Teams Premium. La Circular PCSJC24-10 del Consejo Superior de la Judicatura la adoptó como plataforma institucional para audiencias virtuales, videoconferencias y streaming desde el 1 de abril de 2024."
+        },
+        {
+          "question": "¿Necesito una cuenta de Microsoft para entrar a una audiencia virtual?",
+          "answer": "No. Los protocolos publicados por los despachos explican que se puede entrar con cualquier correo y desde el navegador («Continuar en este explorador»). Con una cuenta de Outlook o Hotmail y la aplicación de Teams se tiene además el chat."
+        },
+        {
+          "question": "¿Cómo me entero de la fecha de una audiencia virtual?",
+          "answer": "Por el auto que la fija, que se notifica por estado, y por la invitación que la secretaría envía al correo registrado en el proceso. Revise los estados y su carpeta de spam."
+        },
+        {
+          "question": "¿Qué pasa si me conecto tarde a una audiencia virtual?",
+          "answer": "La audiencia empieza en el primer minuto de la hora señalada y quien llega después la asume en el estado en que esté (art. 107 del CGP). Si falta a la audiencia inicial sin justa causa, aplican las presunciones y la multa del artículo 372 del CGP."
+        },
+        {
+          "question": "¿Puedo pedir que la audiencia sea presencial?",
+          "answer": "La regla es la virtualidad (art. 7 de la Ley 2213). Las audiencias de práctica de pruebas pueden ser presenciales cuando la seguridad, la inmediatez y la fidelidad lo requieran, y lo dispone el juez de oficio o a solicitud motivada de una parte."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2213_2022.html",
+      "title": "Secretaría del Senado – Ley 2213 de 2022, arts. 2 (uso de las TIC) y 7 (audiencias)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr003.html",
+      "title": "Secretaría del Senado – Código General del Proceso, art. 107: audiencias y diligencias"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr013.html",
+      "title": "Secretaría del Senado – Código General del Proceso, art. 372: audiencia inicial e inasistencia"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/2262202/148701576/CIRCULAR%2BPCSJC24-10.pdf/4ce1e5d8-9b60-2e5a-7209-435ac973041a",
+      "title": "Consejo Superior de la Judicatura – Circular PCSJC24-10 de 2024: Teams Premium para audiencias virtuales (PDF)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/7779753/38970418/Instructivo+para+usuario-+Audiencia+virtual.pdf/b3c597e5-bdc7-4ae3-95ee-b03f2368dab0",
+      "title": "Rama Judicial – Instructivo para asistir a audiencia virtual, basado en el protocolo del Tribunal Superior de Montería (PDF)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/36049404/36060513/CORRECTO+PROTOCOLO+PARA+LA+REALIZACION+DE+AUDIENCIAS+VIRTUALES.pdf/029f33a5-4630-4964-a4ca-833837e591b0",
+      "title": "Rama Judicial – Juzgado Doce Laboral del Circuito de Cali: protocolo para la realización de audiencias virtuales (PDF)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/documents/2386164/4140681/Protocolo+general+para+la+realizaci%C3%B3n+de+audiencias+virtuales.pdf/7c75c507-2693-44a9-b812-47460fb7daa4",
+      "title": "Rama Judicial – Juzgado Cuarto Administrativo de Tunja: protocolo general de audiencias virtuales (PDF)"
+    },
+    {
+      "type": "embed",
+      "url": "https://ayuda.wabog.com/calendario/conectar-google-calendar-outlook/",
+      "title": "Centro de ayuda de Wabog – Cómo conectar Google Calendar u Outlook (consultado el 28-dic-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/vigilancia-judicial/",
+      "title": "Wabog – Software de vigilancia judicial (consultado el 28-dic-2026)"
+    }
+  ]
+}
