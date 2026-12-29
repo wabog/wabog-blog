@@ -1,0 +1,352 @@
+{
+  "slug": "recurso-de-reposicion-con-ia",
+  "title": "Recurso de reposición con IA: cómo redactarlo y verificarlo",
+  "date": "2026-12-29",
+  "tags": [
+    {
+      "slug": "ia-legal",
+      "name": "IA para abogados"
+    },
+    {
+      "slug": "legaltech",
+      "name": "LegalTech"
+    }
+  ],
+  "excerpt": "Recurso de reposición con IA: cuándo procede (CGP 318), plazo de 3 días, apelación en subsidio, reposición y revocación directa en el CPACA y qué revisar.",
+  "coverImage": "/covers/recurso-de-reposicion-con-ia.webp",
+  "readingTime": 10,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "La reposición le pide al mismo juez que reforme o revoque su auto. Fuera de audiencia hay tres días desde la notificación para presentarla por escrito, y las razones van en el mismo escrito (art. 318 del CGP). Si el auto también es apelable, conviene pedir la apelación en subsidio. Frente a un acto administrativo el plazo es de diez días (art. 76 del CPACA), y la revocación directa no revive los términos para demandar. La IA ayuda a leer el auto y a armar el borrador; la procedencia, el término y las citas los verifica usted."
+    },
+    {
+      "type": "paragraph",
+      "text": "Redactar un recurso de reposición con IA es de los encargos más frecuentes del litigio: un auto que niega una prueba o liquida costas, y tres días para responder. Esta guía explica cuándo procede la reposición en el Código General del Proceso (CGP), cómo se cuenta el plazo, cuándo pedir la apelación en subsidio, qué cambia frente a un acto administrativo y cómo usar la inteligencia artificial sin delegarle lo que es suyo."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué es el recurso de reposición y cuándo procede"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según el artículo 318 del CGP, salvo norma en contrario, la reposición procede contra los autos que dicte el juez, contra los del magistrado sustanciador que no admiten súplica y contra los de la Sala de Casación Civil de la Corte Suprema, para que se reformen o revoquen. La decide el mismo funcionario que dictó el auto: por eso el escrito tiene que convencerlo de que se equivocó, no a un superior."
+    },
+    {
+      "type": "paragraph",
+      "text": "El mismo artículo fija los casos en que no procede:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Contra los autos que resuelven un recurso de apelación, una súplica o una queja.",
+        "Contra los autos de las salas de decisión: frente a ellos solo cabe pedir aclaración o complementación dentro de la ejecutoria.",
+        "Contra el auto que decide la reposición, salvo que contenga puntos no decididos en el anterior; respecto de esos puntos nuevos sí caben los recursos pertinentes."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Si el abogado se equivoca de recurso, el parágrafo del artículo 318 obliga al juez a tramitarlo por las reglas del que sí procede, siempre que se haya interpuesto a tiempo: el error de nombre se corrige, el término vencido no."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Plazo del recurso de reposición y trámite"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 318 distingue dos momentos. Si el auto se dicta en audiencia, la reposición se interpone en forma verbal inmediatamente después de pronunciado, y se decide en la misma audiencia, con traslado a la parte contraria (art. 319). Si el auto se dicta fuera de audiencia, el recurso se presenta por escrito dentro de los tres días siguientes a su notificación y se resuelve después de un traslado de tres días a la otra parte (arts. 319 y 110)."
+    },
+    {
+      "type": "paragraph",
+      "text": "A diferencia de la apelación de autos, la reposición se interpone «con expresión de las razones que lo sustenten»: no hay un plazo posterior para sustentarla, así que el escrito tiene que llevar completos los argumentos."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "El traslado puede correr sin la secretaría",
+      "text": "La Ley 2213 de 2022 obliga a enviar a los demás sujetos procesales una copia de cada memorial por su canal digital (art. 3). Si usted acredita ese envío, se prescinde del traslado por secretaría: se entiende hecho a los dos días hábiles siguientes y el término empieza a contarse cuando hay acuse de recibo o se puede constatar el acceso al mensaje (art. 9, parágrafo)."
+    },
+    {
+      "type": "paragraph",
+      "text": "El término se cuenta en días hábiles, desde el día siguiente a la notificación por estado, y no se toman en cuenta los días de vacancia judicial ni aquellos en que el juzgado permanezca cerrado (art. 118 del CGP). El mismo artículo trae una regla útil: si se interpone un recurso contra el auto desde cuya notificación corre un término, ese término se interrumpe y vuelve a correr desde el día siguiente a la notificación del auto que resuelva el recurso."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Cómo contar términos judiciales según el artículo 118 del CGP",
+      "href": "https://blog.wabog.com/como-contar-terminos-judiciales/"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si tiene dudas sobre cuándo quedó notificado el auto:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Fijación en estado: qué significa y cuándo empieza el término",
+      "href": "https://blog.wabog.com/fijacion-en-estado/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Reposición con apelación en subsidio"
+    },
+    {
+      "type": "paragraph",
+      "text": "Contra un auto que también es apelable, el artículo 322 del CGP permite apelar directamente o en subsidio de la reposición. Con la fórmula subsidiaria, el juez revisa primero su propia decisión y, si no la cambia, concede la apelación. Para sustentar la apelación hay tres días desde la notificación del auto que niega la reposición (numeral 3)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Si el juez accede a la reposición de una parte, la otra puede apelar el nuevo auto si es apelable (numeral 2). Y la apelación subsidiaria solo sirve si el auto está en la lista del artículo 321 o en una norma especial. Qué autos son apelables y cómo sustentar los reparos:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Recurso de apelación con IA: cómo redactarlo y qué verificar",
+      "href": "https://blog.wabog.com/recurso-de-apelacion-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Reposición contra actos administrativos y revocación directa"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cuando la decisión no es de un juez sino de una entidad, las reglas son las del Código de Procedimiento Administrativo y de lo Contencioso Administrativo (CPACA). Según el artículo 74, contra los actos definitivos procede, por regla general, la reposición ante quien expidió la decisión, «para que la aclare, modifique, adicione o revoque», además de la apelación ante el superior y la queja cuando se rechaza la apelación. No hay recurso contra los actos de carácter general ni contra los de trámite, preparatorios o de ejecución, salvo norma expresa (art. 75)."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Plazo: por escrito, en la diligencia de notificación personal o dentro de los diez días siguientes a ella, a la notificación por aviso o al vencimiento del término de publicación (art. 76).",
+        "Requisitos: presentarse en el plazo por el interesado o su apoderado, sustentarse con expresión concreta de los motivos de inconformidad, pedir y aportar las pruebas, e indicar nombre y dirección del recurrente (art. 77). Sin los requisitos de los numerales 1, 2 y 4, el recurso se rechaza (art. 78).",
+        "Obligatoriedad: la reposición no es obligatoria; la apelación, cuando procede, sí lo es para acceder a la jurisdicción (art. 76).",
+        "Firmeza: desde el día siguiente a la notificación de la decisión sobre los recursos, o al vencimiento del término si no se interpusieron (art. 87)."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Cuándo se habla de revocación directa"
+    },
+    {
+      "type": "paragraph",
+      "text": "La revocación directa no es un recurso. Según el artículo 93 del CPACA, la autoridad que expidió el acto o su superior debe revocarlo, de oficio o a solicitud de parte, cuando es manifiestamente contrario a la Constitución o a la ley, cuando no está conforme con el interés público o social, o cuando causa un agravio injustificado a una persona. Sus límites son los que más importan al litigante:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "No procede a solicitud de parte por la causal de oposición a la Constitución o la ley si el peticionario interpuso los recursos, ni respecto de actos cuyo control judicial ya caducó (art. 94).",
+        "Se puede pedir aunque se haya demandado, siempre que no se haya notificado el auto admisorio; la autoridad tiene dos meses para resolver y contra su decisión no procede recurso (art. 95).",
+        "Ni la solicitud ni su respuesta reviven los términos para demandar ni dan lugar al silencio administrativo (art. 96).",
+        "Si el acto creó o modificó una situación particular y concreta, no puede revocarse sin el consentimiento previo, expreso y escrito del titular (art. 97)."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "La revocación directa no reemplaza los recursos",
+      "text": "Como la solicitud de revocación no revive los términos para demandar (art. 96 del CPACA), dejar vencer el plazo de diez días esperando una revocación puede costarle al cliente la vía judicial. Si el acto es recurrible, presente los recursos a tiempo."
+    },
+    {
+      "type": "image",
+      "src": "/images/recurso-de-reposicion-con-ia/reposicion-judicial-y-administrativa.webp",
+      "alt": "Comparativa: reposición en el CGP, tres días contra autos ante el mismo juez; reposición en el CPACA, diez días contra actos definitivos ante quien los expidió; revocación directa, que no es un recurso, se resuelve en dos meses y no revive términos para demandar.",
+      "caption": "Reposición judicial, administrativa y revocación directa (CGP 318-319; CPACA 74-76 y 93-97)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "",
+        "Reposición (CGP)",
+        "Reposición (CPACA)",
+        "Revocación directa"
+      ],
+      "rows": [
+        [
+          "Contra qué",
+          "Autos del juez (art. 318)",
+          "Actos administrativos definitivos (art. 74)",
+          "Actos administrativos (art. 93)"
+        ],
+        [
+          "Ante quién",
+          "El mismo juez",
+          "Quien expidió el acto",
+          "La autoridad que lo expidió o su superior"
+        ],
+        [
+          "Plazo",
+          "Verbal en audiencia o 3 días por escrito",
+          "10 días desde la notificación (art. 76)",
+          "Antes del auto admisorio y sin caducidad (arts. 94-95)"
+        ],
+        [
+          "Decisión",
+          "Sin recurso, salvo puntos nuevos",
+          "Queda en firme el acto (art. 87)",
+          "Sin recurso; 2 meses para resolver"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo redactar un recurso de reposición con IA, paso a paso"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Lea usted el auto completo y anote qué decidió, en qué fecha se notificó y si se dictó en audiencia o fuera de ella.",
+        "Confirme que procede la reposición (art. 318 del CGP o art. 74 del CPACA) y si el auto también es apelable, para decidir si pide la apelación en subsidio.",
+        "Cuente el término y anote el vencimiento en su agenda antes de abrir la herramienta de IA.",
+        "Quite del texto nombres, cédulas y datos sensibles del cliente antes de pegarlo.",
+        "Pídale a la IA un resumen de la decisión y una lista de los errores que usted ya identificó, con la frase exacta del auto que discute cada uno.",
+        "Redacte o ajuste los argumentos con sus normas y jurisprudencia, y verifique cada cita en la fuente oficial.",
+        "Arme el escrito final: petición de revocar o reformar, apelación subsidiaria si procede, y constancia del envío de la copia a las demás partes."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Una instrucción como esta sirve para el paso 5 (pegue debajo el auto, sin datos personales):"
+    },
+    {
+      "type": "code",
+      "lang": "text",
+      "code": "Actúa como abogado litigante en\nColombia. Abajo está un auto.\n1) Resume en una lista qué\ndecidió el juez y qué ordenó.\n2) Para cada error que te indico,\ncita la frase exacta del auto\nque lo contiene.\n3) Propón cómo pedir que se\nrevoque o reforme ese punto.\nNo cites sentencias ni artículos\nque no estén en el texto. Si\nfalta información, dilo.\n\nErrores: [lista breve]\n\n[TEXTO DEL AUTO]"
+    },
+    {
+      "type": "paragraph",
+      "text": "Con la frase exacta del auto a la vista, usted comprueba en segundos que la IA no le atribuyó al despacho algo que no dijo."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Prompts para abogados: 7 plantillas para litigar",
+      "href": "https://blog.wabog.com/prompts-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué verificar antes de radicar"
+    },
+    {
+      "type": "image",
+      "src": "/images/recurso-de-reposicion-con-ia/checklist-recurso-de-reposicion.webp",
+      "alt": "Checklist antes de radicar un recurso de reposición: el auto admite reposición, el término de tres o diez días no ha vencido, las razones van completas en el escrito y cada cita existe en la fuente oficial.",
+      "caption": "Cuatro comprobaciones que no se le delegan a la IA."
+    },
+    {
+      "type": "paragraph",
+      "text": "Además de esas cuatro:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Que la apelación subsidiaria solo se pida si el auto es apelable.",
+        "Que la copia del memorial se envíe a las demás partes por su canal digital (Ley 2213, art. 3)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "El riesgo de las citas inventadas ya tuvo consecuencias en Colombia: en el Auto AC739-2026, la Sala de Casación Civil, Agraria y Rural de la Corte Suprema sancionó a un abogado por citar textos legales y referencias jurisprudenciales apócrifas generadas con IA. Cómo comprobar cada cita:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Búsqueda de jurisprudencia con IA: cómo verificar cada cita",
+      "href": "https://blog.wabog.com/busqueda-de-jurisprudencia-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Recurso de reposición con IA en Wabog"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según su página de IA para abogados (consultada el 29 de diciembre de 2026), los agentes de Wabog revisan los procesos en la Rama Judicial, Publicaciones Procesales, SAMAI, SIUGJ, TYBA y los casos de la Fiscalía, leen cada auto nuevo y muestran qué decidió el juzgado con el fragmento y la página de donde sale cada dato. Proponen el término, que usted confirma, y avisan por WhatsApp o correo. Con la Asistencia inteligente, una función adicional, preparan borradores de escritos a partir de la providencia, que usted edita, descarga en Word y radica."
+    },
+    {
+      "type": "cta_pill",
+      "label": "IA para abogados: del auto nuevo al borrador del recurso",
+      "href": "https://wabog.com/ia-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Cuál es el plazo para interponer un recurso de reposición?",
+          "answer": "En un proceso regido por el CGP, si el auto se dicta en audiencia, la reposición se interpone verbalmente en el acto; si se dicta fuera de audiencia, por escrito dentro de los tres días siguientes a su notificación (art. 318). Contra un acto administrativo el plazo es de diez días desde la notificación (art. 76 del CPACA)."
+        },
+        {
+          "question": "¿Se puede redactar un recurso de reposición con inteligencia artificial?",
+          "answer": "Sí. Ninguna norma lo prohíbe, pero quien firma responde por el contenido: usted verifica la procedencia, el término y cada cita."
+        },
+        {
+          "question": "¿Hay que sustentar la reposición después de interponerla?",
+          "answer": "No hay un término posterior para hacerlo: el artículo 318 del CGP exige interponerla con expresión de las razones que la sustentan. Por eso el escrito debe llevar los argumentos completos."
+        },
+        {
+          "question": "¿Qué es la reposición con apelación en subsidio?",
+          "answer": "Es pedirle al juez que revoque su auto y, si no lo hace, que conceda la apelación ante el superior. Solo procede si el auto también es apelable (arts. 321 y 322 del CGP)."
+        },
+        {
+          "question": "¿En qué se diferencia el recurso de reposición de la revocación directa?",
+          "answer": "La reposición es un recurso con término (diez días contra actos administrativos) y su resolución deja en firme el acto. La revocación directa no es un recurso: procede por las causales del artículo 93 del CPACA, se resuelve en dos meses, no admite recurso y no revive los términos para demandar."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr011.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículos 318 a 322 (reposición y apelación)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr004.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículo 118 (cómputo de términos)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr003.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículo 110 (traslados)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1437_2011_pr001.html",
+      "title": "Secretaría del Senado – CPACA, artículos 74 a 79 (recursos contra actos administrativos)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1437_2011_pr002.html",
+      "title": "Secretaría del Senado – CPACA, artículos 87 y 93 a 97 (firmeza y revocación directa)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2213_2022.html",
+      "title": "Secretaría del Senado – Ley 2213 de 2022, artículos 3 y 9 (memoriales y traslados por canal digital)"
+    },
+    {
+      "type": "embed",
+      "url": "https://cortesuprema.gov.co/sala-civil-agraria-y-rural-sanciona-a-abogado-por-temeridad-procesal-al-citar-textos-legales-y-referencias-jurisprudenciales-apocrifas-generadas-por-la-ia/",
+      "title": "Corte Suprema – Sala Civil sanciona a abogado por citas apócrifas generadas por IA (Auto AC739-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/ia-para-abogados/",
+      "title": "Wabog – IA para abogados (consultado el 29-dic-2026)"
+    }
+  ]
+}
