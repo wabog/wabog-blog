@@ -1,0 +1,369 @@
+{
+  "slug": "control-de-procesos-judiciales-en-excel",
+  "title": "Control de procesos judiciales en Excel: columnas y fórmulas",
+  "date": "2026-12-30",
+  "tags": [
+    {
+      "slug": "vigilancia-judicial",
+      "name": "Vigilancia judicial"
+    }
+  ],
+  "excerpt": "Control de procesos judiciales en Excel: las columnas que debe tener, cómo guardar el radicado de 23 dígitos y la fórmula DIA.LAB para el vencimiento.",
+  "coverImage": "/covers/control-de-procesos-judiciales-en-excel.webp",
+  "readingTime": 9,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "Un control de procesos judiciales en Excel funciona si tiene una fila por proceso y, como mínimo, cinco columnas: radicado de 23 dígitos (en formato texto, porque Excel solo guarda 15 dígitos de un número), despacho y portal, última actuación con la fecha del estado, término con su vencimiento y responsable. El vencimiento se calcula con =DIA.LAB(fecha del estado; días; Inhábiles), donde «Inhábiles» es una hoja con los festivos, la vacancia judicial y los cierres del juzgado: así se aplica el artículo 118 del CGP, que cuenta los términos de días desde el día siguiente a la notificación y sin días inhábiles. El límite es que el Excel no revisa los portales ni avisa: alguien tiene que hacerlo cada día."
+    },
+    {
+      "type": "paragraph",
+      "text": "El control de procesos judiciales en Excel es la herramienta con la que empieza casi todo abogado independiente y muchas firmas pequeñas: una hoja con los radicados, el juzgado y la última novedad. Bien armado, sirve. Mal armado, da una falsa sensación de control: un radicado al que Excel le cambió los últimos dígitos, un vencimiento calculado sin la vacancia o una fila que nadie actualizó desde hace dos semanas. Esta guía explica qué columnas poner, qué fórmulas usar para contar días hábiles, cómo mantener la hoja al día y en qué momento conviene pasar a un programa para vigilar procesos."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué columnas debe tener un control de procesos judiciales en Excel"
+    },
+    {
+      "type": "paragraph",
+      "text": "La regla de oro es una fila por proceso y una columna por dato. Nada de celdas combinadas ni de varias actuaciones escritas en la misma celda: eso impide filtrar, ordenar por vencimiento y aplicar fórmulas. Estas son las columnas mínimas:"
+    },
+    {
+      "type": "image",
+      "src": "/images/control-de-procesos-judiciales-en-excel/columnas-control-de-procesos.webp",
+      "alt": "Las cinco columnas que no pueden faltar en un control de procesos en Excel: radicado de 23 dígitos en formato texto, despacho y portal, última actuación con la fecha del estado, término y vencimiento calculado con fórmula, y responsable.",
+      "caption": "Las cinco columnas mínimas de la hoja de control."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Columna",
+        "Qué se escribe",
+        "Ejemplo ilustrativo"
+      ],
+      "rows": [
+        [
+          "Radicado",
+          "Los 23 dígitos, seguidos y en formato texto",
+          "11001310300520240012300"
+        ],
+        [
+          "Cliente / alias",
+          "Cómo identifica el proceso el equipo",
+          "Ejecutivo Banco X contra Pérez"
+        ],
+        [
+          "Despacho",
+          "Juzgado o corporación",
+          "Juzgado 5 Civil del Circuito de Bogotá"
+        ],
+        [
+          "Portal",
+          "Dónde se consulta",
+          "CPNU, TYBA, SAMAI o SIUGJ"
+        ],
+        [
+          "Última actuación",
+          "La anotación tal como sale en el portal",
+          "Auto que libra mandamiento de pago"
+        ],
+        [
+          "Fecha del estado",
+          "Día en que se notificó por estado",
+          "18/12/2026"
+        ],
+        [
+          "Término (días)",
+          "Días hábiles que concede la ley o el auto",
+          "3"
+        ],
+        [
+          "Vencimiento",
+          "Fórmula (ver abajo)",
+          "14/01/2027"
+        ],
+        [
+          "Responsable",
+          "Quién revisa y quién actúa",
+          "Abogada A"
+        ],
+        [
+          "Última revisión",
+          "Fecha en que alguien miró el portal",
+          "30/12/2026"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "La columna «Última revisión» parece un detalle, pero es la que delata el problema más común: procesos que nadie consulta hace semanas. Ordenar por esa columna, de la más antigua a la más reciente, muestra en un segundo qué filas están desatendidas."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo registrar el radicado sin que Excel lo dañe"
+    },
+    {
+      "type": "paragraph",
+      "text": "El número de radicado de la Rama Judicial tiene 23 dígitos: 12 identifican el despacho y 11 el proceso (año, consecutivo y recurso). Excel, en cambio, solo guarda 15 dígitos significativos de un número. Microsoft lo explica en su página de soporte: los dígitos después del decimoquinto se cambian por ceros. Si escribe el radicado en una celda con formato general, Excel lo muestra en notación científica y, al copiarlo, los últimos ocho dígitos ya son ceros. La consulta en el portal no devolverá nada."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Antes de escribir o pegar, seleccione la columna y dele formato de Texto (Inicio > Número > Texto). Según Microsoft, cambiar el formato después no recupera los dígitos que ya se perdieron: hay que volver a escribirlos.",
+        "Si es un solo dato, escriba un apóstrofo antes del número ('11001...): Excel lo trata como texto.",
+        "Agregue una validación de datos que solo acepte 23 caracteres: Datos > Validación de datos > Longitud del texto > igual a 23.",
+        "Escríbalo seguido, sin guiones ni espacios, que es como lo piden la Consulta de Procesos Nacional Unificada, TYBA y SAMAI."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Qué significa cada bloque del número, y por qué un proceso «desaparece» cuando sube en apelación y cambian los dos últimos dígitos, lo explicamos aquí:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Número de radicado: qué significan sus 23 dígitos",
+      "href": "https://blog.wabog.com/numero-de-radicado/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fórmulas para contar días hábiles en Excel"
+    },
+    {
+      "type": "paragraph",
+      "text": "La parte jurídica la pone la ley. El artículo 118 del Código General del Proceso dice que el término concedido fuera de audiencia corre a partir del día siguiente al de la notificación de la providencia, y que en los términos de días no se cuentan los de vacancia judicial ni aquellos en que por cualquier circunstancia permanezca cerrado el juzgado. Tampoco se cuentan sábados, domingos ni festivos. La parte de Excel la ponen dos funciones:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "DIA.LAB(fecha_inicial; días; festivos): devuelve la fecha que cae un número de días laborables después de la fecha inicial, sin contar fines de semana ni las fechas de la lista de festivos. Es la que da el vencimiento.",
+        "DIAS.LAB(fecha_inicial; fecha_final; festivos): cuenta los días laborables entre dos fechas. Sirve para saber cuántos días hábiles le quedan a un término."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Como DIA.LAB no cuenta la fecha inicial, encaja con el artículo 118: si pone como fecha inicial la del estado, el primer día que suma es el día hábil siguiente. Con la fecha del estado en la columna F y el término en la G, el vencimiento es:"
+    },
+    {
+      "type": "code",
+      "lang": "text",
+      "code": "=DIA.LAB(F2;G2;Inhabiles!A:A)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El tercer argumento es lo que separa un cálculo correcto de uno peligroso. Cree una hoja llamada «Inhabiles» y escriba en la columna A, una fecha por celda, todos los días en que no corren términos:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Los festivos del año. La Ley 51 de 1983 fija cuáles se trasladan al lunes; por ejemplo, el Día de Reyes de 2027 (6 de enero, miércoles) se celebra el lunes 11 de enero.",
+        "Cada día de la vacancia judicial de fin de año, que va del 20 de diciembre al 10 de enero, como la describe la sentencia C-300 de 2026 de la Corte Constitucional.",
+        "Los días de la vacancia de Semana Santa, cuando el Consejo Superior de la Judicatura confirme las fechas.",
+        "Los cierres extraordinarios: suspensiones de términos decretadas por el Consejo Superior o por un consejo seccional, o los días en que su juzgado estuvo cerrado."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Un ejemplo con el calendario de esta temporada muestra la diferencia. Un auto notificado por estado el viernes 18 de diciembre de 2026, último día hábil antes de la vacancia, concede un término de 3 días. Sin la hoja de inhábiles, DIA.LAB devuelve el miércoles 23 de diciembre de 2026, una fecha en la que el juzgado está cerrado. Con los días de vacancia y el festivo de Reyes en la lista, devuelve el jueves 14 de enero de 2027: los días del término son el 12, el 13 y el 14 de enero."
+    },
+    {
+      "type": "image",
+      "src": "/images/control-de-procesos-judiciales-en-excel/vencimiento-dia-lab.webp",
+      "alt": "Ejemplo de vencimiento con DIA.LAB: un estado del viernes 18 de diciembre de 2026 con término de 3 días vence el miércoles 23 de diciembre si no se cargan los días inhábiles, y el jueves 14 de enero de 2027 si se cargan la vacancia y el festivo de Reyes.",
+      "caption": "El mismo término, con y sin la hoja de días inhábiles."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Términos de meses y días que faltan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los términos de meses o años no se cuentan en días hábiles. Según el mismo artículo 118, vencen el mismo día en que empezaron a correr, en el mes o año correspondiente; si ese mes no tiene ese día, vencen el último día del mes, y si el vencimiento cae en día inhábil, pasa al primer día hábil siguiente. En Excel, FECHA.MES(fecha_inicial; meses) devuelve la fecha que cae ese número de meses después. Para correr el resultado al siguiente día hábil cuando cae en inhábil, se combina con DIA.LAB:"
+    },
+    {
+      "type": "code",
+      "lang": "text",
+      "code": "=DIA.LAB(FECHA.MES(H2;G2)-1;1;Inhabiles!A:A)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Aquí H2 es el día en que empezó a correr el término y G2, el número de meses. Para el semáforo, una columna con =DIAS.LAB(HOY();vencimiento;Inhabiles!A:A) da los días hábiles que faltan, y un formato condicional que pinte de rojo los valores de 2 o menos ordena la prioridad del día. Las fórmulas solo hacen la aritmética: cuándo empieza un término, si un recurso lo interrumpió o si el expediente está al despacho lo decide el abogado con el artículo 118 en la mano. Lo explicamos con ejemplos aquí:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Artículo 118 CGP: cómo contar términos judiciales",
+      "href": "https://blog.wabog.com/como-contar-terminos-judiciales/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Una rutina para que el Excel no se quede viejo"
+    },
+    {
+      "type": "paragraph",
+      "text": "La hoja vale lo que vale su última actualización. Los estados se fijan de forma virtual, con la providencia insertada, según el artículo 9 de la Ley 2213 de 2022, así que la revisión se hace en los portales y en los micrositios de los despachos. Una rutina que funciona:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Cada mañana, filtre por portal y consulte los procesos de cada uno en bloque: primero CPNU, luego TYBA, SAMAI y SIUGJ.",
+        "Si hay una actuación nueva, actualice «Última actuación» y «Fecha del estado», y escriba el término si la providencia lo concede.",
+        "Ponga la fecha de hoy en «Última revisión», haya o no novedad.",
+        "Ordene por «Vencimiento» y revise las filas en rojo antes de cualquier otra tarea.",
+        "Al menos una vez por semana, ordene por «Última revisión» y atienda las filas más viejas."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Dónde y cómo se consulta cada portal, paso a paso, está en esta guía:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Seguimiento de procesos judiciales: dónde consultar cada portal",
+      "href": "https://blog.wabog.com/seguimiento-de-procesos-judiciales/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Los límites de llevar los procesos en Excel"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "No avisa. El Excel no sabe que salió un estado; se entera cuando alguien entra al portal. Un día sin revisar es un día de término que corre sin que nadie lo vea.",
+        "Depende de una persona. Si quien lleva la hoja se incapacita, sale a vacaciones o se va de la firma, la vigilancia se detiene.",
+        "La hoja de inhábiles se desactualiza: una suspensión de términos que nadie cargó cambia todos los vencimientos.",
+        "Las versiones se multiplican: el archivo del correo, el del escritorio y el de la nube dejan de coincidir.",
+        "El tiempo crece con los procesos: cada radicado nuevo es una consulta más por día, en uno o varios portales."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "La fecha que cuenta es la del estado",
+      "text": "No tome como punto de partida la fecha del auto ni el día en que la actuación apareció en la consulta del portal. El término corre desde el día siguiente a la notificación (CGP, art. 118), y la notificación por estado tiene su propia fecha."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cuándo pasar a un programa para vigilar procesos"
+    },
+    {
+      "type": "paragraph",
+      "text": "No hay un número mágico, pero sí señales claras: la revisión diaria ya toma más de una hora, hay procesos en varios portales, más de una persona edita la hoja o ya hubo un susto con un estado que se vio tarde. En ese punto, el Excel sigue siendo útil como registro, pero la revisión conviene dejársela a un software de vigilancia judicial."
+    },
+    {
+      "type": "paragraph",
+      "text": "La transición no obliga a empezar de cero. En Wabog, por ejemplo, según su centro de ayuda, los procesos se importan en lote con una plantilla de Excel de dos columnas, radicado y alias, hasta 100 procesos por archivo; la vista previa marca como inválida la fila cuyo radicado no tenga 23 dígitos. Después, Wabog revisa los procesos dos veces al día, incluidos sábados y domingos, en fuentes como la Consulta de Procesos Nacional Unificada, TYBA, SAMAI, SIUGJ y Publicaciones Procesales, y avisa por WhatsApp o por correo cuando hay una novedad. Se puede probar 15 días gratis."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Programa para vigilar procesos: el software de vigilancia judicial de Wabog",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Por qué Excel cambia los últimos dígitos del radicado por ceros?",
+          "answer": "Porque Excel solo guarda 15 dígitos significativos de un número, y el radicado tiene 23. Dé formato de texto a la columna antes de escribir o pegar los radicados, o escriba un apóstrofo antes del número. Cambiar el formato después no recupera los dígitos perdidos."
+        },
+        {
+          "question": "¿Qué fórmula de Excel calcula el vencimiento de un término judicial?",
+          "answer": "Para términos de días, =DIA.LAB(fecha del estado; días; lista de inhábiles). DIA.LAB no cuenta la fecha inicial, así que el conteo empieza el día hábil siguiente al estado, como dice el artículo 118 del CGP. La lista debe tener festivos, vacancia judicial y cierres del juzgado."
+        },
+        {
+          "question": "¿Los días de vacancia judicial cuentan en los términos?",
+          "answer": "En los términos de días, no: el artículo 118 del CGP excluye los días de vacancia judicial y aquellos en que el juzgado permanezca cerrado. Los términos de meses y años corren por calendario y, si vencen en día inhábil, pasan al primer día hábil siguiente."
+        },
+        {
+          "question": "¿Qué columnas debe tener una plantilla de control de procesos judiciales?",
+          "answer": "Como mínimo: radicado de 23 dígitos, cliente o alias, despacho, portal, última actuación, fecha del estado, término, vencimiento, responsable y fecha de la última revisión."
+        },
+        {
+          "question": "¿Cuándo conviene dejar el Excel y usar un software de vigilancia judicial?",
+          "answer": "Cuando revisar los portales toma más de una hora al día, los procesos están en varios portales, varias personas editan la hoja o ya se vio tarde un estado. El software revisa los portales y avisa; el Excel solo guarda lo que alguien escribe."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr004.html",
+      "title": "Secretaría del Senado – Código General del Proceso, art. 118: cómputo de términos"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2213_2022.html",
+      "title": "Secretaría del Senado – Ley 2213 de 2022, art. 9: notificación por estado y traslados"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2026/C-300-26.htm",
+      "title": "Corte Constitucional – Sentencia C-300 de 2026: vacancia judicial del 20 de diciembre al 10 de enero"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4954",
+      "title": "Función Pública – Ley 51 de 1983: días festivos y cuáles se trasladan al lunes"
+    },
+    {
+      "type": "embed",
+      "url": "https://actosadministrativos.ramajudicial.gov.co/Home/GetFile?nombreArchivo=Extra14-97.pdf",
+      "title": "Consejo Superior de la Judicatura – Acuerdo 201 de 1997: código único de radicación de procesos"
+    },
+    {
+      "type": "embed",
+      "url": "https://support.microsoft.com/es-es/excel/functions/workday-function",
+      "title": "Soporte de Microsoft – Función DIA.LAB (consultado el 30-dic-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://support.microsoft.com/es-es/office/dias-lab-funci%C3%B3n-dias-lab-48e717bf-a7a3-495f-969e-5005e3eb18e7",
+      "title": "Soporte de Microsoft – Función DIAS.LAB (consultado el 30-dic-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://support.microsoft.com/es-es/office/funci%C3%B3n-fecha-mes-3c920eb2-6e66-44e7-a1f5-753ae47ee4f5",
+      "title": "Soporte de Microsoft – Función FECHA.MES (consultado el 30-dic-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://support.microsoft.com/es-es/help/269370/last-digits-are-changed-to-zeroes-when-you-type-long-numbers-in-cells",
+      "title": "Soporte de Microsoft – Los últimos dígitos se cambian a ceros al escribir números largos (consultado el 30-dic-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://ayuda.wabog.com/primeros-pasos/como-agregar-procesos-en-lote/",
+      "title": "Centro de ayuda de Wabog – Cómo agregar varios procesos a la vez (consultado el 30-dic-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://ayuda.wabog.com/procesos/frecuencia-de-revision/",
+      "title": "Centro de ayuda de Wabog – Con qué frecuencia revisa Wabog los procesos (consultado el 30-dic-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/vigilancia-judicial/",
+      "title": "Wabog – Software de vigilancia judicial (consultado el 30-dic-2026)"
+    }
+  ]
+}
