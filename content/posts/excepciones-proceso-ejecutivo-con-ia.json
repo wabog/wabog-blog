@@ -1,0 +1,340 @@
+{
+  "slug": "excepciones-proceso-ejecutivo-con-ia",
+  "title": "Excepciones en el proceso ejecutivo con IA: plazos y guía",
+  "date": "2026-12-31",
+  "tags": [
+    {
+      "slug": "ia-legal",
+      "name": "IA para abogados"
+    },
+    {
+      "slug": "legaltech",
+      "name": "LegalTech"
+    }
+  ],
+  "excerpt": "Excepciones en el proceso ejecutivo con IA: 10 días para las de mérito (CGP 442), reposición para las previas, art. 784 del C. de Co. y qué verificar.",
+  "coverImage": "/covers/excepciones-proceso-ejecutivo-con-ia.webp",
+  "readingTime": 9,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "Contra un mandamiento de pago hay dos vías. Las excepciones de mérito (pago, prescripción, entre otras) se proponen en los diez días siguientes a la notificación, con hechos y pruebas (art. 442 del CGP). Los defectos formales del título, las excepciones previas y el beneficio de excusión van por reposición, en tres días (arts. 318, 430 y 442). Contra un pagaré o una letra rigen las excepciones del artículo 784 del Código de Comercio. La IA ordena hechos y pruebas; fechas, cifras y citas las verifica el abogado."
+    },
+    {
+      "type": "paragraph",
+      "text": "Las excepciones en el proceso ejecutivo son la defensa del deudor frente al mandamiento de pago y el primer escrito que responde el abogado de una casa de cobranza. Esta guía explica qué excepciones caben, en qué plazo y por qué vía, según el Código General del Proceso (CGP), y cómo usar la IA sin que invente hechos, fechas ni citas."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Excepciones en el proceso ejecutivo: dos vías contra el mandamiento de pago"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según el artículo 430 del CGP, los requisitos formales del título solo pueden discutirse mediante reposición contra el mandamiento ejecutivo; después, el juez no puede reconocer esos defectos ni en la sentencia ni en el auto que ordena seguir adelante la ejecución. Por eso el primer paso es separar lo que va por reposición de lo que va como excepción de mérito."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Por reposición (tres días desde la notificación, art. 318): los defectos formales del título (art. 430), los hechos que configuran excepciones previas y el beneficio de excusión (art. 442, numeral 3).",
+        "Como excepciones de mérito (diez días desde la notificación, art. 442, numeral 1): los hechos que extinguen o enervan la obligación, como el pago, la prescripción o la compensación. El escrito debe expresar los hechos en que se fundan y acompañar las pruebas."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/images/excepciones-proceso-ejecutivo-con-ia/dos-vias-mandamiento-de-pago.webp",
+      "alt": "Comparativa de las dos vías contra el mandamiento de pago: la reposición, en 3 días, para defectos formales del título, excepciones previas y beneficio de excusión; las excepciones de mérito, en 10 días, para pago, prescripción y otros hechos, con pruebas.",
+      "caption": "Qué va por reposición y qué va como excepción de mérito (arts. 430 y 442 del CGP)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Las excepciones previas son las del artículo 100 del CGP (falta de competencia, cláusula compromisoria, indebida representación, ineptitud de la demanda, pleito pendiente, entre otras). En el ejecutivo van dentro de la reposición; si prospera una que no termina el proceso, el juez puede darle al ejecutante cinco días para subsanar, so pena de revocar la orden de pago (art. 442, numeral 3)."
+    },
+    {
+      "type": "paragraph",
+      "text": "El mandamiento ejecutivo no es apelable (art. 438). Cómo redactar la reposición y contar su plazo:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Recurso de reposición con IA: cómo redactarlo y verificarlo",
+      "href": "https://blog.wabog.com/recurso-de-reposicion-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Plazo: los diez días del artículo 442 y cómo se cuentan"
+    },
+    {
+      "type": "paragraph",
+      "text": "El término de diez días para las excepciones de mérito corre desde el día siguiente a la notificación del mandamiento, en días hábiles, sin contar la vacancia judicial ni los días en que el juzgado esté cerrado (art. 118 del CGP). Corre a la vez que los cinco días que el artículo 431 le da al deudor para pagar una suma de dinero: no se suman."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Si la notificación personal se hizo por mensaje de datos, el artículo 8 de la Ley 2213 de 2022 la entiende realizada dos días hábiles después del envío, y los términos empiezan a contarse cuando hay acuse de recibo o se puede constatar el acceso al mensaje.",
+        "Si el deudor interpone reposición contra el mandamiento, el artículo 118 del CGP interrumpe el término que corre desde esa notificación: vuelve a empezar al día siguiente de la notificación del auto que resuelve el recurso.",
+        "Si hay varios ejecutados, las reposiciones se tramitan y resuelven en conjunto cuando todos estén notificados (art. 438)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "La consecuencia de dejar vencer el plazo es dura: si el ejecutado no propone excepciones a tiempo, el juez ordena seguir adelante la ejecución, el avalúo y remate de los bienes embargados y la liquidación del crédito, por auto que no admite recurso (art. 440)."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Cómo contar términos judiciales según el artículo 118 del CGP",
+      "href": "https://blog.wabog.com/como-contar-terminos-judiciales/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué excepciones de mérito se pueden proponer"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 442 no trae una lista cerrada para el ejecutivo común: exige expresar los hechos y aportar las pruebas. Hay dos límites que conviene revisar primero."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Si el título es una sentencia, una conciliación o una transacción"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si se cobra una providencia, o una conciliación o transacción aprobada por quien ejerce función jurisdiccional, el numeral 2 del artículo 442 solo admite pago, compensación, confusión, novación, remisión, prescripción o transacción por hechos posteriores, la nulidad por indebida representación o falta de notificación o emplazamiento y la pérdida de la cosa debida."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Si el título es un pagaré, una letra o un cheque"
+    },
+    {
+      "type": "paragraph",
+      "text": "Contra la acción cambiaria, el artículo 784 del Código de Comercio dice que «sólo podrán oponerse» las excepciones que enumera en trece numerales. Las más usadas en la práctica de cobro:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Excepción (art. 784 C. de Co.)",
+        "Qué hay que mostrar"
+      ],
+      "rows": [
+        [
+          "No haber firmado el título (num. 1)",
+          "Que la firma no es del demandado"
+        ],
+        [
+          "Falta de requisitos del título (num. 4)",
+          "El requisito que falta y que la ley no suple"
+        ],
+        [
+          "Alteración del texto (num. 5)",
+          "Qué se cambió en el título"
+        ],
+        [
+          "Pago total o parcial y quitas (num. 7)",
+          "Que el pago consta en el título"
+        ],
+        [
+          "Prescripción o caducidad (num. 10)",
+          "Las fechas de vencimiento y de notificación"
+        ],
+        [
+          "Negocio subyacente (num. 12)",
+          "Que el demandante fue parte del negocio o no es tenedor de buena fe exenta de culpa"
+        ],
+        [
+          "Personales contra el actor (num. 13)",
+          "La relación directa con quien demanda"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ojo con el numeral 7: exige que el pago conste en el título. Un abono que no aparece en el pagaré tendría que alegarse por los numerales 12 o 13, que dependen de quién demanda. Y antes de proponer la falta de requisitos como excepción, revise si no era un defecto formal que solo cabía en la reposición (art. 430)."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Requisitos formales del título ejecutivo: qué cambió",
+      "href": "https://blog.wabog.com/requisitos-formales-titulo-ejecutivo/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "La prescripción hay que alegarla"
+    },
+    {
+      "type": "paragraph",
+      "text": "El juez reconoce de oficio las excepciones probadas, salvo la prescripción, la compensación y la nulidad relativa; si la prescripción no se propone a tiempo, se entiende renunciada (art. 282 del CGP). La acción cambiaria directa prescribe en tres años desde el vencimiento (art. 789 del C. de Co.), y la demanda solo la interrumpe si el mandamiento se notifica al deudor dentro del año siguiente a su notificación al demandante (art. 94 del CGP)."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Prescripción del pagaré: cómo interrumpirla a tiempo",
+      "href": "https://blog.wabog.com/prescripcion-del-pagare/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué pasa después: traslado, audiencia y sentencia"
+    },
+    {
+      "type": "paragraph",
+      "text": "De las excepciones de mérito se corre traslado al ejecutante por diez días, mediante auto, para que se pronuncie y aporte o pida pruebas (art. 443, numeral 1). Luego el juez cita a la audiencia del artículo 392 en los ejecutivos de mínima cuantía, o a la audiencia inicial y, si hace falta, a la de instrucción y juzgamiento (arts. 372 y 373) en los de menor y mayor cuantía."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Si las excepciones prosperan por completo, la sentencia termina el proceso, ordena el desembargo y condena al ejecutante en costas y perjuicios (art. 443, numeral 3).",
+        "Si no prosperan, o prosperan en parte, la sentencia ordena seguir adelante la ejecución en la forma que corresponda (numeral 4)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Para el abogado de cobranza, el traslado es el momento de responder cada excepción con documentos: abonos, fechas de notificación, endosos. El lado del acreedor:"
+    },
+    {
+      "type": "cta_pill",
+      "label": "Demanda ejecutiva con IA: cómo redactarla paso a paso",
+      "href": "https://blog.wabog.com/demanda-ejecutiva-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo preparar las excepciones de mérito con IA"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Lea usted el mandamiento, anote la fecha de notificación, el valor y el tipo de título, y lleve a la agenda los términos de tres y diez días.",
+        "Decida qué va por reposición (requisitos formales, previas, excusión) y qué va como excepción de mérito.",
+        "Reúna las pruebas: recibos, extractos, el título, las comunicaciones y la constancia de notificación.",
+        "Pida a la IA que ordene los hechos en una cronología y los relacione con cada excepción, citando el documento de donde sale cada fecha o cifra.",
+        "Compare cada fecha y cada valor con el documento original, y cada artículo con el texto oficial.",
+        "Redacte el escrito final usted: hechos, excepciones con su fundamento, pruebas y la solicitud."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Una instrucción como esta sirve para el paso 4 (pegue debajo los documentos, sin datos personales):"
+    },
+    {
+      "type": "code",
+      "lang": "text",
+      "code": "Actúa como abogado\nlitigante en Colombia.\nAbajo hay un mandamiento\nde pago y pruebas.\n1) Arma una cronología\nde fechas y valores.\n2) Junto a cada dato,\ncita el documento y la\nfrase de donde sale.\n3) Indica qué hechos\npodrían sustentar pago,\nprescripción u otra\nexcepción de mérito.\nNo inventes fechas,\nvalores ni sentencias.\nSi falta un dato, dilo."
+    },
+    {
+      "type": "paragraph",
+      "text": "Con la fuente junto a cada dato se revisa rápido donde más falla la IA: una fecha de vencimiento mal leída cambia la prescripción, y un abono mal sumado cambia el pago parcial."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué verificar antes de radicar"
+    },
+    {
+      "type": "image",
+      "src": "/images/excepciones-proceso-ejecutivo-con-ia/checklist-excepciones-ejecutivo.webp",
+      "alt": "Checklist antes de radicar excepciones en un proceso ejecutivo: el término de 10 días sigue vivo, cada excepción tiene hechos y pruebas, la prescripción quedó alegada y cada fecha y cita coincide con la fuente.",
+      "caption": "Cuatro comprobaciones que no se le delegan a la IA."
+    },
+    {
+      "type": "paragraph",
+      "text": "Además, envíe el escrito a las demás partes por su canal digital (Ley 2213, art. 3). El riesgo de las citas inventadas ya tuvo consecuencias: en el Auto AC739-2026, la Sala de Casación Civil, Agraria y Rural de la Corte Suprema sancionó a un abogado por citar textos legales y referencias jurisprudenciales apócrifas generadas con IA."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Excepciones en el proceso ejecutivo con IA en Wabog"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según su página de IA para abogados (consultada el 31 de diciembre de 2026), los agentes de Wabog revisan los procesos en la Rama Judicial, Publicaciones Procesales, SAMAI, SIUGJ, TYBA y los casos de la Fiscalía, leen cada auto nuevo —como el mandamiento de pago— con el fragmento y la página de donde sale cada dato, proponen el término que usted confirma y avisan por WhatsApp o correo. Con la Asistencia inteligente, una función adicional, preparan borradores de escritos que usted edita y radica."
+    },
+    {
+      "type": "cta_pill",
+      "label": "IA para abogados: del mandamiento de pago al borrador",
+      "href": "https://wabog.com/ia-para-abogados/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Cuál es el plazo para proponer excepciones en un proceso ejecutivo?",
+          "answer": "Diez días hábiles desde la notificación del mandamiento ejecutivo para las excepciones de mérito (art. 442 del CGP). Los defectos formales del título, las excepciones previas y el beneficio de excusión se alegan por reposición, dentro de los tres días siguientes a la notificación (arts. 318, 430 y 442)."
+        },
+        {
+          "question": "¿Cuál es la diferencia entre excepciones previas y de mérito en el ejecutivo?",
+          "answer": "Las previas (art. 100 del CGP) atacan el procedimiento, como la falta de competencia o la indebida representación, y en el ejecutivo se alegan con reposición contra el mandamiento. Las de mérito atacan la obligación, como el pago o la prescripción, y se proponen en los diez días con hechos y pruebas."
+        },
+        {
+          "question": "¿Qué excepciones se pueden proponer contra un pagaré?",
+          "answer": "Las trece que enumera el artículo 784 del Código de Comercio, entre ellas no haber firmado el título, la falta de requisitos, la alteración del texto, el pago que conste en el título, la prescripción o caducidad, las derivadas del negocio subyacente y las personales contra el demandante."
+        },
+        {
+          "question": "¿El juez puede declarar la prescripción si el deudor no la alega?",
+          "answer": "No. El artículo 282 del CGP excluye la prescripción de las excepciones que el juez reconoce de oficio y dice que, si no se propone oportunamente, se entiende renunciada."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr015.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículos 430 a 443 (mandamiento ejecutivo y excepciones)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr003.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículos 94 y 100 (interrupción de la prescripción y excepciones previas)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr004.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículo 118 (cómputo de términos)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr009.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículo 282 (resolución sobre excepciones)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr011.html",
+      "title": "Secretaría del Senado – Código General del Proceso, artículo 318 (recurso de reposición)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_comercio_pr024.html",
+      "title": "Secretaría del Senado – Código de Comercio, artículos 784 y 789 (excepciones y prescripción de la acción cambiaria)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2213_2022.html",
+      "title": "Secretaría del Senado – Ley 2213 de 2022, artículos 3 y 8 (memoriales y notificación personal por mensaje de datos)"
+    },
+    {
+      "type": "embed",
+      "url": "https://cortesuprema.gov.co/sala-civil-agraria-y-rural-sanciona-a-abogado-por-temeridad-procesal-al-citar-textos-legales-y-referencias-jurisprudenciales-apocrifas-generadas-por-la-ia/",
+      "title": "Corte Suprema – Sala Civil sanciona a abogado por citas apócrifas generadas por IA (Auto AC739-2026)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/ia-para-abogados/",
+      "title": "Wabog – IA para abogados (consultado el 31-dic-2026)"
+    }
+  ]
+}
