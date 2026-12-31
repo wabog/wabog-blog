@@ -2,7 +2,7 @@
   "slug": "guia-software-vigilancia-judicial-colombia",
   "title": "Mejores software de vigilancia judicial en Colombia",
   "date": "2026-02-21",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-31",
   "tags": [
     {
       "slug": "vigilancia-judicial",
@@ -339,7 +339,7 @@
           "CPNU, Publicaciones Procesales, SAMAI, SIUGJ, TYBA y Fiscalía",
           "Todos los días, incluidos fines de semana y vacancia; PRO 1 consulta diaria a la Rama, TEAM 2",
           "WhatsApp, correo o ambos",
-          "$1.100 (PRO: $55.000 por 50; TEAM: $110.000 por 100); $880 en pago anual",
+          "$1.300 (PRO: $65.000 por 50) a $1.100 (TEAM: $110.000 por 100); $1.040 y $880 con pago anual",
           "15 días",
           "Resumen del auto con IA, propuesta de términos, borradores"
         ]
@@ -485,7 +485,7 @@
       "type": "callout",
       "tone": "info",
       "title": "Transparencia",
-      "text": "Esta guía la escribe el equipo de Wabog. Como referencia, estos son nuestros precios publicados en wabog.com y en el centro de ayuda al 20 de diciembre de 2026; los de los demás proveedores están en la tabla comparativa de arriba, cada uno con su fuente."
+      "text": "Esta guía la escribe el equipo de Wabog. Como referencia, estos son nuestros precios publicados en wabog.com y en el centro de ayuda al 31 de diciembre de 2026; los de los demás proveedores están en la tabla comparativa de arriba, cada uno con su fuente."
     },
     {
       "type": "table",
@@ -498,7 +498,7 @@
         [
           "Pro",
           "Hasta 50",
-          "$55.000 COP"
+          "$65.000 COP"
         ],
         [
           "Team",
@@ -608,7 +608,7 @@
         },
         {
           "question": "¿Cuánto cuesta?",
-          "answer": "Depende del proveedor y del número de procesos. Compara el precio por proceso al mes. Wabog publica planes desde $55.000 COP al mes por hasta 50 procesos, con 15 días de prueba gratis."
+          "answer": "Depende del proveedor y del número de procesos. Compara el precio por proceso al mes. Wabog publica planes desde $65.000 COP al mes por hasta 50 procesos, con 15 días de prueba gratis."
         },
         {
           "question": "¿Sirve para procesos del Consejo de Estado?",
@@ -733,7 +733,7 @@
     {
       "type": "embed",
       "url": "https://wabog.com/",
-      "title": "[22] Wabog – planes y precios (consultado el 20 de diciembre de 2026)"
+      "title": "[22] Wabog – planes y precios (consultado el 31 de diciembre de 2026)"
     },
     {
       "type": "embed",
