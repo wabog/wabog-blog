@@ -1,0 +1,315 @@
+{
+  "slug": "desarchivo-de-procesos-judiciales",
+  "title": "Desarchivo de procesos judiciales: cómo pedirlo y costo",
+  "date": "2027-01-01",
+  "tags": [
+    {
+      "slug": "vigilancia-judicial",
+      "name": "Vigilancia judicial"
+    }
+  ],
+  "excerpt": "Desarchivo de procesos judiciales: a quién se pide, qué datos lleva, el arancel de $8.250 del Acuerdo PCSJA23-12106 y qué hacer si el juzgado no responde.",
+  "coverImage": "/covers/desarchivo-de-procesos-judiciales.webp",
+  "readingTime": 8,
+  "author": "Wabog",
+  "blocks": [
+    {
+      "type": "tldr",
+      "text": "El desarchivo de procesos judiciales es el trámite para sacar del archivo un expediente terminado y volver a consultarlo o actuar en él. Se pide al juzgado que lo archivó o al archivo central de la Dirección Seccional, con el radicado de 23 dígitos y, en Bogotá, el número de paquete o caja y el año. Si el expediente es físico, el arancel es de $8.250 (Acuerdo PCSJA23-12106), que se paga en el Banco Agrario. Si no responden, la Corte Constitucional ha tutelado el derecho de petición hasta que el desarchivo se haga de verdad."
+    },
+    {
+      "type": "paragraph",
+      "text": "El desarchivo de procesos judiciales es uno de esos trámites que todo abogado termina haciendo y que ninguna norma explica paso a paso. Pasa cuando hay que pedir copias de un proceso viejo, retirar un oficio de desembargo que nunca se tramitó, reclamar un título de depósito o retomar una actuación después de la terminación. El problema es que cada Dirección Seccional de Administración Judicial publica su propio procedimiento. Esta guía reúne lo que dicen las normas y las ventanillas oficiales de la Rama Judicial, consultadas el 1 de enero de 2027."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué es el desarchivo de un proceso judicial y cuándo se pide"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cuando un proceso termina, el expediente no se destruye: se archiva. El artículo 122 del Código General del Proceso dice que el expediente de cada proceso concluido se archivará según la reglamentación del Consejo Superior de la Judicatura, que siempre se debe informar al juzgado de conocimiento el sitio del archivo y que la oficina de archivo ordena la expedición de copias y hace los desgloses del caso. Desarchivar es pedir que ese expediente salga de la bodega, física o digital, y vuelva al juzgado o a manos del interesado."
+    },
+    {
+      "type": "paragraph",
+      "text": "Los motivos más comunes son prácticos:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Pedir copias o certificaciones de un proceso terminado, por ejemplo para probar una sentencia en otro trámite.",
+        "Retirar oficios de levantamiento de medidas cautelares o documentos desglosados que quedaron pendientes.",
+        "Revisar el expediente antes de presentar de nuevo una demanda, por ejemplo tras una terminación por desistimiento tácito.",
+        "Reactivar una actuación que todavía procede en el mismo expediente."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Si lo que necesita es ver un expediente que sigue activo, el camino es otro: la consulta en línea o el acceso al expediente electrónico, que explicamos en la guía de expediente digital."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Expediente digital: cómo consultarlo y pedir acceso",
+      "href": "https://blog.wabog.com/expediente-digital/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cómo desarchivar un proceso: los cuatro pasos"
+    },
+    {
+      "type": "image",
+      "src": "/images/desarchivo-de-procesos-judiciales/pasos-desarchivo.webp",
+      "alt": "Cuatro pasos para desarchivar un proceso judicial: ubicar el archivo (juzgado, paquete o caja y año), pagar el arancel de $8.250 si el expediente es físico, radicar la solicitud en el canal de la seccional o del juzgado y hacer seguimiento al trámite",
+      "caption": "Orden sugerido: primero los datos del archivo, luego el pago y la solicitud."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "1. Ubique dónde quedó archivado"
+    },
+    {
+      "type": "paragraph",
+      "text": "Empiece por la consulta del proceso en el portal de la Rama Judicial con el radicado de 23 dígitos: allí aparecen el despacho y las últimas actuaciones registradas. La ventanilla de servicios de la Dirección Seccional de Bogotá pide, como datos mínimos, el juzgado que archivó el expediente, el radicado completo, el número de paquete o caja y el año del archivo, los nombres del demandante y del demandado, y la identificación y el correo del solicitante. Si no tiene el paquete y el año, la misma seccional indica que se los pida al juzgado que archivó el proceso."
+    },
+    {
+      "type": "image",
+      "src": "/images/desarchivo-de-procesos-judiciales/datos-solicitud-desarchivo.webp",
+      "alt": "Lista de datos para pedir el desarchivo: radicado de 23 dígitos, juzgado que dio la orden de archivo, paquete o caja y año, partes y su identificación, y soporte del pago y poder si el trámite los exige",
+      "caption": "Datos que pide la Dirección Seccional de Bogotá; otras seccionales piden datos distintos."
+    },
+    {
+      "type": "paragraph",
+      "text": "¿No tiene el radicado? Puede buscarlo por el nombre o el documento de una de las partes, como explicamos en la guía de consulta de procesos por cédula."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Consulta de procesos por cédula: cómo encontrar el radicado",
+      "href": "https://blog.wabog.com/consulta-de-procesos-por-cedula/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "2. Pague el arancel de desarchivo"
+    },
+    {
+      "type": "paragraph",
+      "text": "El Acuerdo PCSJA23-12106 del 31 de octubre de 2023 del Consejo Superior de la Judicatura fija el arancel judicial «del desarchivo» en $8.250. El mismo acuerdo aclara dos cosas que conviene saber antes de pagar:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Las tarifas se aplican a los procesos no digitalizados, a los archivados físicamente y a los trámites que deban hacerse en físico o en papel. Las copias auténticas en formato electrónico y las certificaciones electrónicas no tienen costo.",
+        "El pago se hace en la cuenta corriente 3-0820-000755-4, convenio 14975 del Banco Agrario, o por el botón PSE de ese banco."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "El acuerdo también dice que las tarifas se actualizarán con el IPC de la vigencia anterior, y el artículo 362 del CGP ordena regular el arancel cada dos años. A la fecha de consulta no encontramos un acuerdo posterior publicado, y las ventanillas de Bogotá y Bucaramanga siguen pidiendo $8.250. Aun así, confirme el valor con el juzgado o la seccional antes de consignar. En Bogotá, el recibo lleva como referencias la identificación del demandante y el número del proceso de 23 dígitos."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "3. Radique la solicitud en el canal correcto"
+    },
+    {
+      "type": "paragraph",
+      "text": "Aquí es donde más cambia el trámite. Estas son las reglas que publican tres seccionales en la ventanilla de servicios de la Rama Judicial:"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Seccional",
+        "Cómo se pide",
+        "Tiempo y costo que publica"
+      ],
+      "rows": [
+        [
+          "Bogotá (Archivo Central)",
+          "Formulario en línea de la ventanilla, con el soporte del pago",
+          "Por demanda; pago en el Banco Agrario si el proceso lo requiere"
+        ],
+        [
+          "Bogotá (Centro de Servicios de juzgados civiles, laborales y de familia)",
+          "Formulario en línea; llega un correo con el número de la solicitud",
+          "48 horas para radicar la solicitud; pide el pago de $8.250"
+        ],
+        [
+          "Bucaramanga",
+          "Solicitud escrita ante el juzgado donde está el expediente",
+          "De 8 a 15 días; arancel de $8.250"
+        ],
+        [
+          "Montería",
+          "Correo a la Oficina Judicial con datos personales, documento de identidad, formato de desarchivo y poder si aplica",
+          "10 días; entrega el expediente por correo electrónico"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Si su ciudad no aparece, busque en la ventanilla de servicios de la Rama Judicial la página de su Dirección Seccional o escriba al correo del juzgado que archivó el proceso. Si actúa como apoderado, adjunte el poder: Montería lo pide de forma expresa."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "4. Haga seguimiento y guarde la constancia"
+    },
+    {
+      "type": "paragraph",
+      "text": "Guarde el correo o el número de radicado de la solicitud y la fecha de envío. Esa constancia es la que le servirá si el trámite se demora. Bogotá, por ejemplo, permite hacer seguimiento por teléfono y por el correo del archivo central publicado en su ventanilla."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Un proceso desarchivado vuelve a moverse",
+      "text": "Cuando el expediente regresa al juzgado, el despacho puede dictar autos nuevos que se notifican por estado, como el que resuelve su solicitud. Si el proceso ya no estaba en su lista de seguimiento, agréguelo de nuevo el mismo día en que radica la solicitud."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Qué hacer si no responden la solicitud de desarchivo"
+    },
+    {
+      "type": "paragraph",
+      "text": "Primero, insista por escrito y deje constancia. Si el silencio sigue, la jurisprudencia constitucional da herramientas claras. En la sentencia T-938 de 2009, la Corte Constitucional recordó que frente a peticiones de naturaleza administrativa o por fuera del marco del proceso se aplican las normas de la administración pública, y que también se puede predicar la violación del derecho de petición cuando una autoridad judicial no las atiende."
+    },
+    {
+      "type": "paragraph",
+      "text": "La sentencia T-425 de 2011 fue más lejos en un caso de desarchivo. La Corte explicó que el término de 15 días para resolver opera ante autoridades judiciales cuando la solicitud se presenta por fuera de un proceso, y que si se pide una actuación concreta, el derecho solo queda satisfecho cuando esa actuación se materializa. Por eso concluyó que la petición de la demandante solo quedaría resuelta con el desarchivo efectivo del expediente, ordenó al juzgado informar en 48 horas qué había hecho y, si no era posible desarchivar, iniciar la reconstrucción del expediente en un plazo máximo de dos meses."
+    },
+    {
+      "type": "paragraph",
+      "text": "En la práctica, la ruta es esta:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Presente un derecho de petición al juzgado o al archivo central, con la solicitud inicial y la constancia de envío. El artículo 14 de la Ley 1755 de 2015 fija 15 días para resolver y 10 días para las peticiones de documentos.",
+        "Si vence el plazo sin respuesta de fondo, presente una acción de tutela por violación del derecho de petición, con las constancias de la solicitud y del pago.",
+        "Si el expediente se perdió, pida la reconstrucción: el artículo 126 del CGP prevé una audiencia en la que las partes aportan las grabaciones y documentos que tengan."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Para redactar la petición con sus requisitos y plazos, le puede servir nuestra guía de derecho de petición con IA."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Derecho de petición con IA: requisitos y plazos",
+      "href": "https://blog.wabog.com/derecho-de-peticion-con-ia/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Después del desarchivo: vigile el proceso otra vez"
+    },
+    {
+      "type": "paragraph",
+      "text": "El riesgo del desarchivo no está en el trámite, sino en lo que viene después. Un proceso que pasó meses o años en el archivo suele estar por fuera de la rutina de revisión de la firma, y los términos que abre un auto nuevo corren, según el artículo 118 del CGP, desde el día siguiente a la notificación, se haya enterado o no. Por eso conviene volver a incluirlo en la vigilancia de procesos judiciales desde el día en que se radica la solicitud."
+    },
+    {
+      "type": "paragraph",
+      "text": "Con un software de vigilancia judicial como Wabog, según su centro de ayuda, el proceso se agrega con el radicado de 23 dígitos, se revisa dos veces al día en fuentes como la Consulta de Procesos Nacional Unificada, TYBA, SAMAI, SIUGJ y Publicaciones Procesales, y los avisos llegan por WhatsApp o por correo electrónico."
+    },
+    {
+      "type": "cta_pill",
+      "label": "Vigilancia de procesos judiciales: el software de vigilancia judicial de Wabog",
+      "href": "https://wabog.com/vigilancia-judicial/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Preguntas frecuentes"
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "question": "¿Cuánto cuesta desarchivar un proceso judicial en 2027?",
+          "answer": "El Acuerdo PCSJA23-12106 del Consejo Superior de la Judicatura fija el arancel del desarchivo en $8.250 para expedientes físicos, y es el valor que siguen pidiendo las seccionales de Bogotá y Bucaramanga. Confirme el valor con el juzgado antes de pagar, porque el acuerdo prevé ajustes por IPC."
+        },
+        {
+          "question": "¿Dónde se paga el arancel de desarchivo?",
+          "answer": "En la cuenta corriente 3-0820-000755-4, convenio 14975 del Banco Agrario, o por PSE del mismo banco, según el Acuerdo PCSJA23-12106. En Bogotá se usan como referencias la identificación del demandante y el radicado de 23 dígitos."
+        },
+        {
+          "question": "¿Cuánto se demora el desarchivo de un expediente?",
+          "answer": "No hay un plazo nacional único. Las ventanillas oficiales publican tiempos distintos: de 8 a 15 días en Bucaramanga, 10 días en Montería y 48 horas en Bogotá solo para radicar la solicitud ante el Archivo Central."
+        },
+        {
+          "question": "¿Qué hago si el juzgado no responde la solicitud de desarchivo?",
+          "answer": "Presente un derecho de petición y, si vence el plazo sin respuesta de fondo, una tutela. En la sentencia T-425 de 2011, la Corte Constitucional amparó el derecho de petición en un caso de desarchivo y ordenó reconstruir el expediente si no podía desarchivarse."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fuentes"
+    },
+    {
+      "type": "embed",
+      "url": "https://actosadministrativos.ramajudicial.gov.co/Home/GetFile?nombreArchivo=PCSJA23-12106.pdf",
+      "title": "Consejo Superior de la Judicatura – Acuerdo PCSJA23-12106 de 2023: arancel judicial (desarchivo, $8.250)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1564_2012_pr004.html",
+      "title": "Secretaría del Senado – Código General del Proceso, arts. 118 (términos), 122 (archivo de expedientes) y 126 (reconstrucción)"
+    },
+    {
+      "type": "embed",
+      "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1755_2015.html",
+      "title": "Secretaría del Senado – Ley 1755 de 2015, art. 14: términos para resolver peticiones"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2011/t-425-11.htm",
+      "title": "Corte Constitucional – Sentencia T-425 de 2011: derecho de petición y desarchivo de un expediente"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/2009/T-938-09.htm",
+      "title": "Corte Constitucional – Sentencia T-938 de 2009: peticiones administrativas ante autoridades judiciales"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/consejo-superior-de-la-judicatura/ventanilla-de-servicios/-/asset_publisher/TIpGpe2ENeIh/content/id/156962248",
+      "title": "Rama Judicial – Desarchive, Archivo Central de la Dirección Seccional de Bogotá (consultado el 1-ene-2027)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/consejo-superior-de-la-judicatura/ventanilla-de-servicios/-/asset_publisher/TIpGpe2ENeIh/content/id/156964412",
+      "title": "Rama Judicial – Desarchive usuarios externos, Centro de Servicios de Bogotá (consultado el 1-ene-2027)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/consejo-superior-de-la-judicatura/ventanilla-de-servicios/-/asset_publisher/TIpGpe2ENeIh/content/id/194521026",
+      "title": "Rama Judicial – Solicitud de desarchive, Dirección Seccional de Bucaramanga (consultado el 1-ene-2027)"
+    },
+    {
+      "type": "embed",
+      "url": "https://www.ramajudicial.gov.co/web/consejo-superior-de-la-judicatura/ventanilla-de-servicios/-/asset_publisher/TIpGpe2ENeIh/content/id/157247065",
+      "title": "Rama Judicial – Desarchivo de proceso, Dirección Seccional de Montería (consultado el 1-ene-2027)"
+    },
+    {
+      "type": "embed",
+      "url": "https://ayuda.wabog.com/primeros-pasos/como-agregar-un-proceso/",
+      "title": "Centro de ayuda de Wabog – Cómo agregar un proceso (consultado el 1-ene-2027)"
+    },
+    {
+      "type": "embed",
+      "url": "https://ayuda.wabog.com/procesos/frecuencia-de-revision/",
+      "title": "Centro de ayuda de Wabog – Con qué frecuencia revisa Wabog los procesos (consultado el 1-ene-2027)"
+    },
+    {
+      "type": "embed",
+      "url": "https://wabog.com/vigilancia-judicial/",
+      "title": "Wabog – Software de vigilancia judicial (consultado el 1-ene-2027)"
+    }
+  ]
+}
